@@ -1,0 +1,11 @@
+package com.revisions.app.domain.model.quiz;
+
+public enum ScoreTier {
+	BCT_ALERT,
+	PROVISOIRE_CONTINGENCE,
+	REGLE_PROPORTIONNELLE,
+	FORMULE_ELARGIE,
+	FORMULE_PROTECTRICE,
+	EXPERT_ACPR,
+	SANS_FAUTE_CAPA
+}

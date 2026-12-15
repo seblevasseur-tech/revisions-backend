@@ -1,0 +1,1721 @@
+{
+  "slug": "assurances-de-personnes",
+  "title": "Assurances de personnes",
+  "subtitle": "Santé, Prévoyance, Dépendance et Emprunteur",
+  "pdfTitle": "Assurances de personnes",
+  "pageCount": 16,
+  "displayOrder": 1,
+  "defaultSessionSize": 20,
+  "questions": [
+    {
+      "code": "PERS-001",
+      "subTheme": "Santé — Sécurité sociale et régimes obligatoires",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon le cours, quelle était la répartition de la population française entre les régimes obligatoires de Sécurité sociale en 2022 ?",
+      "choices": [
+        { "key": "A", "label": "80 % au régime général, 12 % au régime agricole et 8 % dans les régimes spéciaux", "correct": false },
+        { "key": "B", "label": "88 % au régime général, 5 % au régime agricole et 7 % dans les régimes spéciaux", "correct": true },
+        { "key": "C", "label": "85 % au régime général, 7 % au régime agricole et 8 % dans les régimes spéciaux", "correct": false },
+        { "key": "D", "label": "90 % au régime général, 5 % au régime agricole et 5 % dans les régimes spéciaux", "correct": false }
+      ],
+      "explanation": "En 2022, le support indique 88 % de la population rattachée au régime général, 5 % au régime agricole et 7 % aux régimes spéciaux, tandis que le régime local Alsace-Moselle applique des taux propres.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "Santé (NT 10.1), p. 13–37 et 79.",
+      "sourceExcerpt": "En 2022, le cours indique 88 % de la population au régime général, 5 % au régime agricole et 7 % dans les régimes spéciaux."
+    },
+    {
+      "code": "PERS-002",
+      "subTheme": "Santé — PUMa et AME",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un demandeur d'asile majeur réside en France depuis deux mois. De quelle couverture santé relève-t-il selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Il bénéficie immédiatement de la PUMa dès le dépôt de sa demande", "correct": false },
+        { "key": "B", "label": "Il relève de l'AME pendant un an renouvelable sans condition de durée", "correct": false },
+        { "key": "C", "label": "Il relève des soins urgents avant trois mois, puis de la PUMa", "correct": true },
+        { "key": "D", "label": "Il est rattaché comme ayant droit au régime général dès le premier mois", "correct": false }
+      ],
+      "explanation": "Selon le cours, les demandeurs d'asile majeurs ne relèvent ni de l'AME ni immédiatement de la PUMa : ils bénéficient d'abord des soins urgents avant trois mois, puis de la PUMa.",
+      "trapNote": "Ne pas confondre demandeurs d'asile majeurs (soins urgents avant 3 mois, puis PUMa) et personnes étrangères en situation irrégulière (AME sous conditions).",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "Santé (NT 10.1), p. 13–37 et 79.",
+      "sourceExcerpt": "Les demandeurs d'asile majeurs relèvent des soins urgents avant trois mois, puis de la PUMa selon le cours."
+    },
+    {
+      "code": "PERS-003",
+      "subTheme": "Santé — PUMa et AME",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle règle particulière s'applique à l'Aide médicale de l'État (AME) selon le support de formation ?",
+      "choices": [
+        { "key": "A", "label": "Elle couvre à hauteur de la base de remboursement pendant un an renouvelable et ne s'applique pas à Mayotte", "correct": true },
+        { "key": "B", "label": "Elle rembourse sans limite de plafond pendant deux ans renouvelables sur l'ensemble du territoire français", "correct": false },
+        { "key": "C", "label": "Elle s'applique uniquement aux mineurs résidant en France métropolitaine depuis plus de trois mois", "correct": false },
+        { "key": "D", "label": "Elle complète automatiquement la PUMa pour les dépassements d'honoraires et les soins hors nomenclature", "correct": false }
+      ],
+      "explanation": "Sous conditions de résidence et de ressources, l'AME couvre les personnes étrangères en situation irrégulière à hauteur de la base de remboursement pendant un an renouvelable, et ne s'applique pas à Mayotte.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "Santé (NT 10.1), p. 13–37 et 79.",
+      "sourceExcerpt": "Sous conditions de résidence et de ressources, l'AME couvre les personnes étrangères en situation irrégulière à hauteur de la base de remboursement pendant un an renouvelable. [...] L'AME ne s'applique pas à Mayotte."
+    },
+    {
+      "code": "PERS-004",
+      "subTheme": "Santé — Nomenclatures et calcul du remboursement",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles affirmations relatives aux nomenclatures et à la tarification en santé sont exactes selon le support ?",
+      "choices": [
+        { "key": "A", "label": "La CCAM recense les actes techniques et la NGAP les consultations et d'autres actes professionnels", "correct": true },
+        { "key": "B", "label": "Un acte hors nomenclature bénéficie d'un remboursement réduit au tarif d'autorité de la Sécurité sociale", "correct": false },
+        { "key": "C", "label": "La LPPR recense les dispositifs, produits et prestations remboursables par le régime obligatoire", "correct": true },
+        { "key": "D", "label": "À l'hôpital, la tarification à l'activité distingue le groupe homogène de séjour (GHS) et les honoraires facturés à part", "correct": true }
+      ],
+      "explanation": "Le support précise que la CCAM couvre les actes techniques, la NGAP les consultations et autres actes professionnels, la LPPR les dispositifs/produits/prestations, et que l'hôpital distingue le GHS et les honoraires facturés à part. Un acte hors nomenclature est totalement exclu du remboursement obligatoire.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "Santé (NT 10.1), p. 13–37 et 79.",
+      "sourceExcerpt": "La CCAM recense les actes techniques, la NGAP les consultations et d'autres actes professionnels. Un acte hors nomenclature est exclu du remboursement obligatoire. À l'hôpital, la tarification à l'activité distingue le groupe homogène de séjour (GHS) et les honoraires facturés à part. La LPPR recense les dispositifs, produits et prestations remboursables."
+    },
+    {
+      "code": "PERS-005",
+      "subTheme": "Santé — Calcul BRSS et ticket modérateur",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'exemple du cours portant sur un détartrage facturé 28,92 € (BRSS fixée à 28,92 €), quel est le montant du remboursement obligatoire et du ticket modérateur ?",
+      "choices": [
+        { "key": "A", "label": "Le régime obligatoire verse 20,24 € (70 %) et le ticket modérateur s'élève à 8,68 €", "correct": false },
+        { "key": "B", "label": "Le régime obligatoire verse 14,46 € (50 %) et le ticket modérateur s'élève à 14,46 €", "correct": false },
+        { "key": "C", "label": "Le régime obligatoire verse 17,35 € (60 %) et aucun ticket modérateur n'est applicable", "correct": false },
+        { "key": "D", "label": "Le régime obligatoire verse 17,35 € (60 %) et le ticket modérateur s'élève à 11,57 €", "correct": true }
+      ],
+      "explanation": "Pour le détartrage de l'exemple du cours, la BRSS est de 28,92 € : au taux de 60 %, le régime obligatoire verse 17,35 €, laissant un ticket modérateur de 11,57 € pouvant être couvert par la complémentaire.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "Santé (NT 10.1), p. 13–37 et 79.",
+      "sourceExcerpt": "Pour un détartrage facturé 28,92 €, le régime obligatoire verse 17,35 €, soit 60 % de la BRSS fixée à 28,92 €. Le ticket modérateur de 11,57 € peut être couvert par la complémentaire."
+    },
+    {
+      "code": "PERS-006",
+      "subTheme": "Santé — Ticket modérateur et reste à charge",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Comment le cours distingue-t-il le ticket modérateur du reste à charge final de l'assuré ?",
+      "choices": [
+        { "key": "A", "label": "Le ticket modérateur inclut les dépassements d'honoraires alors que le reste à charge ne comprend que les franchises", "correct": false },
+        { "key": "B", "label": "Le ticket modérateur correspond à la part de la BRSS hors remboursement obligatoire avant retenues, tandis que le reste à charge final peut inclure dépassements, franchises ou dépenses hors garantie", "correct": true },
+        { "key": "C", "label": "Le ticket modérateur et le reste à charge final désignent tous deux le montant total facturé par le professionnel après remboursement obligatoire", "correct": false },
+        { "key": "D", "label": "Le ticket modérateur s'applique uniquement aux médicaments et aux actes paramédicaux, alors que le reste à charge concerne l'hôpital", "correct": false }
+      ],
+      "explanation": "Le ticket modérateur est strictement la part de la BRSS non remboursée par le régime obligatoire avant retenues. Le reste à charge final peut être plus élevé puisqu'il intègre aussi d'éventuels dépassements, franchises ou dépenses hors garantie.",
+      "trapNote": "Piège classique : un contrat qui couvre 100 % du ticket modérateur ne garantit pas un reste à charge nul en présence de dépassements d'honoraires ou de franchises.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "Santé (NT 10.1), p. 13–37 et 79.",
+      "sourceExcerpt": "Ticket modérateur = part de la BRSS hors remboursement obligatoire avant retenues. Le reste à charge final peut inclure des dépassements, des franchises ou des dépenses hors garantie."
+    },
+    {
+      "code": "PERS-007",
+      "subTheme": "Santé — Financement de la consommation de soins",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En 2024, à combien le support chiffre-t-il la consommation de soins et biens médicaux et quelle part est financée par les ménages ?",
+      "choices": [
+        { "key": "A", "label": "255 Md€ au total (3 723 € par habitant), dont 12,6 % financés directement par les ménages", "correct": false },
+        { "key": "B", "label": "225 Md€ au total (3 273 € par habitant), dont 7,2 % financés directement par les ménages", "correct": false },
+        { "key": "C", "label": "255 Md€ au total (3 723 € par habitant), dont 7,2 % financés directement par les ménages", "correct": true },
+        { "key": "D", "label": "255 Md€ au total (3 723 € par habitant), dont 19,8 % financés directement par les ménages", "correct": false }
+      ],
+      "explanation": "En 2024, le support indique une consommation de soins et biens médicaux de 255 Md€ (3 723 € par habitant), financée à 80,2 % par les régimes obligatoires, 12,6 % par les complémentaires et 7,2 % par les ménages.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "Santé (NT 10.1), p. 13–37 et 79.",
+      "sourceExcerpt": "En 2024, le support chiffre la consommation de soins et biens médicaux à 255 Md€ (3 723 € par habitant). Il indique 80,2 % financés par les régimes obligatoires, 12,6 % par les complémentaires et 7,2 % par les ménages."
+    },
+    {
+      "code": "PERS-008",
+      "subTheme": "Santé — Secteurs médicaux et OPTAM",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle caractéristique distingue un médecin de secteur 2 adhérant à l'OPTAM (ou OPTAM-ACO) d'un médecin de secteur 3 ?",
+      "choices": [
+        { "key": "A", "label": "Le médecin OPTAM s'engage à modérer ses dépassements avec une base alignée sur le secteur 1, tandis que le secteur 3 est non conventionné et relève du tarif d'autorité", "correct": true },
+        { "key": "B", "label": "Le médecin OPTAM applique strictement le tarif conventionné sans aucun dépassement, tandis que le secteur 3 pratique des dépassements modérés sur base secteur 1", "correct": false },
+        { "key": "C", "label": "Le médecin OPTAM relève du tarif d'autorité pour les consultations, tandis que le secteur 3 est réservé à l'anesthésie, la chirurgie et l'obstétrique", "correct": false },
+        { "key": "D", "label": "Les deux secteurs sont non conventionnés mais seul le médecin OPTAM ouvre droit au tiers payant de l'Assurance Maladie", "correct": false }
+      ],
+      "explanation": "Les médecins de secteur 2 adhérents OPTAM ou OPTAM-ACO (anesthésie, chirurgie et obstétrique) s'engagent à modérer leurs dépassements et bénéficient d'une base de remboursement alignée sur le secteur 1. Le secteur 3, non conventionné, relève du tarif d'autorité.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "Santé (NT 10.1), p. 33–36 et 40–51.",
+      "sourceExcerpt": "Les médecins adhérant à l'OPTAM ou à l'OPTAM-ACO (anesthésie, chirurgie et obstétrique) s'engagent à les modérer, avec une base alignée sur le secteur 1. Le secteur 3, non conventionné, relève du tarif d'autorité."
+    },
+    {
+      "code": "PERS-009",
+      "subTheme": "Santé — Parcours de soins coordonnés",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré âgé de 32 ans, disposant d'un médecin traitant, consulte directement un psychiatre sans orientation préalable et hors situation d'urgence. Quel taux de remboursement de la Sécurité sociale s'applique selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Le taux normal de 70 %, car le psychiatre bénéficie d'un accès direct sans condition d'âge", "correct": false },
+        { "key": "B", "label": "Le taux normal de 60 %, comme pour les actes paramédicaux hors parcours", "correct": false },
+        { "key": "C", "label": "Aucun remboursement, car la consultation sans orientation est assimilée à un acte hors nomenclature", "correct": false },
+        { "key": "D", "label": "Le taux minoré de 30 %, car l'accès direct au psychiatre ou neuropsychiatre est réservé aux 16 à 25 ans", "correct": true }
+      ],
+      "explanation": "Hors parcours de soins, le taux de remboursement obligatoire est ramené de 70 % à 30 %. L'accès direct sans pénalité au psychiatre ou neuropsychiatre ne concerne que les patients âgés de 16 à 25 ans.",
+      "trapNote": "Contrairement au gynécologue, à l'ophtalmologue et au stomatologue, l'accès direct au psychiatre ou au neuropsychiatre est limité à la tranche d'âge 16–25 ans.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "Santé (NT 10.1), p. 33–36 et 40–51.",
+      "sourceExcerpt": "Hors parcours, le cours indique un taux ramené de 70 % à 30 %. Le support cite les exceptions liées à l'âge (moins de 16 ans), à l'urgence, à l'éloignement du domicile, aux soins dentaires et à certains accès directs (gynécologue, ophtalmologue, stomatologue, psychiatre ou neuropsychiatre de 16 à 25 ans)."
+    },
+    {
+      "code": "PERS-010",
+      "subTheme": "Santé — Participation forfaitaire et franchise médicale",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quels montants et plafonds le support associe-t-il respectivement à la participation forfaitaire et à la franchise médicale ?",
+      "choices": [
+        { "key": "A", "label": "Participation : 1 € par consultation (plafond 4 €/jour et 50 €/an) ; Franchise : 2 € par boîte de médicament (plafond 8 €/jour et 70 €/an)", "correct": false },
+        { "key": "B", "label": "Participation : 2 € par acte médical, radio ou analyse (plafonds 8 €/jour et 70 €/an) ; Franchise : 1 € par boîte ou acte paramédical et 4 € par transport (plafonds 4 €/jour actes, 8 €/jour transports, 70 €/an)", "correct": true },
+        { "key": "C", "label": "Participation : 2 € par boîte ou consultation (plafond 70 €/an) ; Franchise : 4 € par acte paramédical ou transport, pris en charge par le contrat responsable", "correct": false },
+        { "key": "D", "label": "Participation : 2 € par acte médical (plafonds 4 €/jour et 70 €/an) ; Franchise : 1 € par boîte ou transport sanitaire (plafonds 8 €/jour et 70 €/an)", "correct": false }
+      ],
+      "explanation": "La participation forfaitaire est de 2 € par acte/consultation médicale, examen radiologique ou analyse (plafonds 8 €/j et 70 €/an). La franchise médicale est de 1 € par boîte de médicaments ou acte paramédical (plafond 4 €/j pour les actes) et 4 € par transport sanitaire (plafond 8 €/j pour les transports), avec un plafond global de 70 €/an dans le support. Les deux sont exclues du contrat responsable.",
+      "trapNote": "Attention à ne pas inverser les montants (2 € vs 1 € vs 4 €) ni les plafonds journaliers (8 €/j pour la participation et les transports, 4 €/j pour les actes paramédicaux).",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "Santé (NT 10.1), p. 33–36 et 40–51.",
+      "sourceExcerpt": "Participation forfaitaire : 2 € par acte ou consultation médicale, examen radiologique ou analyse. Plafonds de 8 €/jour et 70 €/an. [...] Franchise médicale : 1 € par boîte de médicaments ou acte paramédical et 4 € par transport sanitaire. Plafonds de 4 €/jour pour les actes, 8 €/jour pour les transports et 70 €/an au total dans le support."
+    },
+    {
+      "code": "PERS-011",
+      "subTheme": "Santé — Forfait hospitalier",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment le forfait hospitalier est-il facturé et pris en charge dans un contrat santé responsable selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "20 €/jour en hôpital et 15 €/jour en psychiatrie, jour de sortie exclu, pris en charge jusqu'à 90 jours par an", "correct": false },
+        { "key": "B", "label": "23 €/jour en hôpital ou clinique et 17 €/jour en psychiatrie, exclu du contrat responsable comme la participation forfaitaire", "correct": false },
+        { "key": "C", "label": "23 €/jour en hôpital ou clinique et 17 €/jour en psychiatrie, jour de sortie compris, pris en charge sans limite de durée par le contrat responsable", "correct": true },
+        { "key": "D", "label": "23 €/jour quel que soit l'établissement, y compris en psychiatrie, pris en charge pendant 30 jours maximum", "correct": false }
+      ],
+      "explanation": "Le forfait hospitalier s'élève à 23 €/jour en hôpital ou clinique et 17 €/jour en psychiatrie, sortie comprise. Contrairement à la participation forfaitaire et à la franchise médicale, il est pris en charge sans limite de durée par le contrat responsable.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "Santé (NT 10.1), p. 33–36 et 40–51.",
+      "sourceExcerpt": "Forfait hospitalier : 23 €/jour en hôpital ou clinique et 17 €/jour en psychiatrie, sortie comprise. Pris en charge sans limite de durée par le contrat responsable."
+    },
+    {
+      "code": "PERS-012",
+      "subTheme": "Santé — Exonérations de retenues et forfaits",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles situations figurent parmi les exonérations du forfait hospitalier ou des retenues (participation forfaitaire et franchise médicale) citées dans le support ?",
+      "choices": [
+        { "key": "A", "label": "La maternité du 6e mois de grossesse au 12e jour après l'accouchement", "correct": true },
+        { "key": "B", "label": "Les personnes âgées de moins de 18 ans ainsi que les bénéficiaires de la CSS ou de l'AME", "correct": true },
+        { "key": "C", "label": "Toute hospitalisation de moins de 48 heures en secteur privé conventionné", "correct": false },
+        { "key": "D", "label": "Pour le forfait hospitalier, l'hospitalisation à domicile, certains séjours liés au travail et le régime local Alsace-Moselle", "correct": true }
+      ],
+      "explanation": "Le cours cite les moins de 18 ans, la maternité du 6e mois au 12e jour après l'accouchement et les bénéficiaires de la CSS ou de l'AME parmi les exonérations de participation et de franchise, et ajoute notamment certains séjours liés au travail, l'hospitalisation à domicile et le régime local Alsace-Moselle pour le forfait hospitalier.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "Santé (NT 10.1), p. 33–36 et 40–51.",
+      "sourceExcerpt": "Le cours cite notamment les moins de 18 ans, la maternité du 6e mois au 12e jour après l'accouchement et les bénéficiaires de la CSS ou de l'AME parmi les exonérations de participation et de franchise. Les exonérations du forfait hospitalier comprennent aussi certains séjours liés au travail, l'hospitalisation à domicile et le régime local Alsace-Moselle."
+    },
+    {
+      "code": "PERS-013",
+      "subTheme": "Santé — Obligations du contrat responsable et solidaire",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelles affirmations relatives aux obligations d'un contrat santé responsable et solidaire sont exactes selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Le contrat responsable rembourse obligatoirement les pénalités appliquées hors parcours de soins coordonnés", "correct": false },
+        { "key": "B", "label": "Le contrat solidaire interdit tout questionnaire de santé et toute cotisation fixée en fonction de l'état de santé", "correct": true },
+        { "key": "C", "label": "Les médicaments remboursés à 15 % ou 30 % et les cures thermales font exception à la prise en charge obligatoire du ticket modérateur", "correct": true },
+        { "key": "D", "label": "Le contrat responsable n'intègre pas le dispositif Mon soutien psy, qui reste une option facultative", "correct": false }
+      ],
+      "explanation": "Le contrat solidaire exclut le questionnaire de santé et la tarification liée à l'état de santé. Le contrat responsable couvre le ticket modérateur avec des exceptions (médicaments à 15 % ou 30 %, cures thermales), exclut les pénalités hors parcours et intègre Mon soutien psy.",
+      "trapNote": "Piège double : la prise en charge du ticket modérateur par le contrat responsable comporte des exceptions (médicaments à 15 % ou 30 % et cures thermales), et Mon soutien psy y est bien intégré.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "Santé (NT 10.1), p. 33–36 et 40–51.",
+      "sourceExcerpt": "Le contrat solidaire exclut le questionnaire de santé et la cotisation liée à l'état de santé. Le contrat responsable prend en charge le ticket modérateur, avec des exceptions (médicaments à 15 % ou 30 %, cures thermales), exclut les pénalités hors parcours et encadre le remboursement des dépassements, de l'optique et des aides auditives. Il intègre aussi Mon soutien psy."
+    },
+    {
+      "code": "PERS-014",
+      "subTheme": "Santé — Plafonds optique, audiologie et 100 % Santé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels plafonds et périodicités de renouvellement le contrat responsable impose-t-il selon le cours pour l'optique, les aides auditives et les dépassements OPTAM ?",
+      "choices": [
+        { "key": "A", "label": "Monture plafonnée à 100 €, optique tous les deux ans en principe, aide auditive tous les quatre ans dans la limite de 1 400 € par oreille, et écart de 20 points de BRSS en faveur des médecins OPTAM", "correct": true },
+        { "key": "B", "label": "Monture plafonnée à 150 €, optique tous les trois ans en principe, aide auditive tous les deux ans dans la limite de 1 700 € par oreille, et écart de 10 points de BRSS pour l'OPTAM", "correct": false },
+        { "key": "C", "label": "Monture plafonnée à 100 €, optique tous les quatre ans en principe, aide auditive tous les deux ans dans la limite de 1 400 € par oreille, sans écart imposé pour l'OPTAM", "correct": false },
+        { "key": "D", "label": "Monture plafonnée à 100 €, optique tous les deux ans et aide auditive tous les cinq ans dans la limite de 1 200 € pour les deux oreilles", "correct": false }
+      ],
+      "explanation": "Le cours indique une différence de 20 points de BRSS en faveur des médecins OPTAM pour les dépassements concernés, un plafond de 100 € pour la monture, un renouvellement optique en principe tous les deux ans et une aide auditive tous les quatre ans dans la limite de 1 400 € par oreille.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "Santé (NT 10.1), p. 33–36 et 40–51.",
+      "sourceExcerpt": "Le cours indique une différence de 20 points de BRSS pour les dépassements concernés, une monture plafonnée à 100 €, un renouvellement optique en principe tous les deux ans et une aide auditive tous les quatre ans, dans la limite de 1 400 € par oreille."
+    },
+    {
+      "code": "PERS-015",
+      "subTheme": "Santé — Portabilité de la complémentaire collective",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un salarié affilié à la complémentaire collective de son entreprise est licencié pour faute grave après 8 mois de contrat et ouvre droit à l'indemnisation chômage. Que prévoit la portabilité selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Aucun maintien, car tout licenciement disciplinaire pour faute grave ou lourde supprime la portabilité", "correct": false },
+        { "key": "B", "label": "Un maintien gratuit de 12 mois pleins, même si le salarié retrouve un nouvel emploi au bout de 4 mois", "correct": false },
+        { "key": "C", "label": "Un maintien payant plafonné à 100 % du tarif actif pendant 8 mois maximum", "correct": false },
+        { "key": "D", "label": "Un maintien gratuit pendant son indemnisation chômage, limité à 8 mois et interrompu en cas de reprise d'emploi", "correct": true }
+      ],
+      "explanation": "Seule la rupture pour faute lourde exclut la portabilité (la faute grave n'est pas exclue). Le maintien est gratuit pendant l'indemnisation chômage, dans la double limite de la durée du ou des derniers contrats consécutifs chez le même employeur (ici 8 mois) et de 12 mois, et s'arrête à la reprise d'emploi selon le cours.",
+      "trapNote": "Double piège classique : faute grave (éligible) vs faute lourde (exclue), et plafond de durée égal à celle du contrat (8 mois ici) sans dépasser 12 mois.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "Santé (NT 10.1), p. 45 et 47–81. Prévoyance (NT 10.2), p. 67.",
+      "sourceExcerpt": "Affiliation préalable, rupture hors faute lourde et droit au chômage. Maintien gratuit pendant l'indemnisation, dans la limite de la durée du ou des derniers contrats consécutifs chez le même employeur et de 12 mois. Arrêt à la reprise d'emploi selon le cours."
+    },
+    {
+      "code": "PERS-016",
+      "subTheme": "Santé — Maintien loi Évin",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un ancien salarié retraité demande le maintien de sa complémentaire santé au titre de la loi Évin. Quel encadrement tarifaire s'applique par rapport au tarif global des actifs ?",
+      "choices": [
+        { "key": "A", "label": "100 % la première année, 125 % la deuxième, 150 % la troisième et 150 % sans limite de durée ensuite", "correct": false },
+        { "key": "B", "label": "100 % la première année, 125 % la deuxième, 150 % la troisième, puis tarif libre à compter de la quatrième année", "correct": true },
+        { "key": "C", "label": "Maintien gratuit la première année comme en portabilité, puis 125 % et 150 % les deux années suivantes", "correct": false },
+        { "key": "D", "label": "100 % la première année, 110 % la deuxième, 125 % la troisième, puis 150 % définitivement", "correct": false }
+      ],
+      "explanation": "Dans le cadre du maintien loi Évin, le maintien est sans limite de durée pour l'ancien salarié éligible (et d'au moins 12 mois pour les ayants droit d'un salarié décédé), avec un plafond tarifaire par rapport au tarif global actif de 100 %, 125 %, 150 % les trois premières années, puis un tarif libre.",
+      "trapNote": "Le plafonnement progressif (100 %, 125 %, 150 %) ne s'applique que les trois premières années ; dès la 4e année, le tarif devient libre.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "Santé (NT 10.1), p. 45 et 47–81. Prévoyance (NT 10.2), p. 67.",
+      "sourceExcerpt": "Maintien loi Évin : Sur demande des anciens salariés éligibles (retraite, invalidité, incapacité ou revenu de remplacement), sans limite de durée. Ayants droit d'un salarié décédé : au moins 12 mois. Plafond tarifaire par rapport au tarif global actif : 100 %, 125 %, 150 % les trois premières années, puis tarif libre."
+    },
+    {
+      "code": "PERS-017",
+      "subTheme": "Santé — CSS et dispositif Madelin",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle caractéristique correspond à la Complémentaire santé solidaire (CSS) selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Elle est accordée pour trois ans avec une participation obligatoire minimale de 2 € par jour", "correct": false },
+        { "key": "B", "label": "Elle permet aux travailleurs indépendants éligibles de déduire leurs cotisations santé de leur revenu imposable", "correct": false },
+        { "key": "C", "label": "Elle couvre pour un an les personnes à faibles ressources déjà prises en charge par l'Assurance Maladie, avec tiers payant, participation éventuelle jusqu'à 1 €/jour, et mise en place et renouvellement automatiques pour RSA et ASPA", "correct": true },
+        { "key": "D", "label": "Elle remplace l'AME pour les personnes étrangères en situation irrégulière résidant à Mayotte", "correct": false }
+      ],
+      "explanation": "La CSS couvre sous plafond et pour un an les personnes à faibles ressources déjà prises en charge par l'Assurance Maladie, avec tiers payant, une participation éventuelle jusqu'à 1 €/jour, et une mise en place ainsi qu'un renouvellement automatiques pour les bénéficiaires du RSA et de l'ASPA selon le cours.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "Santé (NT 10.1), p. 45 et 47–81. Prévoyance (NT 10.2), p. 67.",
+      "sourceExcerpt": "La CSS couvre les personnes à faibles ressources déjà prises en charge par l'Assurance Maladie, avec tiers payant, sous plafond et pour un an. Participation éventuelle jusqu'à 1 €/jour, mise en place et renouvellement automatiques pour RSA et ASPA selon le cours."
+    },
+    {
+      "code": "PERS-018",
+      "subTheme": "Santé — Souscription, tarification et documents",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles règles encadrent la souscription et la tarification d'une complémentaire santé selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Il n'existe pas d'âge limite de souscription ou de garantie en complémentaire santé", "correct": true },
+        { "key": "B", "label": "La cotisation peut être différenciée selon le sexe de l'assuré pour les contrats individuels", "correct": false },
+        { "key": "C", "label": "À l'adhésion, l'assuré reçoit notamment une proposition personnalisée, la notice ou les conditions générales et le DIPA", "correct": true },
+        { "key": "D", "label": "En entreprise privée depuis 2016, l'employeur finance au moins 25 % de la cotisation de la couverture minimale obligatoire", "correct": false }
+      ],
+      "explanation": "Le cours indique l'absence d'âge limite de souscription ou de garantie en santé, une tarification identique à situation comparable quel que soit le sexe, la remise d'une proposition personnalisée, de la notice ou CG et du DIPA à l'adhésion, et une prise en charge employeur d'au moins 50 % en santé collective privée.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "Santé (NT 10.1), p. 45 et 47–81. Prévoyance (NT 10.2), p. 67.",
+      "sourceExcerpt": "Pas d'âge limite de souscription ou de garantie en santé d'après le cours. [...] La tarification est identique à situation comparable quel que soit le sexe. À l'adhésion, l'assuré reçoit une proposition personnalisée, la notice ou les conditions générales et le DIPA."
+    },
+    {
+      "code": "PERS-019",
+      "subTheme": "Santé — Résiliation du contrat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré détient un contrat individuel de complémentaire santé depuis deux ans. Quelles règles s'appliquent à sa résiliation et à celle initiée par l'assureur ?",
+      "choices": [
+        { "key": "A", "label": "Le souscripteur peut résilier sans frais à tout moment après un an avec effet un mois après réception, tandis que l'aggravation de la santé ne permet à l'assureur ni résiliation ni hausse individuelle", "correct": true },
+        { "key": "B", "label": "Le souscripteur doit respecter un préavis de deux mois même après un an d'ancienneté, et l'assureur peut majorer la cotisation individuelle en cas de pathologie grave", "correct": false },
+        { "key": "C", "label": "Le souscripteur peut résilier avec effet immédiat dès réception, et l'assureur ne peut résilier que pour impayé, jamais pour fausse déclaration", "correct": false },
+        { "key": "D", "label": "La résiliation infra-annuelle prend effet deux mois après réception, et l'assureur peut résilier à l'échéance en cas d'aggravation de l'état de santé", "correct": false }
+      ],
+      "explanation": "Le souscripteur peut résilier sans frais après un an, avec effet un mois après réception (ou à l'échéance avec un préavis de deux mois). L'aggravation de la santé ne justifie ni résiliation ni hausse individuelle ; l'assureur peut en revanche résilier pour impayé ou fausse déclaration.",
+      "trapNote": "Ne pas confondre le préavis de 2 mois (résiliation à l'échéance) et le délai d'effet de 1 mois après réception (résiliation sans frais après un an), ni oublier que l'aggravation de la santé est protégée.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "Santé (NT 10.1), p. 45 et 47–81. Prévoyance (NT 10.2), p. 67.",
+      "sourceExcerpt": "Le souscripteur peut résilier sans frais après un an, avec effet un mois après réception, ou à l'échéance avec un préavis de deux mois. [...] L'aggravation de la santé ne justifie ni résiliation ni hausse individuelle. Le cours cite l'impayé et la fausse déclaration parmi les motifs de résiliation par l'assureur."
+    },
+    {
+      "code": "PERS-020",
+      "subTheme": "Santé — Offres Macif",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un travailleur indépendant souhaite souscrire Macif Hospitalisation tout en bénéficiant de la déduction fiscale Madelin et du 100 % Santé. Que devez-vous lui indiquer selon le support ?",
+      "choices": [
+        { "key": "A", "label": "C'est possible car Macif Hospitalisation est un contrat responsable qui inclut également l'hospitalisation ambulatoire", "correct": false },
+        { "key": "B", "label": "Il bénéficiera du 100 % Santé et de Mon soutien psy, mais pas de la déduction Madelin réservée aux 12 formules Macif Mutuelle Santé", "correct": false },
+        { "key": "C", "label": "Seule la formule Équilibrée 3 exclut le dispositif Madelin en raison de son forfait sophrologie de 3 séances/an à 35 €", "correct": false },
+        { "key": "D", "label": "Macif Hospitalisation est un contrat non responsable : il exclut donc l'avantage Madelin ainsi que les dispositifs 100 % Santé et Mon soutien psy", "correct": true }
+      ],
+      "explanation": "Macif Hospitalisation couvre les frais d'hospitalisation (y compris ambulatoire), mais son caractère non responsable exclut la déduction fiscale Madelin, le 100 % Santé et Mon soutien psy.",
+      "trapNote": "Piège typique Macif : contrairement à Macif Mutuelle Santé (12 formules), Macif Hospitalisation n'est pas un contrat responsable, ce qui emporte trois exclusions clés (Madelin, 100 % Santé, Mon soutien psy).",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "Santé (NT 10.1), p. 45 et 47–81. Prévoyance (NT 10.2), p. 67.",
+      "sourceExcerpt": "Macif Hospitalisation couvre les frais d'hospitalisation, y compris ambulatoire. Son caractère non responsable exclut l'avantage Madelin et les dispositifs 100 % Santé et Mon soutien psy."
+    },
+    {
+      "code": "PERS-021",
+      "subTheme": "Prévoyance — Statuts et régimes d'affiliation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Selon le corrigé cité dans le cours, comment sont classés un président de SASU et un gérant majoritaire de SARL en matière de régime obligatoire ?",
+      "choices": [
+        { "key": "A", "label": "Tous deux relèvent de la SSI en tant que travailleurs indépendants", "correct": false },
+        { "key": "B", "label": "Le président de SASU est assimilé salarié (régime général), tandis que le gérant majoritaire de SARL est indépendant", "correct": true },
+        { "key": "C", "label": "Le gérant majoritaire de SARL est assimilé salarié, tandis que le président de SASU relève de la SSI", "correct": false },
+        { "key": "D", "label": "Le président de SASU relève de la CNAVPL et le gérant majoritaire de SARL relève du régime général", "correct": false }
+      ],
+      "explanation": "Le corrigé classe l'entrepreneur individuel et le gérant majoritaire de SARL parmi les indépendants, tandis que le gérant minoritaire de SARL et le président de SASU sont classés parmi les assimilés salariés (régime général).",
+      "trapNote": "Piège très fréquent : un président de SASU, bien qu'unique dirigeant de sa société, est assimilé salarié et non travailleur indépendant.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 9–24, 36–39, 87 et 91–96.",
+      "sourceExcerpt": "Le corrigé classe l'entrepreneur individuel et le gérant majoritaire de SARL parmi les indépendants et le gérant minoritaire de SARL et le président de SASU parmi les assimilés salariés."
+    },
+    {
+      "code": "PERS-022",
+      "subTheme": "Prévoyance — IJ salarié vie privée",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'exercice du cours, un salarié percevant 2 500 € brut par mois est en arrêt maladie vie privée pendant 10 jours. Quelle indemnisation journalière et sur combien de jours perçoit-il de la Sécurité sociale ?",
+      "choices": [
+        { "key": "A", "label": "Environ 41,10 € par jour pendant 7 jours (après 3 jours de carence, sur la base de 50 % du salaire journalier de base)", "correct": true },
+        { "key": "B", "label": "Environ 41,10 € par jour pendant 10 jours, car la carence ne s'applique qu'aux arrêts de moins d'une semaine", "correct": false },
+        { "key": "C", "label": "42,97 € par jour pendant 7 jours, car le salaire brut de 2 500 € dépasse le plafond du chapitre", "correct": false },
+        { "key": "D", "label": "Environ 49,31 € par jour pendant 7 jours (soit 60 % du salaire journalier de base)", "correct": false }
+      ],
+      "explanation": "L'IJ salarié vie privée est égale à 50 % du salaire journalier de base (salaires bruts des 3 derniers mois ÷ 91,25), dans la limite du plafond de 42,97 €/jour dans le chapitre. Pour 2 500 € brut : (2 500 × 3 ÷ 91,25) × 50 % ≈ 41,10 €/jour, versé pendant 7 jours après les 3 jours de carence.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 9–24, 36–39, 87 et 91–96.",
+      "sourceExcerpt": "50 % du salaire journalier de base (salaires bruts des 3 derniers mois ÷ 91,25), avec plafond de 42,97 €/jour dans le chapitre. [...] Exemple : Un salarié à 2 500 € brut en arrêt maladie de 10 jours perçoit environ 41,10 € par jour pendant 7 jours dans l'exercice."
+    },
+    {
+      "code": "PERS-023",
+      "subTheme": "Prévoyance — Carence et durée en ALD salarié",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un salarié reconnu en affection de longue durée (ALD) connaît plusieurs arrêts de travail successifs liés à cette ALD sur une période de deux ans. Comment s'appliquent le délai de carence et la durée maximale d'indemnisation ?",
+      "choices": [
+        { "key": "A", "label": "Aucun jour de carence n'est appliqué, même sur le premier arrêt, et la durée maximale est de 360 jours sur 3 ans", "correct": false },
+        { "key": "B", "label": "Les 3 jours de carence s'appliquent à chaque nouvel arrêt, dans la limite de 1 095 jours", "correct": false },
+        { "key": "C", "label": "Les 3 jours de carence ne s'appliquent qu'une seule fois sur trois ans pour des arrêts successifs liés à l'ALD, et la durée maximale atteint 1 095 jours", "correct": true },
+        { "key": "D", "label": "La carence est réduite à 1 jour à chaque arrêt lié à l'ALD, pour une durée maximale de 1 095 jours", "correct": false }
+      ],
+      "explanation": "Pour un salarié en vie privée, la carence est de 3 jours, mais elle ne s'applique qu'une seule fois sur trois ans pour des arrêts successifs liés à l'ALD. La durée maximale d'indemnisation passe de 360 jours sur 3 ans (hors ALD) à 1 095 jours en ALD.",
+      "trapNote": "Ne pas confondre la règle salarié en ALD (3 jours une seule fois sur 3 ans) avec la règle SSI en ALD (1 jour selon p. 38) ni croire à une absence totale de carence.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 9–24, 36–39, 87 et 91–96.",
+      "sourceExcerpt": "Salarié · vie privée : Arrêt prescrit, droits ouverts et 3 jours de carence (une seule fois sur trois ans pour des arrêts successifs liés à l'ALD). [...] Hors ALD : 360 jours sur 3 ans. ALD : jusqu'à 1 095 jours."
+    },
+    {
+      "code": "PERS-024",
+      "subTheme": "Prévoyance — IJ salarié en AT/MP",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon le chapitre Prévoyance, comment sont calculées les indemnités journalières d'un salarié en arrêt pour accident du travail ou maladie professionnelle (AT/MP) ?",
+      "choices": [
+        { "key": "A", "label": "Après 3 jours de carence, 50 % du dernier mois (÷ 30,42) jusqu'au 28e jour, puis 60 %, pendant 360 jours maximum", "correct": false },
+        { "key": "B", "label": "Sans carence, 60 % des 3 derniers mois (÷ 91,25) jusqu'au 30e jour, puis 80 %, pendant 1 095 jours maximum", "correct": false },
+        { "key": "C", "label": "Sans carence, 80 % dès le 1er jour sur la base du dernier mois (÷ 30,42), plafonné à 65,17 €/jour dans le chapitre", "correct": false },
+        { "key": "D", "label": "Sans carence, 60 % du salaire journalier de référence (dernier mois ÷ 30,42) jusqu'au 28e jour puis 80 %, plafonné dans le chapitre à 65,17 € puis 86,90 €/jour, jusqu'à 1 095 jours", "correct": true }
+      ],
+      "explanation": "En AT/MP reconnu, il n'y a aucune carence : l'IJ correspond à 60 % du salaire journalier de référence (dernier mois ÷ 30,42) jusqu'au 28e jour, puis 80 %. Le chapitre affiche 65,17 € puis 86,90 €/jour, pour une durée maximale de 1 095 jours.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 9–24, 36–39, 87 et 91–96.",
+      "sourceExcerpt": "Salarié · AT/MP : Accident du travail ou maladie professionnelle reconnu. Sans carence, 60 % du salaire journalier de référence jusqu'au 28e jour, puis 80 %. Référence au dernier mois (÷ 30,42), dans les limites décrites p. 23. Le chapitre affiche 65,17 €, puis 86,90 €/jour, et une durée maximale de 1 095 jours."
+    },
+    {
+      "code": "PERS-025",
+      "subTheme": "Prévoyance — IJ des indépendants (SSI)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un artisan affilié à la SSI depuis 18 mois subit un accident dans son atelier. Quelles règles d'indemnisation journalière s'appliquent selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Il bénéficie d'un régime AT/MP SSI sans carence avec une IJ à 60 % puis 80 % de son dernier revenu mensuel", "correct": false },
+        { "key": "B", "label": "Il n'existe pas de régime AT/MP distinct dans le support : son IJ vaut 1/730 du RAAM des 3 dernières années (plafonné au PASS, soit 65,84 €/jour max), après 3 jours de carence (1 jour si ALD selon p. 38)", "correct": true },
+        { "key": "C", "label": "Il ne perçoit aucune IJ avant 3 ans d'affiliation continue à la SSI, même avec une prescription médicale", "correct": false },
+        { "key": "D", "label": "Son IJ vaut 1/730 du RAAM plafonné à 3 PASS, sans aucune carence en cas d'accident professionnel", "correct": false }
+      ],
+      "explanation": "À la SSI, le support indique qu'il n'existe pas de régime AT/MP distinct. Après 1 an d'affiliation et sur prescription, l'IJ est égale à 1/730 du RAAM des 3 dernières années plafonné au PASS (plafond 65,84 €/jour au 1er janvier 2026), avec 3 jours de carence (1 jour si ALD selon p. 38).",
+      "trapNote": "Deux pièges fréquents : pas de régime AT/MP distinct à la SSI (contrairement au salarié), et plafond fixé à 1 PASS (contre 3 PASS en CNAVPL).",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 9–24, 36–39, 87 et 91–96.",
+      "sourceExcerpt": "Indépendant · SSI : Prescription et 1 an d'affiliation. Pas de régime AT/MP distinct dans le support. IJ égale à 1/730 du revenu d'activité annuel moyen (RAAM) des 3 dernières années, plafonné au PASS. Carence : 3 jours (1 si ALD, selon p. 38). [...] Plafond SSI : 65,84 €/jour."
+    },
+    {
+      "code": "PERS-026",
+      "subTheme": "Prévoyance — Professions libérales (CNAVPL et CNBF)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment s'organise l'indemnisation en arrêt de travail des professions libérales relevant de la CNAVPL selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Indemnisation pendant les 30 premiers jours plafonnée à 1 PASS, puis relais obligatoire par la SSI", "correct": false },
+        { "key": "B", "label": "Aucune indemnisation durant les 90 premiers jours, puis relais identique pour toutes les caisses professionnelles", "correct": false },
+        { "key": "C", "label": "Indemnisation pendant les 90 premiers jours avec revenu de référence plafonné à 3 PASS, puis relais dépendant de la caisse professionnelle (ex. CAVEC, CARMF, CARCDSF, CARPIMKO)", "correct": true },
+        { "key": "D", "label": "Indemnisation pendant 360 jours plafonnée à 3 PASS, les avocats relevant eux aussi de la CNAVPL", "correct": false }
+      ],
+      "explanation": "Les professions libérales relevant de la CNAVPL bénéficient d'une indemnisation pendant les 90 premiers jours sur un revenu de référence plafonné à 3 PASS. Au-delà, le relais dépend de chaque caisse professionnelle (le cours cite CAVEC, CARMF, CARCDSF et CARPIMKO). Les avocats relèvent de la CNBF.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 9–24, 36–39, 87 et 91–96.",
+      "sourceExcerpt": "Profession libérale · CNAVPL : Indemnisation pendant les 90 premiers jours, avec revenu de référence plafonné à 3 PASS. Le relais après cette période dépend de la caisse professionnelle. Le cours cite CAVEC, CARMF, CARCDSF et CARPIMKO parmi celles qui prennent le relais."
+    },
+    {
+      "code": "PERS-027",
+      "subTheme": "Prévoyance — Repères chiffrés 2026",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels repères chiffrés figurent sur la fiche Arrêt de travail du support pour 2026 ?",
+      "choices": [
+        { "key": "A", "label": "PMSS de 4 005 € et PASS de 48 060 € au 1er janvier 2026", "correct": true },
+        { "key": "B", "label": "Seuil de RAAM de 6 584 € pour les indépendants SSI", "correct": false },
+        { "key": "C", "label": "SMIC brut mensuel de 1 801,80 € au 1er juin", "correct": false },
+        { "key": "D", "label": "SMIC brut mensuel de 1 867,02 € au 1er juin et seuil de RAAM de 4 383,20 € (p. 38)", "correct": true }
+      ],
+      "explanation": "Le support indique au 1er janvier 2026 un PMSS de 4 005 € et un PASS de 48 060 €, un SMIC brut mensuel de 1 867,02 € au 1er juin, un plafond SSI de 65,84 €/jour et un seuil de RAAM de 4 383,20 € (p. 38).",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 9–24, 36–39, 87 et 91–96.",
+      "sourceExcerpt": "Repères au 1er janvier 2026 : PMSS de 4 005 €, PASS de 48 060 €. SMIC brut mensuel de 1 867,02 € au 1er juin. Plafond SSI : 65,84 €/jour, avec régime spécifique des micro-entrepreneurs et seuil de RAAM de 4 383,20 € p. 38."
+    },
+    {
+      "code": "PERS-028",
+      "subTheme": "Prévoyance — Conditions de l'invalidité vie privée",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En vie privée, quel seuil de perte de capacité ouvre droit à la pension d'invalidité et sur quelle période de référence cette pension est-elle calculée pour le salarié comme pour l'indépendant SSI ?",
+      "choices": [
+        { "key": "A", "label": "Une perte d'au moins deux tiers de la capacité de travail ou de gain, calculée sur le salaire ou revenu de référence moyen des dix meilleures années", "correct": true },
+        { "key": "B", "label": "Une perte d'au moins 50 % de la capacité de travail, calculée sur les trois dernières années d'activité", "correct": false },
+        { "key": "C", "label": "Une perte d'au moins 10 % de la capacité fonctionnelle, calculée sur le salaire des douze derniers mois", "correct": false },
+        { "key": "D", "label": "Une perte d'au moins deux tiers de la capacité de travail, calculée uniquement sur la dernière année précédant l'arrêt", "correct": false }
+      ],
+      "explanation": "L'invalidité vie privée suppose une perte d'au moins deux tiers de la capacité de travail ou de gain. Pour le salarié (classé par le médecin-conseil) comme pour l'indépendant SSI, la pension est calculée sur les dix meilleures années.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 26–43 et 92–96.",
+      "sourceExcerpt": "Vie privée · perte d'au moins deux tiers de la capacité de travail ou de gain : Pour le salarié, le médecin-conseil classe l'invalidité selon la possibilité de travailler et le besoin d'aide. La pension est calculée sur le salaire moyen des dix meilleures années. La SSI calcule la pension sur le revenu de référence des dix meilleures années."
+    },
+    {
+      "code": "PERS-029",
+      "subTheme": "Prévoyance — Minima, plafonds et majoration d'invalidité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En comparant les pensions d'invalidité vie privée du salarié et de l'indépendant SSI en 2026 selon le cours, quelle proposition est exacte ?",
+      "choices": [
+        { "key": "A", "label": "Le minimum mensuel est plus élevé en Catégorie 2 qu'en Catégorie 1 chez le salarié, et identique en PIPM et PITD à la SSI", "correct": false },
+        { "key": "B", "label": "Les plafonds mensuels 2026 sont de 1 308,83 € à 30 % et de 2 002,50 € à 50 %", "correct": false },
+        { "key": "C", "label": "Un indépendant ne peut jamais cumuler sa pension d'invalidité SSI avec un revenu d'activité", "correct": false },
+        { "key": "D", "label": "Le minimum salarié est de 335,29 €/mois en Cat. 1 comme en Cat. 2, alors qu'à la SSI il atteint 517,21 €/mois en PIPM et 728,69 €/mois en PITD ; la majoration tierce personne s'élève à 1 308,83 €", "correct": true }
+      ],
+      "explanation": "Dans le tableau du cours, le minimum salarié est identique en Cat. 1 et Cat. 2 (335,29 €/mois), tandis qu'à la SSI il est de 517,21 €/mois en PIPM (30 %) et 728,69 €/mois en PITD (50 %). Les plafonds mensuels 2026 sont de 1 201,50 € (30 %) et 2 002,50 € (50 %), la majoration tierce personne de 1 308,83 €, et le cumul avec un revenu d'activité est possible sous conditions pour un indépendant.",
+      "trapNote": "Ne pas inverser les minima salarié (identiques en Cat. 1 et 2 : 335,29 €) et SSI (différents : 517,21 € vs 728,69 €), ni confondre le plafond à 30 % (1 201,50 €) avec la majoration tierce personne (1 308,83 €).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 26–43 et 92–96.",
+      "sourceExcerpt": "Salarié Cat. 1 · 30 % [...] Min. du cours 335,29 €/mois. | Indépendant SSI : PIPM · 30 % [...] Min. 517,21 €/mois. [...] Salarié Cat. 2 · 50 %. Min. du cours 335,29 €/mois. | Indépendant SSI : PITD · 50 %. Min. 728,69 €/mois. [...] Les plafonds mensuels du cours pour 2026 sont de 1 201,50 € à 30 % et 2 002,50 € à 50 %. La majoration pour tierce personne s'élève à 1 308,83 €."
+    },
+    {
+      "code": "PERS-030",
+      "subTheme": "Prévoyance — Calcul d'une pension d'invalidité vie privée",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon l'exemple du corrigé, un salarié dont le salaire annuel moyen de référence est de 30 000 € est classé en invalidité de catégorie 2 (vie privée). Quel est le montant mensuel de sa pension ?",
+      "choices": [
+        { "key": "A", "label": "750 € par mois (30 % du salaire annuel moyen)", "correct": false },
+        { "key": "B", "label": "1 250 € par mois (50 % du salaire annuel moyen)", "correct": true },
+        { "key": "C", "label": "1 562,50 € par mois (application du barème progressif au-delà de 50 %)", "correct": false },
+        { "key": "D", "label": "2 002,50 € par mois (montant forfaitaire de la catégorie 2)", "correct": false }
+      ],
+      "explanation": "En invalidité de catégorie 2 (incapacité totale d'exercer une activité professionnelle), la pension correspond à 50 % du salaire de référence des 10 meilleures années, soit 50 % × 30 000 € = 15 000 €/an, donc 1 250 €/mois (inférieur au plafond mensuel de 2 002,50 €).",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 26–43 et 92–96.",
+      "sourceExcerpt": "Exemple : Avec une référence de 30 000 €/an, le corrigé donne 1 250 €/mois en invalidité de catégorie 2 (vie privée)."
+    },
+    {
+      "code": "PERS-031",
+      "subTheme": "Prévoyance — Calcul de la rente AT/MP",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Après consolidation d'un accident du travail, un salarié percevant un salaire de référence de 30 000 €/an se voit reconnaître un taux d'incapacité permanente de 75 %. Quel montant de rente viagère perçoit-il selon la règle du cours ?",
+      "choices": [
+        { "key": "A", "label": "22 500 €/an, soit 1 875 €/mois (75 % appliqués directement au salaire annuel)", "correct": false },
+        { "key": "B", "label": "15 000 €/an, soit 1 250 €/mois (plafonnement à 50 % du salaire annuel)", "correct": false },
+        { "key": "C", "label": "18 750 €/an, soit 1 562,50 €/mois (tranche jusqu'à 50 % divisée par 2 et part supérieure multipliée par 1,5)", "correct": true },
+        { "key": "D", "label": "Un capital forfaitaire unique selon barème, la rente n'étant due qu'à partir de 80 %", "correct": false }
+      ],
+      "explanation": "En AT/MP, dès 10 % d'incapacité permanente, le taux utile divise par 2 la tranche jusqu'à 50 % (50 ÷ 2 = 25 %) et multiplie par 1,5 la part supérieure (25 × 1,5 = 37,5 %), soit 62,5 % au total : 30 000 € × 62,5 % = 18 750 €/an, ou 1 562,50 €/mois.",
+      "trapNote": "Piège mathématique classique du CAPA : ne jamais multiplier directement le salaire par le taux d'incapacité AT/MP (75 %) ; il faut d'abord recalculer le taux utile (÷ 2 jusqu'à 50 %, × 1,5 au-delà).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 26–43 et 92–96.",
+      "sourceExcerpt": "La tranche de taux jusqu'à 50 % est divisée par deux et la part supérieure est multipliée par 1,5. [...] En AT/MP avec 75 % d'incapacité, il donne 18 750 €/an, soit 1 562,50 €/mois."
+    },
+    {
+      "code": "PERS-032",
+      "subTheme": "Prévoyance — Versement capital ou rente AT/MP",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment le régime AT/MP verse-t-il l'indemnisation après consolidation selon le taux d'incapacité permanente du salarié ?",
+      "choices": [
+        { "key": "A", "label": "Capital forfaitaire en dessous de 10 %, rente viagère versée trimestriellement jusqu'à 50 %, puis mensuellement au-delà de 50 %", "correct": true },
+        { "key": "B", "label": "Capital forfaitaire en dessous de 20 %, puis rente viagère toujours versée mensuellement dès 20 %", "correct": false },
+        { "key": "C", "label": "Rente viagère trimestrielle dès 1 %, puis capital forfaitaire au choix de l'assuré au-delà de 50 %", "correct": false },
+        { "key": "D", "label": "Aucune indemnisation sous 10 %, rente mensuelle entre 10 % et 50 %, puis rente trimestrielle au-delà", "correct": false }
+      ],
+      "explanation": "En dessous de 10 % d'incapacité permanente, le régime AT/MP verse un capital forfaitaire selon barème. Dès 10 %, il verse une rente viagère calculée sur les 12 derniers mois, versée trimestriellement jusqu'à 50 % puis mensuellement selon le tableau du support.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 26–43 et 92–96.",
+      "sourceExcerpt": "Le régime verse un capital forfaitaire selon barème en dessous de 10 % d'incapacité permanente. Dès 10 %, il verse une rente viagère calculée à partir du salaire des douze derniers mois. [...] Dans le tableau du support, versement trimestriel jusqu'à 50 %, puis mensuel."
+    },
+    {
+      "code": "PERS-033",
+      "subTheme": "Prévoyance — Capital décès salarié et ordre de priorité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un salarié décède en laissant un conjoint marié et une personne à sa charge effective, totale et permanente. Qui dispose de la priorité pour percevoir le capital décès de la Sécurité sociale (4 009 € au 1er avril 2026 selon le chapitre) ?",
+      "choices": [
+        { "key": "A", "label": "Le conjoint marié est toujours prioritaire devant toute autre personne, dès le jour du décès", "correct": false },
+        { "key": "B", "label": "La personne à charge effective, totale et permanente est prioritaire pendant un mois ; à défaut, viennent le conjoint ou partenaire de PACS, puis les enfants, puis les ascendants", "correct": true },
+        { "key": "C", "label": "Le capital est partagé obligatoirement par moitié entre le conjoint et la personne à charge", "correct": false },
+        { "key": "D", "label": "Les enfants passent avant le conjoint et les personnes à charge pendant un délai de trois mois", "correct": false }
+      ],
+      "explanation": "Pour le capital décès salarié (4 009 € au 1er avril 2026 dans le chapitre), les personnes qui étaient à la charge effective, totale et permanente du défunt sont prioritaires pendant un mois. Ensuite viennent dans l'ordre le conjoint ou partenaire de PACS, les enfants et les ascendants, avec partage à égalité entre bénéficiaires de même rang.",
+      "trapNote": "Piège sur l'ordre légal : les bénéficiaires à charge effective, totale et permanente bénéficient d'une priorité absolue pendant un mois avant même le conjoint non à charge.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 26–43 et 92–96.",
+      "sourceExcerpt": "Capital salarié de 4 009 € au 1er avril 2026, sous conditions liées au statut récent du défunt. Les personnes à charge effective, totale et permanente sont prioritaires pendant un mois. Le conjoint ou partenaire de PACS vient en premier, suivi des enfants et des ascendants."
+    },
+    {
+      "code": "PERS-034",
+      "subTheme": "Prévoyance — Capital décès à la SSI",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un travailleur indépendant actif relevant de la SSI décède en laissant deux enfants éligibles. Quel capital décès total la SSI verse-t-elle selon les montants 2026 du cours ?",
+      "choices": [
+        { "key": "A", "label": "9 612 €, aucune majoration par enfant n'étant prévue à la SSI", "correct": false },
+        { "key": "B", "label": "8 650,80 €, soit 3 844,80 € augmentés de 2 403 € par enfant", "correct": false },
+        { "key": "C", "label": "12 015 €, soit 9 612 € plus une majoration forfaitaire unique de 2 403 €", "correct": false },
+        { "key": "D", "label": "14 418 €, soit 9 612 € pour l'indépendant actif plus 2 403 € par enfant éligible", "correct": true }
+      ],
+      "explanation": "À la SSI, les montants 2026 indiqués par le cours sont de 9 612 € pour un indépendant actif, majorés de 2 403 € par enfant éligible (soit 9 612 + 2 × 2 403 = 14 418 €), et de 3 844,80 € pour un indépendant retraité.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 26–43 et 92–96.",
+      "sourceExcerpt": "À la SSI, montants 2026 du cours : 9 612 € pour l'indépendant actif, plus 2 403 € par enfant éligible, ou 3 844,80 € pour l'indépendant retraité."
+    },
+    {
+      "code": "PERS-035",
+      "subTheme": "Prévoyance — Mensualisation (complément employeur)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un salarié ayant 2 ans d'ancienneté est en arrêt maladie non professionnelle. Quelles conditions et quels taux s'appliquent au complément patronal de mensualisation selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Carence de 3 jours identique à la Sécurité sociale, puis 100 % du salaire net pendant 60 jours", "correct": false },
+        { "key": "B", "label": "Carence de 7 jours même en cas d'AT/MP, puis 90 % pendant 30 jours et 50 % pendant 30 jours", "correct": false },
+        { "key": "C", "label": "Avec au moins 1 an d'ancienneté, carence de 7 jours (sauf AT/MP), puis 90 % puis 66 % du salaire brut sur deux périodes (30 + 30 jours au départ)", "correct": true },
+        { "key": "D", "label": "Carence de 10 jours, puis 80 % puis 60 % du salaire brut pendant 40 + 40 jours", "correct": false }
+      ],
+      "explanation": "La mensualisation (complément patronal aux IJ) requiert au moins 1 an d'ancienneté : la carence est de 7 jours sauf AT/MP dans le cours, puis le maintien atteint 90 % et 66 % du salaire brut sur deux périodes (30 + 30 jours pour les premières tranches, puis +10 jours par période tous les 5 ans supplémentaires).",
+      "trapNote": "Ne pas confondre la carence de la Sécurité sociale (3 jours) avec celle de la mensualisation employeur (7 jours hors AT/MP).",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49–73 et 88.",
+      "sourceExcerpt": "Mensualisation : Avec au moins 1 an d'ancienneté, complément patronal aux IJ : carence de 7 jours sauf AT/MP dans le cours, puis 90 % et 66 % du salaire brut sur deux périodes. Exemple : 30 + 30 jours pour les premières tranches d'ancienneté, puis 10 jours de plus par période tous les cinq ans supplémentaires."
+    },
+    {
+      "code": "PERS-036",
+      "subTheme": "Prévoyance — Obligations collectives et conventionnelles",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Que précise le cours sur le caractère obligatoire ou facultatif de la prévoyance d'entreprise ?",
+      "choices": [
+        { "key": "A", "label": "Elle est en principe facultative, mais devient obligatoire notamment lorsqu'un accord de branche ou une convention collective étendue l'impose, ainsi que pour le décès des cadres à la charge de l'employeur", "correct": true },
+        { "key": "B", "label": "Elle est obligatoire pour l'ensemble des salariés du secteur privé depuis 2016, au même titre que la complémentaire santé", "correct": false },
+        { "key": "C", "label": "Elle est toujours facultative pour l'employeur, y compris lorsqu'une convention collective étendue prévoit un régime de prévoyance", "correct": false },
+        { "key": "D", "label": "Elle n'est obligatoire que pour l'incapacité temporaire des non-cadres, le décès des cadres restant facultatif", "correct": false }
+      ],
+      "explanation": "Contrairement à la santé collective privée obligatoire depuis 2016, la prévoyance d'entreprise est en principe facultative, avec des obligations notamment lorsqu'un accord de branche ou une convention étendue l'impose, ou pour la garantie décès des cadres à la charge de l'employeur.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49–73 et 88.",
+      "sourceExcerpt": "Une convention étendue s'applique aux entreprises entrant dans son champ. La prévoyance d'entreprise est en principe facultative, avec obligations notamment si un accord l'impose ou pour le décès des cadres, à la charge de l'employeur selon le support."
+    },
+    {
+      "code": "PERS-037",
+      "subTheme": "Prévoyance — Dispositif Madelin",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelles limites s'appliquent au dispositif fiscal Madelin en prévoyance selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Il permet aux micro-entrepreneurs de déduire leurs cotisations de prévoyance sans restriction", "correct": false },
+        { "key": "B", "label": "La déduction fiscale porte sur les prestations versées en rente, à l'exclusion des prestations en capital", "correct": true },
+        { "key": "C", "label": "Il s'applique indifféremment aux indépendants agricoles et aux commerçants relevant de la SSI", "correct": false },
+        { "key": "D", "label": "Le cours exclut les indépendants agricoles et les micro-entrepreneurs du dispositif", "correct": true }
+      ],
+      "explanation": "En prévoyance, la déduction Madelin concerne les indépendants éligibles pour les prestations en rente, hors capital. Le cours exclut explicitement les indépendants agricoles et les micro-entrepreneurs du dispositif.",
+      "trapNote": "Deux pièges fréquents en prévoyance Madelin : les garanties versées en capital (ex. capital décès) ne sont pas déductibles, et les micro-entrepreneurs comme les exploitants agricoles en sont exclus.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49–73 et 88.",
+      "sourceExcerpt": "Pour les indépendants éligibles, déduction Madelin pour les prestations en rente, hors capital. Le cours exclut les indépendants agricoles et les micro-entrepreneurs du dispositif."
+    },
+    {
+      "code": "PERS-038",
+      "subTheme": "Prévoyance — Articles de la loi Évin",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un contrat collectif de prévoyance est résilié alors que plusieurs salariés perçoivent déjà des rentes d'invalidité. Quel article de la loi Évin impose à l'assureur de maintenir et de provisionner ces prestations en cours ?",
+      "choices": [
+        { "key": "A", "label": "L'article 2, qui impose la couverture des suites de pathologies antérieures", "correct": false },
+        { "key": "B", "label": "L'article 7, qui impose de maintenir et de provisionner les prestations en cours en cas de fin du contrat", "correct": true },
+        { "key": "C", "label": "L'article 6, qui interdit de relever les tarifs pour aggravation de l'état de santé", "correct": false },
+        { "key": "D", "label": "L'article 7.1, qui régit uniquement la portabilité gratuite des demandeurs d'emploi", "correct": false }
+      ],
+      "explanation": "La loi Évin distingue quatre dispositions clés : l'article 2 (couverture de tout le collège salarié et des suites des pathologies antérieures), l'article 6 (interdiction de hausse tarifaire ou réduction de garanties pour aggravation de santé), l'article 7 (maintien et provisionnement des prestations en cours à la fin du contrat) et l'article 7.1 (maintien du décès sous conditions pour les contrats couvrant aussi incapacité et invalidité).",
+      "trapNote": "Ne pas confondre l'article 2 (pathologies antérieures), l'article 6 (aggravation de la santé), l'article 7 (prestations en cours à la fin du contrat) et l'article 7.1 (maintien du décès).",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49–73 et 88.",
+      "sourceExcerpt": "L'article 2 couvre tout le collège salarié concerné et les suites des pathologies antérieures. L'article 6 interdit de relever les tarifs ou de réduire les garanties pour aggravation de la santé. L'article 7 impose de maintenir et de provisionner les prestations en cours en cas de fin du contrat. L'article 7.1 maintient le décès sous conditions pour les contrats qui couvrent aussi l'incapacité et l'invalidité."
+    },
+    {
+      "code": "PERS-039",
+      "subTheme": "Prévoyance — Sélection, âge et tarification",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles règles régissent l'admission, la sélection et la tarification en prévoyance selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Les tests génétiques et les discriminations liées au sexe ou à l'orientation sexuelle sont exclus", "correct": true },
+        { "key": "B", "label": "Tous les contrats de prévoyance sont obligatoirement viagers sans aucune limite d'âge contractuelle", "correct": false },
+        { "key": "C", "label": "La tarification est unisexe pour les nouveaux contrats depuis le 21 décembre 2012", "correct": true },
+        { "key": "D", "label": "La garantie décès fait l'objet de tables de mortalité et d'un tarif minimum, avec une exception possible en collectif résiliable annuellement", "correct": true }
+      ],
+      "explanation": "En prévoyance, les tests génétiques et discriminations sexe/orientation sexuelle sont exclus, la tarification est unisexe depuis le 21 décembre 2012, et la garantie décès utilise des tables de mortalité et un tarif minimum (sauf exception en collectif résiliable annuellement). La plupart des contrats sont temporaires, certaines garanties comme les obsèques étant viagères.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49–73 et 88.",
+      "sourceExcerpt": "La plupart des contrats de prévoyance sont temporaires (âge ou retraite), avec des garanties viagères dans certains contrats, notamment obsèques. [...] Les tests génétiques et les discriminations liées au sexe ou à l'orientation sexuelle sont exclus. Tarification unisexe pour les nouveaux contrats depuis le 21 décembre 2012 selon le cours. Le décès fait l'objet de tables de mortalité et d'un tarif minimum, avec une exception possible en collectif résiliable annuellement."
+    },
+    {
+      "code": "PERS-040",
+      "subTheme": "Prévoyance — Exclusions et rachat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Concernant les exclusions en contrat de prévoyance et leur éventuel rachat, quelle affirmation est conforme au cours ?",
+      "choices": [
+        { "key": "A", "label": "Les faits de guerre et les actes intentionnels peuvent être rachetés moyennant une surprime spécifique", "correct": false },
+        { "key": "B", "label": "Le suicide est exclu pendant toute la durée du contrat, sans exception après la première année", "correct": false },
+        { "key": "C", "label": "Les sports à risque, les troubles du dos et les troubles psychiques ne peuvent jamais faire l'objet d'un rachat d'exclusion", "correct": false },
+        { "key": "D", "label": "La guerre, les actes intentionnels et le suicide pendant la première année sont exclus, mais certaines exclusions contractuelles (sports à risque, certains troubles du dos ou psychiques) peuvent être rachetées moyennant surprime", "correct": true }
+      ],
+      "explanation": "Les exclusions citées comprennent la guerre, les actes intentionnels, le suicide pendant la première année et certains sports ou affections. Toutefois, certaines exclusions propres au contrat (sports à risque, certains troubles du dos ou troubles psychiques) peuvent être rachetées moyennant une surprime.",
+      "trapNote": "Ne pas confondre les exclusions non rachetables (actes intentionnels, guerre, suicide 1re année) avec les exclusions contractuelles rachetables par surprime (sports à risque, certains troubles du dos ou psychiques).",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49–73 et 88.",
+      "sourceExcerpt": "Exclusions et rachat : Guerre, actes intentionnels, suicide pendant la première année et certains sports ou affections. Certaines exclusions propres au contrat peuvent être rachetées moyennant une surprime (sports à risque, certains troubles du dos ou troubles psychiques)."
+    },
+    {
+      "code": "PERS-041",
+      "subTheme": "Prévoyance — Carence vs Franchise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Comment le cours distingue-t-il exactement le délai de carence du délai de franchise en prévoyance ?",
+      "choices": [
+        { "key": "A", "label": "La carence est la période durant laquelle la garantie n'est pas encore acquise après la prise d'effet (ou une hausse de garantie), alors que la franchise est la période ou part restant à la charge de l'assuré après le sinistre", "correct": true },
+        { "key": "B", "label": "La franchise court à compter de la signature du contrat, tandis que la carence s'applique à chaque nouvel arrêt de travail", "correct": false },
+        { "key": "C", "label": "La carence désigne une somme en euros déduite du capital décès, alors que la franchise s'exprime uniquement en années", "correct": false },
+        { "key": "D", "label": "La carence et la franchise désignent toutes deux le délai d'attente de 3 jours appliqué par la Sécurité sociale", "correct": false }
+      ],
+      "explanation": "Durant la carence, la garantie n'est pas encore acquise après la prise d'effet ou une hausse de garantie. La franchise intervient après la survenance d'un sinistre garanti : c'est la période ou la part qui reste à la charge de l'assuré.",
+      "trapNote": "Glissement de notion très courant : la carence s'applique au début du contrat (ou après hausse de garantie), tandis que la franchise s'applique après chaque sinistre.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49, 58 et 74–85.",
+      "sourceExcerpt": "Carence : La garantie n'est pas encore acquise après la prise d'effet ou une hausse de garantie. Franchise : Période ou part qui reste à la charge de l'assuré après le sinistre."
+    },
+    {
+      "code": "PERS-042",
+      "subTheme": "Prévoyance — Garantie PTIA",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré est reconnu en Perte totale et irréversible d'autonomie (PTIA) par son assureur prévoyance et perçoit le capital prévu. Que se passe-t-il lorsqu'il décède trois ans plus tard ?",
+      "choices": [
+        { "key": "A", "label": "Les bénéficiaires désignés reçoivent à nouveau l'intégralité du capital décès", "correct": false },
+        { "key": "B", "label": "Les bénéficiaires reçoivent la moitié du capital décès en complément de la prestation PTIA", "correct": false },
+        { "key": "C", "label": "Aucun second versement n'a lieu au décès, car la PTIA correspond au versement anticipé du capital décès à l'assuré", "correct": true },
+        { "key": "D", "label": "Le capital versé au titre de la PTIA est converti rétroactivement en rente de conjoint", "correct": false }
+      ],
+      "explanation": "La PTIA (impossibilité définitive de travailler et besoin d'aide d'une tierce personne) déclenche le versement anticipé du capital décès directement à l'assuré, sans second versement au décès. Le cours évoque généralement 75 ans comme âge limite dans cet exemple.",
+      "trapNote": "La PTIA n'ajoute pas un second capital : elle anticipe le paiement du capital décès au profit de l'assuré lui-même.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49, 58 et 74–85.",
+      "sourceExcerpt": "PTIA : Perte totale et irréversible d'autonomie : impossibilité définitive de travailler et aide d'une tierce personne. Capital décès anticipé à l'assuré, sans second versement au décès. Justificatifs : Reconnaissance par l'assureur et respect de l'âge limite du contrat. Le cours évoque généralement 75 ans pour cet exemple."
+    },
+    {
+      "code": "PERS-043",
+      "subTheme": "Prévoyance — Garantie obsèques",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment fonctionne la prestation obsèques et quels justificatifs principaux sont demandés selon le tableau du cours ?",
+      "choices": [
+        { "key": "A", "label": "Le capital est versé librement sans justificatif de dépense, sur simple présentation de l'acte de décès", "correct": false },
+        { "key": "B", "label": "Le capital est affecté aux frais d'obsèques à hauteur de la dépense, sur présentation des factures acquittées et de l'identité de la personne ou de l'organisme qui les a payés", "correct": true },
+        { "key": "C", "label": "La prestation prend exclusivement la forme d'une rente mensuelle versée à la commune du décès", "correct": false },
+        { "key": "D", "label": "Le versement est subordonné à un certificat médical sous pli confidentiel et à un avis d'imposition", "correct": false }
+      ],
+      "explanation": "En garantie obsèques, le capital est affecté aux frais d'obsèques à hauteur de la dépense selon les conditions du contrat. Les justificatifs cités sont les factures de frais acquittés et l'identité de la personne ou de l'organisme qui les a payés.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49, 58 et 74–85.",
+      "sourceExcerpt": "Obsèques : Capital affecté aux frais d'obsèques à hauteur de la dépense, selon les conditions du contrat. Justificatifs : Factures de frais acquittés et identité de la personne ou de l'organisme qui les a payés."
+    },
+    {
+      "code": "PERS-044",
+      "subTheme": "Prévoyance — Pièces justificatives incapacité et invalidité",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles pièces justificatives sont citées par le tableau du support pour la mise en jeu des garanties d'incapacité temporaire et d'invalidité ?",
+      "choices": [
+        { "key": "A", "label": "En incapacité temporaire : déclaration, revenus si requis, certificat médical sous pli confidentiel et décomptes de Sécurité sociale", "correct": true },
+        { "key": "B", "label": "En invalidité : notification d'invalidité, pension du régime de base, revenus, avis d'imposition et RIB", "correct": true },
+        { "key": "C", "label": "En incapacité temporaire : factures de frais acquittés et justificatifs relatifs à la succession", "correct": false },
+        { "key": "D", "label": "En invalidité : pièces sur l'activité maintenue, selon le cas", "correct": true }
+      ],
+      "explanation": "Pour l'incapacité temporaire, le tableau cite la déclaration, les revenus si requis, le certificat médical sous pli confidentiel et les décomptes de Sécurité sociale. Pour l'invalidité, il cite la notification d'invalidité, la pension du régime de base, les revenus, l'avis d'imposition, le RIB et les pièces sur l'activité maintenue selon le cas.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49, 58 et 74–85.",
+      "sourceExcerpt": "Incapacité temporaire [...] Justificatifs : Déclaration, revenus si requis, certificat médical sous pli confidentiel, décomptes de Sécurité sociale. Invalidité [...] Justificatifs : Notification d'invalidité, pension du régime de base, revenus, avis d'imposition, RIB et pièces sur l'activité maintenue, selon le cas."
+    },
+    {
+      "code": "PERS-045",
+      "subTheme": "Prévoyance — Rentes de survie",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles formes de rentes de survie et quels justificatifs spécifiques sont mentionnés dans le tableau des garanties de prévoyance ?",
+      "choices": [
+        { "key": "A", "label": "Uniquement une rente viagère pour le conjoint, justifiée par le seul acte de mariage", "correct": false },
+        { "key": "B", "label": "Une rente éducation versée à vie sans condition d'études, justifiée par l'avis d'imposition des parents", "correct": false },
+        { "key": "C", "label": "Une rente d'invalidité pour les enfants majeurs et une rente obsèques pour les ascendants", "correct": false },
+        { "key": "D", "label": "La rente éducation (enfants à charge puis sous condition d'études), la rente orphelin et la rente de conjoint (temporaire ou viagère), avec certificat de scolarité ou justificatifs de pension de réversion selon la rente", "correct": true }
+      ],
+      "explanation": "Le support recense les rentes éducation (enfants à charge puis sous condition d'études), orphelin et de conjoint (temporaire ou viagère), avec comme justificatifs les pièces décès, le RIB, et le certificat de scolarité ou les justificatifs relatifs à la pension de réversion selon la rente.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49, 58 et 74–85.",
+      "sourceExcerpt": "Rentes de survie : Éducation pour les enfants à charge (puis sous condition d'études), orphelin et rente de conjoint temporaire ou viagère. Justificatifs : Pièces décès, RIB, certificat de scolarité ou justificatifs relatifs à la pension de réversion selon la rente."
+    },
+    {
+      "code": "PERS-046",
+      "subTheme": "Prévoyance — Besoins selon l'âge et offres Macif",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment évoluent les besoins de prévoyance à la retraite selon le cours, et quelle solution Macif citée s'adresse spécifiquement aux indépendants ?",
+      "choices": [
+        { "key": "A", "label": "À la retraite, l'accent reste mis sur les indemnités journalières ; la solution pour indépendants s'appelle GEM", "correct": false },
+        { "key": "B", "label": "À la retraite, tout besoin de prévoyance disparaît ; Macif propose uniquement la prévoyance collective", "correct": false },
+        { "key": "C", "label": "À la retraite, le besoin est réévalué autour du décès, des obsèques et de la perte d'autonomie ; la solution citée pour les indépendants est la GPDI", "correct": true },
+        { "key": "D", "label": "À la retraite, le besoin principal est la rente d'invalidité professionnelle ; la solution pour indépendants est Macif Hospitalisation", "correct": false }
+      ],
+      "explanation": "Pour un actif, l'accent porte sur les IJ, la rente d'invalidité et le niveau de vie des proches ; à la retraite, le besoin est réévalué autour du décès, des obsèques et de la perte d'autonomie. Parmi les solutions Macif citées figure la GPDI pour les indépendants.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "Prévoyance (NT 10.2), p. 49, 58 et 74–85.",
+      "sourceExcerpt": "Pour un actif, accent sur IJ, rente d'invalidité et niveau de vie des proches. À la retraite, besoin réévalué autour du décès, des obsèques et de la perte d'autonomie. Solutions Macif citées : Contrat arrêt de travail, invalidité et rentes décès pour salariés, GPDI pour indépendants, garantie décès et prévoyance collective."
+    },
+    {
+      "code": "PERS-047",
+      "subTheme": "Dépendance — Chiffres repères et coûts",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels ordres de grandeur le support indique-t-il pour la dépendance en France (population, durée moyenne avant décès et coût mensuel repère) ?",
+      "choices": [
+        { "key": "A", "label": "4 millions de personnes dépendantes aujourd'hui, durée moyenne de 2,5 ans, coût repère de 1 200 € à domicile et 1 800 € en EHPAD", "correct": false },
+        { "key": "B", "label": "1,3 million de personnes dépendantes (dont deux tiers à domicile), durée moyenne avant décès de 4,4 ans, coût repère d'environ 1 800 €/mois à domicile et 2 300 €/mois en EHPAD (référence 2014)", "correct": true },
+        { "key": "C", "label": "1,3 million de personnes dépendantes (dont deux tiers en EHPAD), durée moyenne de 8 ans, coût repère de 2 300 €/mois à domicile", "correct": false },
+        { "key": "D", "label": "8 à 11 millions de personnes dépendantes, durée moyenne de 4,4 ans, coût entièrement couvert par l'APA moyenne de 450 €/mois", "correct": false }
+      ],
+      "explanation": "Le support indique 1,3 million de personnes dépendantes (dont deux tiers à domicile), une durée moyenne avant décès de 4,4 ans, 8 à 11 millions de proches aidants, une projection 2013 de 4 millions en 2050, et des coûts mensuels repères d'environ 1 800 € à domicile et 2 300 € en EHPAD (référence 2014).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3, référencé NT 10.4 dans les diapositives), p. 11–34.",
+      "sourceExcerpt": "Repères : 1,3 million de personnes dépendantes (dont deux tiers à domicile) ; durée moyenne avant décès : 4,4 ans ; 8 à 11 millions de proches aidants. [...] Repères mensuels : environ 1 800 € à domicile et 2 300 € en EHPAD (référence EHPAD de 2014)."
+    },
+    {
+      "code": "PERS-048",
+      "subTheme": "Dépendance — APA et déclenchement du contrat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une personne de 72 ans obtient l'APA versée par le département (ordre de grandeur moyen : 450 €/mois). Quel est l'effet de cette décision sur son contrat d'assurance dépendance ?",
+      "choices": [
+        { "key": "A", "label": "L'APA et la prestation d'assurance peuvent se cumuler, mais l'attribution de l'APA ne déclenche la rente que si le contrat s'appuie sur cette reconnaissance et si ses autres conditions sont remplies", "correct": true },
+        { "key": "B", "label": "L'attribution de l'APA déclenche automatiquement le versement de la rente de tout contrat dépendance, quelle que soit sa grille d'évaluation", "correct": false },
+        { "key": "C", "label": "L'APA et la rente d'assurance dépendance ne sont pas cumulables : le montant de l'APA est déduit de la rente", "correct": false },
+        { "key": "D", "label": "L'APA n'est versée qu'à partir de 65 ans et exclut tout cumul avec un capital premiers frais", "correct": false }
+      ],
+      "explanation": "En vigueur depuis 2002, l'APA est versée par le département à partir de 60 ans pour les GIR 1 à 4 et peut se cumuler avec la prestation d'assurance. Toutefois, son versement ne suffit à déclencher la rente que si le contrat retient cette reconnaissance et si ses autres conditions (carence, franchise, seuil de GIR) sont satisfaites.",
+      "trapNote": "Un contrat fondé sur les AVQ ou exigeant un GIR 3 ne verse pas automatiquement sa rente sur la seule obtention de l'APA (qui démarre au GIR 4).",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3, référencé NT 10.4 dans les diapositives), p. 11–34.",
+      "sourceExcerpt": "APA · l'aide publique : En vigueur depuis 2002, versée par le département à partir de 60 ans pour les GIR 1 à 4. Ordre de grandeur moyen : 450 €/mois. L'aide publique et la prestation d'assurance peuvent se cumuler. Le versement de l'APA ne suffit à déclencher la rente que si le contrat s'appuie sur cette reconnaissance et si ses autres conditions sont remplies."
+    },
+    {
+      "code": "PERS-049",
+      "subTheme": "Dépendance — Grille AGGIR et niveaux de GIR",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment est structurée la grille publique AGGIR selon le support de formation ?",
+      "choices": [
+        { "key": "A", "label": "Elle évalue 6 activités uniquement physiques et classe les personnes du GIR 1 (autonome) au GIR 6 (dépendance lourde)", "correct": false },
+        { "key": "B", "label": "Elle repose sur un test cognitif noté sur 30 points évaluant exclusivement la mémoire et le langage", "correct": false },
+        { "key": "C", "label": "Elle évalue 10 activités domestiques et classe la dépendance en quatre niveaux (GIR 1 à GIR 4)", "correct": false },
+        { "key": "D", "label": "Elle évalue 17 activités couvrant l'autonomie physique, psychique, domestique et sociale, du GIR 1 (dépendance la plus lourde) au GIR 6 (autonomie pour les actes essentiels)", "correct": true }
+      ],
+      "explanation": "La grille AGGIR comprend 17 activités (autonomie physique, psychique, domestique et sociale), codées selon ce que la personne accomplit seule, partiellement ou plus du tout, et classe du GIR 1 (dépendance la plus lourde) au GIR 6 (autonomie pour les actes essentiels).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3, référencé NT 10.4 dans les diapositives), p. 11–34.",
+      "sourceExcerpt": "AGGIR / GIR : Grille publique de 17 activités, couvrant l'autonomie physique, psychique, domestique et sociale. Codée selon ce que la personne accomplit seule, partiellement ou plus du tout. Classe du GIR 1 (dépendance la plus lourde) au GIR 6 (autonomie pour les actes essentiels)."
+    },
+    {
+      "code": "PERS-050",
+      "subTheme": "Dépendance — Lecture intermédiaire des GIR",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon la lecture intermédiaire des GIR présentée dans le cours, à quel niveau correspond une personne nécessitant une aide corporelle plusieurs fois par jour, et une autre nécessitant seulement une aide ponctuelle ?",
+      "choices": [
+        { "key": "A", "label": "Respectivement GIR 2 et GIR 4", "correct": false },
+        { "key": "B", "label": "Respectivement GIR 4 et GIR 6", "correct": false },
+        { "key": "C", "label": "Respectivement GIR 3 et GIR 5", "correct": true },
+        { "key": "D", "label": "Respectivement GIR 1 et GIR 3", "correct": false }
+      ],
+      "explanation": "Le support indique : GIR 2 (dépendance corporelle ou cognitive très importante), GIR 3 (aide corporelle plusieurs fois par jour), GIR 4 (aide aux transferts ou aux soins corporels et repas) et GIR 5 (aide ponctuelle, qui n'ouvre pas droit à l'APA).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3, référencé NT 10.4 dans les diapositives), p. 11–34.",
+      "sourceExcerpt": "Lecture intermédiaire des GIR : GIR 2 (dépendance corporelle ou cognitive très importante), GIR 3 (aide corporelle plusieurs fois par jour), GIR 4 (aide aux transferts ou aux soins corporels et repas), GIR 5 (aide ponctuelle)."
+    },
+    {
+      "code": "PERS-051",
+      "subTheme": "Dépendance — Actes de la vie quotidienne (AVQ)",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles activités font partie des six Actes de la vie quotidienne (AVQ) énumérés dans le cours ?",
+      "choices": [
+        { "key": "A", "label": "La toilette et l'habillage", "correct": true },
+        { "key": "B", "label": "L'alimentation et la continence", "correct": true },
+        { "key": "C", "label": "Les déplacements et les transferts", "correct": true },
+        { "key": "D", "label": "La gestion du budget et l'entretien ménager du logement", "correct": false }
+      ],
+      "explanation": "Les six AVQ cités dans le support sont la toilette, l'habillage, l'alimentation, la continence, les déplacements et les transferts. Certains contrats retiennent 4 ou 5 actes impossibles sans aide.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3, référencé NT 10.4 dans les diapositives), p. 11–34.",
+      "sourceExcerpt": "Actes de la vie quotidienne (AVQ) : Aide nécessaire pour la toilette, l'habillage, l'alimentation, la continence, les déplacements et les transferts."
+    },
+    {
+      "code": "PERS-052",
+      "subTheme": "Dépendance — Test de Folstein",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel est le rôle du test de Folstein dans l'évaluation de la dépendance selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Évaluer sur 17 activités la capacité physique de déplacement dans le logement", "correct": false },
+        { "key": "B", "label": "Compléter une grille grâce à un test cognitif sur 30 points (orientation, attention, mémoire, langage) afin d'apprécier la dépendance psychique", "correct": true },
+        { "key": "C", "label": "Remplacer obligatoirement la grille AGGIR pour l'attribution départementale de l'APA", "correct": false },
+        { "key": "D", "label": "Mesurer le taux d'incapacité permanente professionnelle en cas d'accident du travail", "correct": false }
+      ],
+      "explanation": "Le test de Folstein est un test cognitif sur 30 points portant notamment sur l'orientation, l'attention, la mémoire et le langage ; il peut compléter une grille pour apprécier la dépendance psychique.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3, référencé NT 10.4 dans les diapositives), p. 11–34.",
+      "sourceExcerpt": "Folstein : Test cognitif sur 30 points portant notamment sur l'orientation, l'attention, la mémoire et le langage. Peut compléter une grille pour apprécier la dépendance psychique."
+    },
+    {
+      "code": "PERS-053",
+      "subTheme": "Dépendance — Label GAD",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Que prévoit le label Garantie Autonomie Dépendance (GAD) selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Il impose la grille AGGIR aussi bien pour la dépendance lourde que pour la dépendance partielle", "correct": false },
+        { "key": "B", "label": "Il impose un référentiel commun de 2 AVQ pour la dépendance partielle et laisse la dépendance lourde libre", "correct": false },
+        { "key": "C", "label": "Il impose une rente minimale de 1 000 €/mois à domicile et de 1 650 €/mois en établissement", "correct": false },
+        { "key": "D", "label": "Il utilise les AVQ pour rapprocher les conditions de la dépendance lourde, mais le support ne fait état d'aucun référentiel imposé pour la dépendance partielle", "correct": true }
+      ],
+      "explanation": "Le label GAD s'appuie sur les AVQ pour harmoniser la définition de la dépendance lourde, tandis que le support précise qu'aucun référentiel n'est imposé pour la dépendance partielle.",
+      "trapNote": "Double nuance à retenir : le label GAD repose sur les AVQ (et non AGGIR) et ne fixe pas de référentiel imposé pour la dépendance partielle.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3, référencé NT 10.4 dans les diapositives), p. 11–34.",
+      "sourceExcerpt": "Le label Garantie Autonomie Dépendance (GAD) utilise les AVQ pour rapprocher les conditions de la dépendance lourde. Le support ne fait état d'aucun référentiel imposé pour la dépendance partielle."
+    },
+    {
+      "code": "PERS-054",
+      "subTheme": "Dépendance — Conditions de souscription Macif",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles conditions de souscription s'appliquent au contrat dépendance Macif cité dans le cours ?",
+      "choices": [
+        { "key": "A", "label": "Souscription de 40 à 70 ans inclus, en France métropolitaine, avec formalités médicales", "correct": true },
+        { "key": "B", "label": "Souscription sans limite d'âge et sans aucun questionnaire médical, comme en complémentaire santé", "correct": false },
+        { "key": "C", "label": "Souscription de 50 à 75 ans inclus, en France métropolitaine et outre-mer, sans formalités médicales", "correct": false },
+        { "key": "D", "label": "Souscription de 18 à 65 ans inclus, réservée aux sociétaires déjà titulaires d'un contrat d'assurance-vie", "correct": false }
+      ],
+      "explanation": "Dans l'exemple Macif présenté par le cours, la souscription est ouverte de 40 à 70 ans inclus, en France métropolitaine, avec formalités médicales.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 38–60 et 85.",
+      "sourceExcerpt": "Exemple Macif : souscription de 40 à 70 ans inclus, en France métropolitaine, avec formalités médicales."
+    },
+    {
+      "code": "PERS-055",
+      "subTheme": "Dépendance — Prestations Macif selon le GIR",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire titulaire d'une formule combinée Macif Dépendance est classé en GIR 4 par les services départementaux. Quelle prestation principale déclenche ce classement ?",
+      "choices": [
+        { "key": "A", "label": "La rente mensuelle revalorisée et viagère correspondant à sa formule à domicile", "correct": false },
+        { "key": "B", "label": "La moitié de la rente mensuelle viagère, complétée par un capital de 2 000 €", "correct": false },
+        { "key": "C", "label": "Le capital premiers frais de 4 000 € (selon conditions de la garantie), la rente mensuelle viagère se déclenchant à partir du GIR 3", "correct": true },
+        { "key": "D", "label": "Aucune prestation financière avant le classement en GIR 2", "correct": false }
+      ],
+      "explanation": "Chez Macif, le GIR 4 ouvre droit au capital premiers frais de 4 000 € (selon conditions de la garantie), tandis que le GIR 3 déclenche la rente mensuelle revalorisée et viagère selon la formule et le lieu de vie.",
+      "trapNote": "Ne pas confondre le seuil de l'APA (GIR 4) avec le déclenchement de la rente mensuelle chez Macif (GIR 3) : en GIR 4, Macif verse le capital premiers frais de 4 000 €.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 38–60 et 85.",
+      "sourceExcerpt": "Macif : - GIR 4 : capital premiers frais de 4 000 €, selon conditions de la garantie. - GIR 3 : rente mensuelle revalorisée et viagère, selon la formule et le lieu de vie."
+    },
+    {
+      "code": "PERS-056",
+      "subTheme": "Dépendance — Reconnaissance avant 60 ans et exonération",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un assuré Macif Dépendance âgé de 54 ans devient dépendant. Comment sa dépendance est-elle reconnue alors qu'il n'a pas encore l'âge de l'APA, et qu'advient-il de ses cotisations ?",
+      "choices": [
+        { "key": "A", "label": "Il doit attendre ses 60 ans pour être évalué par le département et continue de cotiser entre-temps", "correct": false },
+        { "key": "B", "label": "Macif s'appuie sur une expertise fondée sur la grille AGGIR avant 60 ans, et les cotisations sont exonérées dès la mise en jeu des garanties principales", "correct": true },
+        { "key": "C", "label": "La reconnaissance passe par le test de Folstein uniquement, et les cotisations restent dues pendant le versement de la rente", "correct": false },
+        { "key": "D", "label": "La garantie n'est acquise avant 60 ans qu'en cas d'accident du travail reconnu par la Sécurité sociale", "correct": false }
+      ],
+      "explanation": "Macif s'appuie sur la décision des services départementaux, ou sur une expertise fondée sur AGGIR avant 60 ans. Dès la mise en jeu des garanties principales, les cotisations sont exonérées.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 38–60 et 85.",
+      "sourceExcerpt": "Macif s'appuie sur la décision des services départementaux, ou sur une expertise fondée sur AGGIR avant 60 ans. Les cotisations sont exonérées dès la mise en jeu des garanties principales."
+    },
+    {
+      "code": "PERS-057",
+      "subTheme": "Dépendance — Formules Macif Domicile / Établissement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un assuré titulaire de la formule combinée Macif « Confort » (600 €/mois à domicile ; 1 000 €/mois en établissement) entre en EHPAD après deux ans à domicile. Quel montant mensuel de rente perçoit-il désormais ?",
+      "choices": [
+        { "key": "A", "label": "1 600 €/mois grâce au cumul des rentes domicile et établissement", "correct": false },
+        { "key": "B", "label": "750 €/mois, montant unique appliqué en établissement pour toutes les formules", "correct": false },
+        { "key": "C", "label": "600 €/mois, la rente initiale restant figée au moment de l'entrée en dépendance", "correct": false },
+        { "key": "D", "label": "1 000 €/mois, car le passage en établissement remplace la rente domicile par la rente établissement", "correct": true }
+      ],
+      "explanation": "Dans la gamme Macif, la formule Confort prévoit 600 €/mois à domicile et 1 000 €/mois en établissement. En formule combinée, le passage en établissement remplace la rente domicile par la rente établissement (sans cumul).",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 38–60 et 85.",
+      "sourceExcerpt": "En formule combinée, le passage en établissement remplace la rente domicile par la rente établissement. [...] Confort : 600 € / 1 000 €."
+    },
+    {
+      "code": "PERS-058",
+      "subTheme": "Dépendance — Carences et franchise Macif",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré souscrit Macif Dépendance en janvier 2026. Deux ans plus tard, une maladie d'Alzheimer entraîne sa perte d'autonomie. Quelle règle contractuelle s'applique ?",
+      "choices": [
+        { "key": "A", "label": "La garantie ne peut être mise en jeu car la carence est de 3 ans chez Macif pour une maladie neurodégénérative", "correct": true },
+        { "key": "B", "label": "La garantie joue après la franchise de 90 jours car la carence maladie est d'un an chez Macif", "correct": false },
+        { "key": "C", "label": "Aucune carence n'est prévue chez Macif dès lors que les formalités médicales ont été remplies à l'adhésion", "correct": false },
+        { "key": "D", "label": "La garantie verse uniquement la moitié de la rente pendant la troisième année", "correct": false }
+      ],
+      "explanation": "Chez Macif, la carence est de 3 ans pour une maladie neurodégénérative (comme Alzheimer ou Parkinson), 1 an pour une autre maladie, et sans carence en cas d'accident. Une franchise de 90 jours s'applique ensuite après le point de départ prévu au contrat.",
+      "trapNote": "Piège sur les trois délais de carence Macif Dépendance : 0 en cas d'accident, 1 an pour une maladie ordinaire, mais 3 ans pour une maladie neurodégénérative.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 38–60 et 85.",
+      "sourceExcerpt": "Chez Macif : carence de 3 ans pour une maladie neurodégénérative, 1 an pour une autre maladie, sans carence en cas d'accident. Franchise de 90 jours après le point de départ prévu au contrat."
+    },
+    {
+      "code": "PERS-059",
+      "subTheme": "Dépendance — Formes de garanties et effet de l'âge",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles affirmations sur les formes de contrats dépendance et l'effet de l'âge sur le tarif sont exactes selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Les points acquis dans un contrat collectif dépendance sont perdus dès le départ de l'entreprise", "correct": false },
+        { "key": "B", "label": "En collectif, des rentes viagères et des points conservés après le départ de l'entreprise peuvent être convertis en rente", "correct": true },
+        { "key": "C", "label": "La dépendance peut aussi être couverte comme garantie accessoire d'un contrat d'assurance-vie ou d'épargne-retraite", "correct": true },
+        { "key": "D", "label": "Dans l'exemple d'un autre assureur cité par le cours, le tarif pour une rente de 1 000 €/mois passe de 45 €/mois à 55 ans à 80 €/mois à 65 ans et 150 €/mois à 70 ans", "correct": true }
+      ],
+      "explanation": "Le cours présente la couverture individuelle (totale à 100 % / partielle en fraction), la couverture collective (rentes viagères et points conservés après départ de l'entreprise convertis en rente) et la garantie accessoire d'assurance-vie ou d'épargne-retraite, ainsi que la forte hausse du tarif avec l'âge (45 € à 55 ans, 80 € à 65 ans, 150 € à 70 ans).",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 38–60 et 85.",
+      "sourceExcerpt": "Collectif (rentes viagères et points conservés après départ de l'entreprise convertis en rente). Peut aussi être garantie accessoire d'assurance-vie ou d'épargne-retraite. [...] Effet de l'âge chez un autre assureur : tarif mensuel de 45 € (55 ans), 80 € (65 ans) ou 150 € (70 ans) pour une même rente de 1 000 €/mois en dépendance totale."
+    },
+    {
+      "code": "PERS-060",
+      "subTheme": "Dépendance — Exclusions citées",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels événements figurent parmi les exclusions de garantie citées dans le chapitre Dépendance du support ?",
+      "choices": [
+        { "key": "A", "label": "L'acte intentionnel ainsi que l'usage d'alcool ou de drogues", "correct": true },
+        { "key": "B", "label": "Les fractures et l'arthrose chez les assurés de plus de 70 ans", "correct": false },
+        { "key": "C", "label": "La guerre et le risque nucléaire", "correct": true },
+        { "key": "D", "label": "Certains sports pratiqués par l'assuré", "correct": true }
+      ],
+      "explanation": "Les exclusions citées en dépendance sont l'acte intentionnel, l'alcool ou les drogues, la guerre, le risque nucléaire et certains sports. En revanche, les fractures et l'arthrose figurent parmi les causes courantes de dépendance citées page 9.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 38–60 et 85.",
+      "sourceExcerpt": "Exclusions citées : acte intentionnel, alcool ou drogues, guerre, risque nucléaire et certains sports."
+    },
+    {
+      "code": "PERS-061",
+      "subTheme": "Dépendance — Service et cessation de la rente",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré perçoit déjà une rente de dépendance partielle lorsque son état s'aggrave et bascule en dépendance totale. Quelles règles s'appliquent à sa rente selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Il cumule désormais la rente de dépendance partielle et la rente de dépendance totale sans nouvelle démarche", "correct": false },
+        { "key": "B", "label": "La rente reste figée au niveau de la dépendance partielle, aucune réévaluation n'étant prévue", "correct": false },
+        { "key": "C", "label": "Une fois versée, la rente est définitivement acquise jusqu'au décès, même si l'assuré sort de l'état garanti", "correct": false },
+        { "key": "D", "label": "Un nouveau dossier permet de réévaluer l'aggravation, mais les rentes de dépendance totale et partielle ne se cumulent pas ; la rente cesse au décès ou à la sortie de l'état garanti", "correct": true }
+      ],
+      "explanation": "La rente est généralement mensuelle après franchise, soumise à un certificat de vie au moins annuel, réévaluable sur nouveau dossier en cas d'aggravation, et cesse au décès ou à la sortie de l'état garanti. Les rentes de dépendance totale et partielle ne se cumulent pas.",
+      "trapNote": "Double piège : non-cumul des rentes totale et partielle, et possibilité d'arrêt de la rente si l'assuré sort de l'état de dépendance garanti.",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 51–53, 60–77 et 85.",
+      "sourceExcerpt": "Certificat de vie au moins annuel, nouveau dossier pour réévaluer une aggravation, arrêt au décès ou à la sortie de l'état garanti. Les rentes de dépendance totale et partielle ne se cumulent pas."
+    },
+    {
+      "code": "PERS-062",
+      "subTheme": "Dépendance — Capital premiers frais et mutualisation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment le cours caractérise-t-il le capital premiers frais et le fonctionnement financier d'un contrat dépendance dédié ?",
+      "choices": [
+        { "key": "A", "label": "Le capital premiers frais constitue une épargne récupérable à tout moment si la perte d'autonomie ne survient pas", "correct": false },
+        { "key": "B", "label": "Le capital premiers frais est généralement libre d'emploi (sauf factures exigées au contrat) et forfaitaire (cumulable avec l'APA) ; dans un contrat dédié, les cotisations mutualisent le risque et la prestation dépend de la survenue de la perte d'autonomie", "correct": true },
+        { "key": "C", "label": "Le capital premiers frais suit un principe indemnitaire qui interdit tout cumul avec l'APA", "correct": false },
+        { "key": "D", "label": "Dans un contrat dédié, les cotisations sont remboursées aux héritiers si l'assuré décède sans avoir été dépendant", "correct": false }
+      ],
+      "explanation": "Le capital premiers frais (aménagement, déménagement, caution) est généralement libre d'emploi (bien que le contrat puisse demander des factures) et son caractère forfaitaire permet le cumul avec l'APA. Un contrat dédié repose sur la mutualisation du risque : la prestation dépend de la survenue de la perte d'autonomie.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 51–53, 60–77 et 85.",
+      "sourceExcerpt": "Capital : Souvent destiné aux premiers frais (aménagement, déménagement, caution), généralement libre d'emploi (le contrat peut demander des factures). Le principe forfaitaire permet le cumul avec l'APA. Dans un contrat dédié, les cotisations mutualisent le risque entre les assurés et la prestation dépend de la survenue de la perte d'autonomie."
+    },
+    {
+      "code": "PERS-063",
+      "subTheme": "Dépendance — Assistance Macif dès l'adhésion",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Avant même toute perte d'autonomie, quels services d'assistance Macif sont accessibles dès l'adhésion selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Prévention, plateforme d'auto-évaluation, coaching, bilan social, ainsi qu'une assistance en cas d'hospitalisation (> 24 h ou > 48 h selon le service) ou d'immobilisation imprévue (> 5 jours)", "correct": true },
+        { "key": "B", "label": "Bilan de l'habitat avec ergothérapeute et enveloppe de 50 unités d'aide à domicile utilisables librement sans perte d'autonomie", "correct": false },
+        { "key": "C", "label": "Uniquement une ligne d'information téléphonique, les services d'hospitalisation ne jouant qu'en GIR 3", "correct": false },
+        { "key": "D", "label": "Aide au déménagement et 5 allers-retours par an pour les proches dès le premier mois d'adhésion", "correct": false }
+      ],
+      "explanation": "Dès l'adhésion, l'assistance Macif comprend la prévention, une plateforme d'auto-évaluation, du coaching, un bilan social (nutrition, activité physique, budget, habitat) et une assistance en cas d'hospitalisation (> 24 h ou > 48 h selon le service) ou d'immobilisation imprévue (> 5 jours).",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 51–53, 60–77 et 85.",
+      "sourceExcerpt": "Dès l'adhésion : Prévention, plateforme d'auto-évaluation, coaching, bilan social (nutrition, activité physique, budget, habitat). Assistance en cas d'hospitalisation (> 24 h ou > 48 h selon le service) ou d'immobilisation imprévue (> 5 jours)."
+    },
+    {
+      "code": "PERS-064",
+      "subTheme": "Dépendance — Calcul de l'enveloppe d'unités Macif à domicile",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En situation de dépendance à domicile, un assuré Macif dispose de son enveloppe annuelle de 50 unités. Il utilise 10 heures d'auxiliaire de vie et 5 livraisons de repas. Combien d'heures d'aide à domicile peut-il encore mobiliser sur les 12 mois ?",
+      "choices": [
+        { "key": "A", "label": "35 heures d'aide à domicile", "correct": false },
+        { "key": "B", "label": "25 heures d'aide à domicile", "correct": false },
+        { "key": "C", "label": "20 heures d'aide à domicile", "correct": true },
+        { "key": "D", "label": "10 heures d'aide à domicile", "correct": false }
+      ],
+      "explanation": "L'enveloppe comprend 50 unités sur 12 mois : 1 unité = 1 heure d'aide à domicile, mais 2 unités = 1 heure d'auxiliaire de vie ou 1 livraison de repas. Les 10 h d'auxiliaire de vie (20 unités) et 5 livraisons de repas (10 unités) consomment 30 unités, laissant 20 unités, soit 20 heures d'aide à domicile.",
+      "trapNote": "Piège de pondération : 1 heure d'auxiliaire de vie et 1 livraison de repas consomment chacune 2 unités (et non 1 unité comme l'aide à domicile).",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 51–53, 60–77 et 85.",
+      "sourceExcerpt": "Enveloppe de 50 unités sur 12 mois : 1 unité par heure d'aide à domicile et 2 unités pour 1 heure d'auxiliaire de vie ou 1 livraison de repas."
+    },
+    {
+      "code": "PERS-065",
+      "subTheme": "Dépendance — Assistance Macif à domicile et en établissement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels services spécifiques l'assistance Macif prévoit-elle respectivement en cas de dépendance à domicile et lors de l'entrée en établissement ?",
+      "choices": [
+        { "key": "A", "label": "À domicile : 5 allers-retours pour l'aidant ; en établissement : téléassistance prise en charge 3 mois", "correct": false },
+        { "key": "B", "label": "À domicile : prise en charge du loyer pendant 3 mois ; en établissement : bilan de l'habitat avec ergothérapeute", "correct": false },
+        { "key": "C", "label": "À domicile : téléassistance pendant 12 mois ; en établissement : 50 unités d'aide au ménage sur 12 mois", "correct": false },
+        { "key": "D", "label": "À domicile : bilan habitat avec ergothérapeute, téléassistance (installation + 3 mois) et soutien administratif/social ; en établissement : aide au déménagement, nettoyage du logement quitté et 5 allers-retours sur 12 mois pour l'aidant ou le proche", "correct": true }
+      ],
+      "explanation": "En dépendance à domicile, Macif inclut notamment le bilan de l'habitat avec ergothérapeute, la téléassistance (installation et 3 mois) et le soutien administratif et social. À l'entrée en établissement, elle prévoit l'aide au déménagement et au nettoyage du logement quitté, ainsi que l'aide à la mobilité de l'aidant ou du proche (5 allers-retours sur les 12 mois suivant l'entrée).",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 51–53, 60–77 et 85.",
+      "sourceExcerpt": "Dépendance à domicile : Bilan de l'habitat avec ergothérapeute, téléassistance (installation et 3 mois), soutien administratif et social. [...] Entrée en établissement : Aide au déménagement et au nettoyage du logement quitté. Aide à la mobilité de l'aidant ou du proche, avec 5 allers-retours sur les 12 mois suivant l'entrée."
+    },
+    {
+      "code": "PERS-066",
+      "subTheme": "Dépendance — Dispositif aidants et aidés",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles affirmations décrivent exactement le dispositif aidants et aidés présenté dans le support Dépendance ?",
+      "choices": [
+        { "key": "A", "label": "Il propose une aide à domicile ou un relais par un proche en cas de répit prescrit ou d'indisponibilité de l'aidant", "correct": true },
+        { "key": "B", "label": "Il est strictement réservé à l'entourage de l'assuré devenu dépendant : l'assuré ne peut pas y recourir s'il est lui-même aidant", "correct": false },
+        { "key": "C", "label": "Il inclut un bilan social, une aide aux démarches ou un soutien psychologique, que l'assuré soit lui-même aidant ou bénéficie du dispositif pour son propre aidant", "correct": true },
+        { "key": "D", "label": "Il remplace le versement mensuel de la rente dépendance pendant la durée du répit", "correct": false }
+      ],
+      "explanation": "Le dispositif aidants et aidés offre aide à domicile ou relais par un proche en cas de répit prescrit ou d'indisponibilité de l'aidant, bilan social, aide aux démarches ou soutien psychologique. L'assuré peut lui-même être aidant ou en bénéficier pour son propre aidant.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "Dépendance (fichier NT 10.3), p. 51–53, 60–77 et 85.",
+      "sourceExcerpt": "Dispositif aidants et aidés : Aide à domicile ou relais par un proche en cas de répit prescrit ou d'indisponibilité de l'aidant, bilan social, aide aux démarches ou soutien psychologique. L'assuré peut lui-même être aidant ou bénéficier du dispositif pour son propre aidant."
+    },
+    {
+      "code": "PERS-067",
+      "subTheme": "Emprunteur — Quotité, TAEG et garantie décès",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Deux co-emprunteurs ont un capital restant dû de 100 000 € avec une quotité décès de 50 % sur chaque tête. Si l'un des deux décède, quel montant l'assureur verse-t-il et à qui ?",
+      "choices": [
+        { "key": "A", "label": "100 000 € versés au co-emprunteur survivant pour solder le prêt", "correct": false },
+        { "key": "B", "label": "50 000 € versés directement à la banque (capital restant dû × quotité)", "correct": true },
+        { "key": "C", "label": "50 000 € versés aux héritiers du défunt selon l'ordre de la Sécurité sociale", "correct": false },
+        { "key": "D", "label": "100 000 € versés à la banque, la quotité ne s'appliquant qu'en cas d'ITT", "correct": false }
+      ],
+      "explanation": "La quotité est la part du prêt assurée sur une personne pour une garantie. En décès (garantie minimale), l'assureur verse à la banque le capital restant dû × quotité, soit 100 000 € × 50 % = 50 000 € dans l'exemple du cours.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 16–26.",
+      "sourceExcerpt": "Décès : Garantie minimale. Capital restant dû × quotité, versé à la banque. Exemple : capital 100 000 € × quotité 50 % = 50 000 €."
+    },
+    {
+      "code": "PERS-068",
+      "subTheme": "Emprunteur — Couverture du suicide la première année",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un emprunteur assuré pour l'achat de sa résidence principale se suicide 8 mois après la prise d'effet de son contrat d'assurance emprunteur. Quelle règle spécifique s'applique selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Le suicide pendant la première année est couvert jusqu'à 120 000 € pour la résidence principale", "correct": true },
+        { "key": "B", "label": "Le suicide est intégralement exclu pendant la première année sans aucune exception, comme en prévoyance individuelle", "correct": false },
+        { "key": "C", "label": "Le suicide pendant la première année est couvert sans plafond, quel que soit l'objet du prêt immobilier", "correct": false },
+        { "key": "D", "label": "Le suicide pendant la première année est couvert jusqu'à 200 000 €, y compris pour un investissement locatif", "correct": false }
+      ],
+      "explanation": "Contrairement à la règle générale d'exclusion du suicide la première année en prévoyance, en assurance emprunteur le cours précise que le suicide est couvert dès la première année jusqu'à 120 000 € lorsqu'il s'agit de la résidence principale.",
+      "trapNote": "Exception emblématique de l'assurance emprunteur : ne pas transposer mécaniquement l'exclusion totale du suicide la 1re année de la prévoyance (résidence principale couverte jusqu'à 120 000 €).",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 16–26.",
+      "sourceExcerpt": "Couverture du suicide la 1re année jusqu'à 120 000 € pour la résidence principale."
+    },
+    {
+      "code": "PERS-069",
+      "subTheme": "Emprunteur — Garantie PTIA",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment se déclenche et se règle la garantie PTIA en assurance emprunteur selon le tableau du support ?",
+      "choices": [
+        { "key": "A", "label": "Elle prend en charge temporairement les mensualités après 90 jours de franchise et maintient le contrat en vigueur", "correct": false },
+        { "key": "B", "label": "Elle intervient à partir de 33 % d'invalidité fonctionnelle et verse une rente mensuelle à l'emprunteur", "correct": false },
+        { "key": "C", "label": "Elle suppose l'impossibilité définitive d'exercer une activité rémunératrice et le besoin d'aide pour les actes courants ; elle règle le capital restant dû × quotité et met fin au contrat de l'assuré", "correct": true },
+        { "key": "D", "label": "Elle est indépendante de la garantie décès et permet un second remboursement du capital lors du décès ultérieur", "correct": false }
+      ],
+      "explanation": "Liée au décès, la PTIA (impossibilité définitive d'exercer une activité rémunératrice et besoin d'aide pour les actes courants) déclenche le versement du capital restant dû × quotité et met fin au contrat de l'assuré.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 16–26.",
+      "sourceExcerpt": "PTIA : Impossibilité définitive d'exercer une activité rémunératrice et besoin d'aide pour les actes courants. Capital restant dû × quotité. Le paiement met fin au contrat de l'assuré. Garantie liée au décès."
+    },
+    {
+      "code": "PERS-070",
+      "subTheme": "Emprunteur — Indemnitaire vs Forfaitaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un emprunteur assuré à 100 % sur une mensualité de 1 300 € percevait 2 000 € de revenu. Pendant son arrêt de travail, il reçoit 1 000 € de l'Assurance Maladie et 1 000 € de sa prévoyance. Que verse l'assurance emprunteur en mode indemnitaire contre le mode forfaitaire ?",
+      "choices": [
+        { "key": "A", "label": "1 300 € dans les deux modes, car la quotité assurée est de 100 %", "correct": false },
+        { "key": "B", "label": "650 € en mode indemnitaire et 1 300 € en mode forfaitaire", "correct": false },
+        { "key": "C", "label": "1 300 € en mode indemnitaire et 0 € en mode forfaitaire", "correct": false },
+        { "key": "D", "label": "0 € en mode indemnitaire (revenu déjà intégralement compensé) contre 1 300 € en mode forfaitaire", "correct": true }
+      ],
+      "explanation": "En mode indemnitaire, l'assureur ne compense que la perte de revenu : le revenu de 2 000 € étant déjà couvert par 1 000 € d'Assurance Maladie + 1 000 € de prévoyance, l'indemnité est de 0 €. En mode forfaitaire, la mensualité de 1 300 € est réglée selon la quotité (100 % = 1 300 €).",
+      "trapNote": "Point de comparaison fondamental en ITT/invalidité : un contrat indemnitaire peut verser 0 € malgré une quotité à 100 % si le revenu est déjà maintenu par ailleurs.",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 16–26.",
+      "sourceExcerpt": "Exemple indemnitaire : 0 € — revenu de 2 000 € déjà compensé par 1 000 € d'Assurance Maladie et 1 000 € de prévoyance. Exemple forfaitaire : 1 300 € — mensualité de 1 300 € réglée avec quotité 100 %."
+    },
+    {
+      "code": "PERS-071",
+      "subTheme": "Emprunteur — IPT / IPP et barème contractuel",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Comment le taux d'invalidité permanente (IPT / IPP) est-il déterminé en assurance emprunteur selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "L'assureur est tenu d'appliquer automatiquement la catégorie d'invalidité retenue par la Sécurité sociale", "correct": false },
+        { "key": "B", "label": "Il repose sur un taux contractuel combinant capacités professionnelle et fonctionnelle selon le barème du contrat (seuils usuels autour de 66 % et 33 %), qui peut différer du régime de base", "correct": true },
+        { "key": "C", "label": "Il mesure uniquement la capacité fonctionnelle, avec des seuils légaux uniformes de 50 % et 80 %", "correct": false },
+        { "key": "D", "label": "Il correspond toujours au taux d'incapacité permanente AT/MP majoré de 10 points", "correct": false }
+      ],
+      "explanation": "En assurance emprunteur, l'IPT (seuil usuel autour de 66 %) et l'IPP (autour de 33 %) reposent sur un taux contractuel combinant capacités professionnelle et fonctionnelle selon le barème propre au contrat, qui peut différer de la décision du régime de base.",
+      "trapNote": "Ne jamais supposer qu'une invalidité de catégorie 2 de la Sécurité sociale entraîne automatiquement une IPT en assurance emprunteur : le barème contractuel croisé est autonome.",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 16–26.",
+      "sourceExcerpt": "IPT / IPP : Invalidité permanente totale ou partielle sur taux contractuel. Seuils usuels autour de 66 % et 33 %. Taux combinant capacités professionnelle et fonctionnelle selon barème du contrat (peut différer du régime de base)."
+    },
+    {
+      "code": "PERS-072",
+      "subTheme": "Emprunteur — Points de vigilance ITT et Perte d'emploi",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels éléments essentiels faut-il vérifier sur les garanties ITT et Perte d'emploi d'un contrat d'assurance emprunteur selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "En ITT : l'appréciation dans la profession exercée vs toute profession, la couverture des inactifs et le temps partiel thérapeutique", "correct": true },
+        { "key": "B", "label": "En ITT : l'absence systématique de toute franchise sur l'ensemble des contrats du marché", "correct": false },
+        { "key": "C", "label": "En perte d'emploi : le caractère obligatoire imposé par la loi sur tous les crédits immobiliers", "correct": false },
+        { "key": "D", "label": "En perte d'emploi : le CDI, le type de licenciement, l'indemnisation chômage, les délais de carence et franchise ainsi que la durée maximale par sinistre et sur le contrat", "correct": true }
+      ],
+      "explanation": "En ITT (arrêt continu prescrit dépassant la franchise, souvent 90 jours), il faut vérifier la profession prise en compte (exercée vs toute profession), le mode forfaitaire vs indemnitaire, la couverture des inactifs et le temps partiel thérapeutique. La perte d'emploi, généralement optionnelle, dépend du CDI, du licenciement, du chômage indemnisé, de la carence, de la franchise et des durées maximales.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 16–26.",
+      "sourceExcerpt": "ITT : Accident ou maladie garanti, arrêt continu prescrit dépassant la franchise (souvent 90 jours). [...] Vérifier profession prise en compte, couverture des inactifs et temps partiel thérapeutique. Perte d'emploi : Optionnelle en général. CDI, type de licenciement et indemnisation chômage selon contrat. Part de mensualité, après carence et franchise, durée maximale par sinistre et sur le contrat."
+    },
+    {
+      "code": "PERS-073",
+      "subTheme": "Emprunteur — Choix, substitution et délai bancaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quand un emprunteur immobilier peut-il changer son assurance emprunteur, et sous quel délai la banque doit-elle répondre à la réception du contrat alternatif ?",
+      "choices": [
+        { "key": "A", "label": "Avant la signature de l'offre puis à tout moment après la signature ; la banque répond sous 10 jours ouvrés et établit l'avenant si elle accepte", "correct": true },
+        { "key": "B", "label": "Uniquement à la date anniversaire annuelle du contrat ; la banque dispose de 30 jours calendaires pour répondre", "correct": false },
+        { "key": "C", "label": "Uniquement durant la première année du prêt ; la banque répond sous 15 jours ouvrables", "correct": false },
+        { "key": "D", "label": "À tout moment après la première année ; la banque dispose de 10 jours calendaires et peut facturer des frais d'avenant", "correct": false }
+      ],
+      "explanation": "L'emprunteur peut présenter un autre contrat avant la signature de l'offre de prêt, puis demander la substitution à tout moment après la signature. La banque dispose de 10 jours ouvrés à réception du contrat alternatif pour répondre (et établir l'avenant en cas d'accord), sans frais.",
+      "trapNote": null,
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 27–39 et 44.",
+      "sourceExcerpt": "Avant la signature de l'offre de prêt : l'emprunteur peut présenter un autre contrat. Pendant (après la signature) : l'assuré peut demander la substitution à tout moment. Sous 10 jours ouvrés : la banque répond à réception du contrat alternatif et établit l'avenant si elle accepte."
+    },
+    {
+      "code": "PERS-074",
+      "subTheme": "Emprunteur — Effet de la résiliation et obligations bancaires",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une banque accepte la demande de substitution d'assurance emprunteur. Quand intervient la résiliation du contrat initial et que lui est-il interdit de faire ?",
+      "choices": [
+        { "key": "A", "label": "La résiliation prend effet un mois après l'accord, et la banque peut facturer uniquement l'édition de l'avenant", "correct": false },
+        { "key": "B", "label": "La résiliation prend effet immédiatement dès l'envoi de la demande, et la banque peut ajuster le taux du crédit si le coût baisse", "correct": false },
+        { "key": "C", "label": "La résiliation intervient 10 jours après réception de la décision par l'assureur (ou à la date d'effet du nouveau contrat si postérieure), et la banque ne peut ni modifier le taux ou les conditions du crédit ni facturer l'analyse ou l'avenant", "correct": true },
+        { "key": "D", "label": "La résiliation prend effet à l'échéance annuelle suivante, et en cas de refus le contrat initial est suspendu pendant 10 jours ouvrés", "correct": false }
+      ],
+      "explanation": "En cas d'accord, la résiliation intervient 10 jours après réception de la décision par l'assureur ou à la date d'effet du nouveau contrat si elle est postérieure. La banque ne peut modifier ni le taux ni les conditions du crédit, ni facturer l'analyse ou l'avenant. En cas de refus, le contrat initial reste en vigueur.",
+      "trapNote": "Ne pas confondre les 10 jours ouvrés de réponse de la banque avec la date de résiliation : 10 jours après réception de la décision par l'assureur, ou la date d'effet du nouveau contrat si postérieure.",
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 27–39 et 44.",
+      "sourceExcerpt": "La banque ne peut modifier le taux ou les conditions du crédit ni facturer l'analyse ou l'avenant. En cas d'accord, la résiliation intervient 10 jours après réception de la décision par l'assureur ou à la date d'effet du nouveau contrat si postérieure. En cas de refus, le contrat initial reste en vigueur."
+    },
+    {
+      "code": "PERS-075",
+      "subTheme": "Emprunteur — Équivalence des garanties (CCSF)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans la liste des critères d'équivalence du CCSF (18 critères en décès/PTIA/incapacité/invalidité et 8 en perte d'emploi), combien de critères au maximum la banque peut-elle exiger pour accepter un contrat alternatif ?",
+      "choices": [
+        { "key": "A", "label": "L'intégralité des 18 critères principaux et des 8 critères perte d'emploi, même si son propre contrat ne les propose pas", "correct": false },
+        { "key": "B", "label": "Au maximum 12 critères sur 18 et 5 critères sur 8, librement choisis par la banque", "correct": false },
+        { "key": "C", "label": "Au maximum 11 critères sur 18 et 4 critères sur 8, même au-delà des garanties de son propre contrat groupe", "correct": false },
+        { "key": "D", "label": "Au maximum 11 critères sur 18 et 4 critères sur 8, dans la limite de ce que propose son propre contrat", "correct": true }
+      ],
+      "explanation": "La banque peut sélectionner au maximum 11 critères sur les 18 de la liste décès/PTIA/incapacité/invalidité et 4 critères sur les 8 de la liste perte d'emploi, et toujours dans la limite des garanties effectivement offertes par son propre contrat.",
+      "trapNote": "Double verrou du CCSF : plafond numérique (11/18 et 4/8) ET interdiction pour la banque d'exiger davantage que ce que propose son propre contrat.",
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 27–39 et 44.",
+      "sourceExcerpt": "Équivalence CCSF : 18 critères décès, PTIA, incapacité et invalidité, et 8 en perte d'emploi. La banque peut en exiger 11 sur 18 et 4 sur 8 au maximum, dans la limite de ce que propose son propre contrat."
+    },
+    {
+      "code": "PERS-076",
+      "subTheme": "Emprunteur — Familles de critères CCSF",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels critères font partie de la grille d'équivalence CCSF présentée dans le support ?",
+      "choices": [
+        { "key": "A", "label": "Le niveau de rémunération du courtier et le montant du capital social de l'assureur", "correct": false },
+        { "key": "B", "label": "Toutes garanties : sports pratiqués, déplacements à l'étranger (privés, pro, humanitaires) et durée de couverture au regard de l'âge en fin de prêt", "correct": true },
+        { "key": "C", "label": "Incapacité/invalidité : franchise, profession exercée, forfait ou perte de revenu, couverture des inactifs, temps partiel thérapeutique, IPP dès 33 %, conditions dos et affections psychiatriques", "correct": true },
+        { "key": "D", "label": "Perte d'emploi : âge et durée de couverture, ancienneté en CDI, carence et franchise, durée par sinistre et totale, part de l'échéance payée et lien avec perte de revenu", "correct": true }
+      ],
+      "explanation": "Le support regroupe les critères CCSF en trois ensembles : toutes garanties (sports, déplacements à l'étranger, durée/âge), incapacité/invalidité (franchise, profession, forfait/perte de revenu, inactifs, TPT, IPP dès 33 %, dos et psy) et perte d'emploi (âge/durée, ancienneté CDI, carence/franchise, durées, part payée, lien perte de revenu).",
+      "trapNote": null,
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 27–39 et 44.",
+      "sourceExcerpt": "Toutes garanties : sports pratiqués, déplacements à l'étranger (privés, pro, humanitaires), durée de couverture au regard de l'âge en fin de prêt. Incapacité/invalidité : franchise, profession exercée, forfait ou perte de revenu, couverture des inactifs, temps partiel thérapeutique, IPP à partir de 33 %, conditions dos et affections psychiatriques. Perte d'emploi : âge et durée de couverture, ancienneté en CDI, carence et franchise, durée par sinistre et durée totale, part de l'échéance payée, lien avec perte de revenu."
+    },
+    {
+      "code": "PERS-077",
+      "subTheme": "Emprunteur — Documents et présentation du coût",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels documents et indicateurs de coût doivent être remis à l'emprunteur pour comparer les offres d'assurance emprunteur selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "DIPA et conditions particulières, avec coût présenté uniquement en euros sur la durée totale du prêt", "correct": false },
+        { "key": "B", "label": "Devis, note d'information et FSI (fiche standardisée d'information), avec coût présenté en TAEA, en euros sur 8 ans, sur toute la durée du prêt et par échéance, plus rappel annuel de la faculté de résiliation", "correct": true },
+        { "key": "C", "label": "Devis et FSI uniquement, avec coût présenté en TAEG sur 5 ans et sur 10 ans", "correct": false },
+        { "key": "D", "label": "Attestation d'équivalence bancaire et notice, avec coût affiché en pourcentage du capital initial sur 10 ans", "correct": false }
+      ],
+      "explanation": "La comparabilité repose sur trois documents (devis, note d'information, FSI) et une présentation du coût en TAEA, en euros sur 8 ans, sur toute la durée du prêt et par échéance, complétée par un rappel annuel de la faculté de résiliation et de ses modalités.",
+      "trapNote": null,
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 27–39 et 44.",
+      "sourceExcerpt": "Documents et comparabilité du prix : Devis + note d'information + FSI (fiche standardisée d'information). Coût présenté en TAEA, en euros sur 8 ans et sur toute la durée du prêt, puis par échéance. Rappel annuel de la faculté de résiliation et ses modalités."
+    },
+    {
+      "code": "PERS-078",
+      "subTheme": "Emprunteur — Périmètre et engagement de l'assureur",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Que précise le support au sujet du périmètre d'encadrement des prêts et de l'engagement de l'assureur emprunteur ?",
+      "choices": [
+        { "key": "A", "label": "Le prêt professionnel ne bénéficie pas du même encadrement que le crédit immobilier, l'offre GEM exclut les prêts à la consommation, et l'assureur est engagé sur la durée du prêt sans pouvoir résilier pour aggravation du risque", "correct": true },
+        { "key": "B", "label": "Les prêts professionnels et à la consommation relèvent exactement du même encadrement que le crédit immobilier et sont tous éligibles à l'offre GEM", "correct": false },
+        { "key": "C", "label": "L'assureur emprunteur peut résilier le contrat à l'échéance annuelle en cas d'aggravation de l'état de santé de l'emprunteur", "correct": false },
+        { "key": "D", "label": "Seul le crédit à la consommation bénéficie de la substitution à tout moment dans le cadre de GEM", "correct": false }
+      ],
+      "explanation": "Le support indique que l'assureur est engagé sur la durée du prêt et ne peut résilier pour aggravation du risque, que le prêt professionnel ne bénéficie pas du même encadrement que le crédit immobilier, et que l'offre GEM exclut les prêts à la consommation.",
+      "trapNote": null,
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 27–39 et 44.",
+      "sourceExcerpt": "L'assureur est engagé sur la durée du prêt et ne peut résilier pour aggravation du risque. [...] Périmètre : Le prêt professionnel ne bénéficie pas du même encadrement que le crédit immobilier. L'offre GEM exclut les prêts à la consommation."
+    },
+    {
+      "code": "PERS-079",
+      "subTheme": "Emprunteur — Dispense de questionnaire de santé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Deux conjoints empruntent ensemble 350 000 € pour un crédit immobilier avec une quotité de 50 % chacun (soit 175 000 € assurés par personne) et une fin de prêt à leurs 58 ans, sans autre prêt immobilier assuré. Peuvent-ils bénéficier de la dispense de questionnaire de santé ?",
+      "choices": [
+        { "key": "A", "label": "Non, car le montant total du prêt dépasse 200 000 €", "correct": false },
+        { "key": "B", "label": "Non, car la dispense exige une fin de prêt avant 55 ans", "correct": false },
+        { "key": "C", "label": "Oui, car les seuils (capital assuré cumulé ≤ 200 000 € et fin de prêt avant 60 ans) s'apprécient par emprunteur assuré", "correct": true },
+        { "key": "D", "label": "Uniquement pour l'un des deux co-emprunteurs, le second devant remplir un questionnaire complet", "correct": false }
+      ],
+      "explanation": "La dispense de questionnaire de santé s'applique aux crédits immobiliers concernés lorsque le capital assuré cumulé est inférieur ou égal à 200 000 € et que la fin du prêt intervient avant 60 ans, ces seuils étant appréciés par emprunteur assuré (ici 175 000 € et 58 ans chacun).",
+      "trapNote": "Piège classique : le plafond de 200 000 € s'apprécie sur le capital assuré cumulé PAR emprunteur assuré (et non sur le montant global du prêt du couple).",
+      "sourcePdfPage": 14,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 37–39 et 55–60.",
+      "sourceExcerpt": "Dispense de questionnaire : Crédit immobilier concerné, capital assuré cumulé ≤ 200 000 € et fin de prêt avant 60 ans (seuils appréciés par emprunteur assuré)."
+    },
+    {
+      "code": "PERS-080",
+      "subTheme": "Emprunteur — Convention AERAS",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels repères d'éligibilité et quel mécanisme d'examen le support associe-t-il à la convention AERAS ?",
+      "choices": [
+        { "key": "A", "label": "Crédit immobilier uniquement, capital ≤ 200 000 €, fin de prêt avant 60 ans, examen unique sans grille de référence", "correct": false },
+        { "key": "B", "label": "Prêt immobilier ou professionnel, fin du prêt avant 71 ans et capital assuré ≤ 420 000 €, avec 2e analyse après un 1er refus puis 3e niveau si éligible et grille de référence pour pathologies et stades listés", "correct": true },
+        { "key": "C", "label": "Prêt à la consommation ou immobilier, fin du prêt avant 75 ans et capital ≤ 500 000 €, sans aucune surprime possible", "correct": false },
+        { "key": "D", "label": "Prêt immobilier ou professionnel, fin du prêt avant 65 ans et capital ≤ 320 000 €, limité à deux niveaux d'analyse", "correct": false }
+      ],
+      "explanation": "La convention AERAS (risque aggravé de santé) prévoit une 2e analyse après un 1er refus, puis un 3e niveau si éligible, ainsi qu'une grille de référence pour pathologies et stades listés. Ses repères sont : prêt immobilier ou professionnel, fin du prêt avant 71 ans et capital assuré ≤ 420 000 €.",
+      "trapNote": null,
+      "sourcePdfPage": 14,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 37–39 et 55–60.",
+      "sourceExcerpt": "Convention AERAS : Risque aggravé de santé, 2e analyse après 1er refus, puis 3e niveau si éligible. Grille de référence pour pathologies et stades listés. Repères : prêt immobilier ou professionnel, fin du prêt avant 71 ans et capital assuré ≤ 420 000 €."
+    },
+    {
+      "code": "PERS-081",
+      "subTheme": "Emprunteur — Droit à l'oubli",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un emprunteur sollicite un crédit immobilier de 550 000 € et a achevé son protocole thérapeutique pour un cancer il y a 6 ans, sans rechute (âge de fin respecté). Doit-il déclarer cet antécédent dans le questionnaire de santé ?",
+      "choices": [
+        { "key": "A", "label": "Oui, car le capital assuré dépasse le plafond de 200 000 €", "correct": false },
+        { "key": "B", "label": "Oui, car le capital assuré dépasse le plafond AERAS de 420 000 €", "correct": false },
+        { "key": "C", "label": "Oui, car le délai du droit à l'oubli est de 10 ans après la fin du protocole pour les cancers", "correct": false },
+        { "key": "D", "label": "Non, car le droit à l'oubli couvre les anciens cancers et hépatites C dont le protocole est terminé depuis plus de 5 ans sans rechute, sans plafond de capital", "correct": true }
+      ],
+      "explanation": "Le droit à l'oubli dispense de déclarer les anciens cancers et hépatites C lorsque le protocole thérapeutique est terminé depuis plus de 5 ans sans rechute (avec respect de l'âge de fin applicable), et ce sans aucun plafond de capital.",
+      "trapNote": "Ne pas confondre les plafonds de capital : ≤ 200 000 € (dispense de questionnaire), ≤ 420 000 € (AERAS), mais AUCUN plafond de capital pour le droit à l'oubli !",
+      "sourcePdfPage": 14,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 37–39 et 55–60.",
+      "sourceExcerpt": "Droit à l'oubli : Anciens cancers et hépatites C non déclarés lorsque le protocole est terminé depuis plus de 5 ans, sans rechute et avec respect de l'âge de fin applicable. Sans plafond de capital."
+    },
+    {
+      "code": "PERS-082",
+      "subTheme": "Emprunteur — Écrêtement de surprime AERAS et PTZ",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel mécanisme limite le coût d'une surprime dans le dispositif AERAS selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Un écrêtement sous conditions (y compris de ressources) au-delà d'un impact de 1,4 point sur le TAEG, ainsi que l'absence de surprime pour les prêts à taux zéro (PTZ) dans ce dispositif", "correct": true },
+        { "key": "B", "label": "Un plafonnement automatique à 2 points de TAEA sans condition de ressources, y compris pour les prêts professionnels", "correct": false },
+        { "key": "C", "label": "Une prise en charge intégrale de toute surprime par la banque dès lors que le taux dépasse 1 % du capital", "correct": false },
+        { "key": "D", "label": "Un écrêtement au-delà de 0,5 point de TAEG, mais les prêts à taux zéro restent soumis aux surprimes ordinaires", "correct": false }
+      ],
+      "explanation": "Le dispositif AERAS prévoit un écrêtement de surprime sous conditions (y compris de ressources) au-delà d'un impact de 1,4 point sur le TAEG, et l'absence de surprime pour les prêts à taux zéro (PTZ) dans ce dispositif.",
+      "trapNote": null,
+      "sourcePdfPage": 14,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 37–39 et 55–60.",
+      "sourceExcerpt": "Surprime et AERAS : Écrêtement sous conditions (y compris de ressources) au-delà d'un impact de 1,4 point sur le TAEG. Absence de surprime pour les prêts à taux zéro dans ce dispositif."
+    },
+    {
+      "code": "PERS-083",
+      "subTheme": "Emprunteur — Questionnaire médical et décisions de l'assureur",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles règles encadrent le remplissage du questionnaire de santé et les décisions de l'assureur emprunteur selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "L'emprunteur le renseigne seul sur place ou chez lui (avec aide à sa demande), et les données médicales suivent un circuit confidentiel", "correct": true },
+        { "key": "B", "label": "Les tests génétiques, les discriminations liées au sexe et les questions sur la vie sexuelle sont exclus", "correct": true },
+        { "key": "C", "label": "Pour une même garantie et une même pathologie, une exclusion et une majoration tarifaire ne se cumulent pas", "correct": true },
+        { "key": "D", "label": "L'assureur peut cumuler à la fois une exclusion et une majoration sur une même pathologie pour la même garantie", "correct": false }
+      ],
+      "explanation": "Le questionnaire est rempli seul (aide sur demande) dans un circuit confidentiel, sans tests génétiques, discriminations liées au sexe ni questions sur la vie sexuelle. Les décisions possibles sont tarif normal, exclusion, majoration ou refus, sans cumul possible entre exclusion et majoration pour une même garantie et une même pathologie.",
+      "trapNote": null,
+      "sourcePdfPage": 14,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 37–39 et 55–60.",
+      "sourceExcerpt": "Renseigné seul sur place ou chez lui (aide à sa demande). Exclut tests génétiques, discriminations liées au sexe et questions sur la vie sexuelle. Décisions possibles : tarif normal, exclusion, majoration ou refus. Pour une même garantie et une même pathologie, exclusion et majoration ne se cumulent pas."
+    },
+    {
+      "code": "PERS-084",
+      "subTheme": "Emprunteur — Devoir de conseil lors d'une substitution",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire souhaite substituer son assurance emprunteur actuelle pour économiser sur sa cotisation, mais il mentionne un problème de santé récent ayant déjà donné lieu à un sinistre antérieur. Quel conseil devez-vous lui donner selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Lui recommander la substitution immédiate car le nouvel assureur reprendra obligatoirement toutes les suites de son sinistre antérieur", "correct": false },
+        { "key": "B", "label": "Lui déconseiller le changement, car une incapacité ou invalidité issue d'un sinistre précédant la prise d'effet du nouveau contrat peut rester sans prise en charge lors de la substitution", "correct": true },
+        { "key": "C", "label": "Lui proposer de ne pas mentionner cet antécédent au titre de la dispense de questionnaire, quel que soit le montant du prêt", "correct": false },
+        { "key": "D", "label": "Attendre uniquement 10 jours ouvrés afin que le sinistre antérieur soit prescrit", "correct": false }
+      ],
+      "explanation": "Le support souligne un point de conseil capital lors d'un changement d'assurance emprunteur : en présence d'un problème de santé récent ou d'un sinistre antérieur, il faut déconseiller le changement, car une incapacité ou invalidité issue d'un sinistre antérieur à la prise d'effet du nouveau contrat peut rester sans prise en charge.",
+      "trapNote": "Une économie apparente de cotisation peut créer un trou de garantie majeur pour les suites d'un sinistre ou problème de santé antérieur à la prise d'effet du nouveau contrat.",
+      "sourcePdfPage": 14,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 37–39 et 55–60.",
+      "sourceExcerpt": "Point de conseil lors d'un changement : Si problème de santé récent ou sinistre antérieur, déconseiller le changement : une incapacité ou invalidité issue d'un sinistre précédant la prise d'effet du nouveau contrat peut rester sans prise en charge lors de la substitution."
+    },
+    {
+      "code": "PERS-085",
+      "subTheme": "Emprunteur — Rôle et chiffres de SECURIMUT",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle présentation de SECURIMUT et de son activité est conforme aux chiffres du support ?",
+      "choices": [
+        { "key": "A", "label": "Filiale créée en 2016 dont 92,5 % des nouveaux assurés proviennent de crédits immobiliers neufs", "correct": false },
+        { "key": "B", "label": "Courtier indépendant hors groupe Macif gérant 82 000 assurés au total en 2025", "correct": false },
+        { "key": "C", "label": "Filiale créée en 2006 ciblant principalement les nouveaux crédits (~10 millions) contre ~1 million en substitution", "correct": false },
+        { "key": "D", "label": "Filiale de la SAM Macif créée en 2006 ; potentiel principal en substitution (~10 millions sur le stock contre ~1 million nouveaux crédits) ; en 2025 : 82 000 nouveaux assurés dont 92,5 % en changement et 420 000 assurés gérés", "correct": true }
+      ],
+      "explanation": "SECURIMUT, filiale de la SAM Macif créée en 2006, conçoit, codistribue, place et gère des contrats d'assurance emprunteur. Son principal potentiel commercial est la substitution (~10 millions en cible sur le stock contre ~1 million pour nouveaux crédits), avec 82 000 nouveaux assurés en 2025 (dont 92,5 % en changement) et un stock de 420 000 assurés gérés.",
+      "trapNote": null,
+      "sourcePdfPage": 15,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 6–17 et 40–53.",
+      "sourceExcerpt": "SECURIMUT, filiale de la SAM Macif créée en 2006, conçoit, codistribue, place et gère des contrats d'assurance emprunteur. Principal potentiel commercial : substitution sur prêts en cours (~10 millions en cible sur le stock contre ~1 million pour nouveaux crédits). Pour 2025 : 82 000 nouveaux assurés dont 92,5 % en changement, stock de 420 000 assurés gérés."
+    },
+    {
+      "code": "PERS-086",
+      "subTheme": "Emprunteur — Caractéristiques de l'offre GEM",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles caractéristiques définissent la Garantie Emprunteur Mutualiste (GEM) selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Elle est forfaitaire en incapacité et invalidité, appréciée dans la profession exercée, avec une franchise ITT de 90 jours", "correct": true },
+        { "key": "B", "label": "Elle couvre l'IPP, le temps partiel thérapeutique et les inactifs en ITT", "correct": true },
+        { "key": "C", "label": "Les conditions dos et affections psychiatriques ne peuvent jamais être aménagées pour répondre à l'équivalence bancaire", "correct": false },
+        { "key": "D", "label": "Ses conditions dos (chirurgie, fracture ou tumeur) et affections psychiatriques (hospitalisation ≥ 10 jours) sont aménageables par certificat d'équivalence", "correct": true }
+      ],
+      "explanation": "GEM est forfaitaire en incapacité et invalidité, appréciée dans la profession exercée, avec franchise ITT 90 jours, IPP, TPT et couverture des inactifs en ITT. Ses conditions dos (chirurgie, fracture ou tumeur) et affections psychiatriques (hospitalisation ≥ 10 jours) sont aménageables par certificat d'équivalence.",
+      "trapNote": null,
+      "sourcePdfPage": 15,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 6–17 et 40–53.",
+      "sourceExcerpt": "Forfaitaire en incapacité et invalidité, appréciée dans la profession exercée, franchise ITT 90 jours, IPP, temps partiel thérapeutique, couverture des inactifs en ITT. Conditions dos (chirurgie, fracture ou tumeur) et affections psychiatriques (hospitalisation ≥ 10 jours), aménageables par certificat d'équivalence."
+    },
+    {
+      "code": "PERS-087",
+      "subTheme": "Emprunteur — Fins de garanties et cotisations GEM",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles règles régissent les fins de garanties et le paiement des cotisations dans le contrat GEM selon le cours ?",
+      "choices": [
+        { "key": "A", "label": "Décès jusqu'à 75 ans, PTIA plafonnée à 65 ans, et la couverture s'arrête dès que le prélèvement des cotisations cesse", "correct": false },
+        { "key": "B", "label": "Décès jusqu'à 90 ans, incapacité/invalidité jusqu'à 85 ans, et cotisations révisables librement chaque année selon l'âge", "correct": false },
+        { "key": "C", "label": "Fin de la garantie décès à 85 ans, incapacité/invalidité à la retraite/préretraite/âge légal, PTIA suivant la qualification du régime de base sans limite d'âge indiquée ; le prélèvement peut s'arrêter avant le remboursement du prêt tout en conservant la couverture", "correct": true },
+        { "key": "D", "label": "Garanties toutes viagères sans terme, avec cotisations dépendant uniquement du capital initial et de la durée", "correct": false }
+      ],
+      "explanation": "Dans GEM, la garantie décès prend fin à 85 ans, l'incapacité et l'invalidité à la retraite, préretraite ou âge légal, et la PTIA suit la qualification du régime de base sans limite d'âge indiquée. Les cotisations (fixées à l'avance hors nouvelle taxe ou modification demandée) peuvent cesser d'être prélevées avant la fin du prêt tout en conservant la couverture.",
+      "trapNote": null,
+      "sourcePdfPage": 15,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 6–17 et 40–53.",
+      "sourceExcerpt": "Fin garantie décès à 85 ans ; incapacité et invalidité à la retraite, préretraite ou âge légal. PTIA suit qualification du régime de base, sans limite d'âge indiquée. [...] Le prélèvement peut s'arrêter avant le remboursement du prêt tout en conservant la couverture. Cotisations fixées à l'avance, hors nouvelle taxe ou modification demandée."
+    },
+    {
+      "code": "PERS-088",
+      "subTheme": "Emprunteur — Option Perte d'Emploi Mutualiste (PEM)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un salarié de 45 ans en CDI ayant souscrit l'option Perte d'Emploi Mutualiste (PEM) signe une rupture conventionnelle et perçoit l'allocation chômage. Peut-il mobiliser la garantie PEM ?",
+      "choices": [
+        { "key": "A", "label": "Non, la rupture conventionnelle est exclue : la PEM ne couvre que le licenciement économique, pour inaptitude ou pour faute hors faute lourde, sous réserve d'indemnisation chômage", "correct": true },
+        { "key": "B", "label": "Oui, dès lors qu'il bénéficie d'une indemnisation chômage et a moins de 60 ans", "correct": false },
+        { "key": "C", "label": "Oui, mais avec une franchise portée à 180 jours au lieu de 90 jours", "correct": false },
+        { "key": "D", "label": "Non, car la PEM couvre uniquement le licenciement économique et exclut tout licenciement pour faute ou inaptitude", "correct": false }
+      ],
+      "explanation": "L'option PEM (moins de 60 ans, CDI et garanties principales) couvre le licenciement économique, pour inaptitude ou pour faute hors faute lourde, sous réserve d'indemnisation chômage. La rupture conventionnelle est explicitement exclue.",
+      "trapNote": "Double subtilité de la PEM : la rupture conventionnelle est exclue (bien qu'elle ouvre droit au chômage), alors que le licenciement pour faute (hors faute lourde) ou inaptitude est bien couvert.",
+      "sourcePdfPage": 15,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 6–17 et 40–53.",
+      "sourceExcerpt": "Option Perte d'Emploi Mutualiste (PEM) : Moins de 60 ans, CDI et garanties principales. Licenciement économique, pour inaptitude ou pour faute hors faute lourde, sous réserve d'indemnisation chômage. Rupture conventionnelle exclue."
+    },
+    {
+      "code": "PERS-089",
+      "subTheme": "Emprunteur — Carence, franchise et durées PEM",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un salarié en CDI depuis 4 mois chez son employeur souscrit l'option PEM dès la mise en place de son prêt (dans les 3 mois). Quels délais de carence, de franchise et quelles durées d'indemnisation s'appliquent ?",
+      "choices": [
+        { "key": "A", "label": "Carence de 180 jours, franchise de 90 jours, puis jusqu'à 12 mois par sinistre et 48 mois au total", "correct": false },
+        { "key": "B", "label": "Carence de 365 jours (car son CDI a moins de 6 mois chez le même employeur), franchise de 90 jours dès le 1er jour indemnisé au chômage, puis jusqu'à 12 mois par sinistre et 48 mois au total", "correct": true },
+        { "key": "C", "label": "Carence de 365 jours, franchise de 180 jours, puis jusqu'à 24 mois par sinistre et 48 mois au total", "correct": false },
+        { "key": "D", "label": "Aucune carence car l'option a été souscrite dans les 3 mois, franchise de 90 jours et durée maximale de 36 mois au total", "correct": false }
+      ],
+      "explanation": "Pour bénéficier de la carence réduite de 180 jours, deux conditions cumulatives sont requises : un CDI de plus de 6 mois chez le même employeur ET une option prise dans les 3 mois. Sinon, la carence est de 365 jours. La franchise est de 90 jours à compter du 1er jour indemnisé au chômage, suivie d'une indemnisation jusqu'à 12 mois par sinistre et 48 mois au total.",
+      "trapNote": "Les deux conditions de la carence à 180 jours sont cumulatives : CDI > 6 mois chez le même employeur ET option prise dans les 3 mois ; si une seule manque, c'est 365 jours.",
+      "sourcePdfPage": 15,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 6–17 et 40–53.",
+      "sourceExcerpt": "Carence : 180 jours si CDI > 6 mois chez le même employeur et option prise dans les 3 mois, sinon 365 jours. Franchise : 90 jours à compter du 1er jour indemnisé au chômage, puis jusqu'à 12 mois par sinistre et 48 mois au total."
+    },
+    {
+      "code": "PERS-090",
+      "subTheme": "Emprunteur — Partage des rôles Conseiller Macif / SECURIMUT",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le parcours commercial de l'assurance emprunteur, quelle est la répartition exacte des rôles entre le conseiller Macif et SECURIMUT ?",
+      "choices": [
+        { "key": "A", "label": "Le conseiller Macif établit la FSI et le devis définitif, puis SECURIMUT encaisse uniquement les cotisations", "correct": false },
+        { "key": "B", "label": "Le conseiller Macif étudie le questionnaire médical et négocie l'avenant avec la banque, puis SECURIMUT émet le contrat", "correct": false },
+        { "key": "C", "label": "Le conseiller Macif identifie le prêt immobilier (banque française + assurance exigée), propose un devis comparatif et transfère l'appel avec le numéro de sociétaire ; SECURIMUT étudie, établit le devis, remet en ligne garanties/tarif/FSI/note d'information et poursuit les démarches", "correct": true },
+        { "key": "D", "label": "SECURIMUT démarche directement les prospects sans intervention du conseiller Macif, qui ne traite que les sinistres", "correct": false }
+      ],
+      "explanation": "Le conseiller Macif identifie le prêt immobilier auprès d'une banque française avec assurance exigée, propose le devis comparatif et transfère l'appel avec le numéro de sociétaire. SECURIMUT prend alors le relais pour étudier le dossier, établir le devis, remettre en ligne les garanties, le tarif, la FSI et la note d'information, et poursuivre les démarches.",
+      "trapNote": null,
+      "sourcePdfPage": 15,
+      "sourceOriginRef": "Distribution d'assurance emprunteur immobilier (fichier NT 10.4), p. 6–17 et 40–53.",
+      "sourceExcerpt": "Rôles : Conseiller Macif identifie prêt immobilier banque française + assurance exigée, propose devis comparatif, transfère l'appel avec numéro de sociétaire. SECURIMUT étudie, établit le devis, remet en ligne garanties/tarif/FSI/note d'information et poursuit les démarches."
+    },
+    {
+      "code": "PERS-091",
+      "subTheme": "Repères de lecture — Écarts Santé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel écart chiffré est expressément signalé dans les repères de lecture de la page 16 au sujet de la consultation d'un médecin généraliste de secteur 1 ?",
+      "choices": [
+        { "key": "A", "label": "BRSS de 25 € dans le chapitre santé contre 23 € dans le corrigé", "correct": false },
+        { "key": "B", "label": "BRSS de 30 € dans le corrigé contre 26,50 € dans le chapitre santé", "correct": false },
+        { "key": "C", "label": "BRSS de 28,92 € dans le chapitre santé contre 26,50 € dans le corrigé", "correct": false },
+        { "key": "D", "label": "BRSS de 30 € dans le chapitre santé (p. 35) contre 26,50 € dans le corrigé (p. 79)", "correct": true }
+      ],
+      "explanation": "La page 16 signale que le chapitre santé retient une BRSS de 30 € (p. 35) pour la consultation d'un généraliste de secteur 1, tandis que le corrigé (p. 79) utilise encore 26,50 €.",
+      "trapNote": null,
+      "sourcePdfPage": 16,
+      "sourceOriginRef": "Santé p. 23, 35, 59, 79 · Prévoyance p. 21, 23, 33, 38, 91, 94, 96 · Dépendance p. 11, 13–17, 34 · Emprunteur p. 17, 42–43.",
+      "sourceExcerpt": "Consultation généraliste secteur 1 : chapitre santé BRSS 30 € (p. 35) vs corrigé 26,50 € (p. 79)."
+    },
+    {
+      "code": "PERS-092",
+      "subTheme": "Repères de lecture — Écarts IJ salarié vie privée",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quels trois montants différents apparaissent dans le support Prévoyance pour le plafond d'IJ salarié en vie privée selon les repères de lecture de la page 16 ?",
+      "choices": [
+        { "key": "A", "label": "42,97 €/j dans le chapitre (juin 2026, p. 21), 41,47 €/j dans le corrigé (janv. 2025, p. 91) et 41,95 €/j dans le récap (p. 96)", "correct": true },
+        { "key": "B", "label": "45,00 €/j dans le chapitre, 42,97 €/j dans le corrigé et 41,10 €/j dans le récap", "correct": false },
+        { "key": "C", "label": "65,84 €/j dans le chapitre, 42,97 €/j dans le corrigé et 25,80 €/j dans le récap", "correct": false },
+        { "key": "D", "label": "41,47 €/j dans le chapitre (juin 2026), 42,97 €/j dans le corrigé (janv. 2025) et 41,95 €/j dans le récap", "correct": false }
+      ],
+      "explanation": "La page 16 recense trois valeurs pour le plafond d'IJ salarié vie privée dans le support Prévoyance : 42,97 €/j dans le chapitre (juin 2026, p. 21), 41,47 €/j dans le corrigé (janv. 2025, p. 91) et 41,95 €/j dans le récapitulatif (p. 96).",
+      "trapNote": "Il faut toujours vérifier si un montant provient du chapitre (juin 2026 : 42,97 €/j), du corrigé (janv. 2025 : 41,47 €/j) ou du récap (41,95 €/j).",
+      "sourcePdfPage": 16,
+      "sourceOriginRef": "Santé p. 23, 35, 59, 79 · Prévoyance p. 21, 23, 33, 38, 91, 94, 96 · Dépendance p. 11, 13–17, 34 · Emprunteur p. 17, 42–43.",
+      "sourceExcerpt": "IJ salarié vie privée : chapitre 42,97 €/j (juin 2026, p. 21) vs corrigé 41,47 € (janv 2025, p. 91) vs récap 41,95 € (p. 96)."
+    },
+    {
+      "code": "PERS-093",
+      "subTheme": "Repères de lecture — Écarts IJ AT/MP",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quel écart majeur la page 16 relève-t-elle entre le chapitre Prévoyance et son récapitulatif concernant l'indemnité journalière salarié en AT/MP ?",
+      "choices": [
+        { "key": "A", "label": "42,97 €/j dans le chapitre (p. 23) contre 86,90 €/j dans le récap (p. 96)", "correct": false },
+        { "key": "B", "label": "65,17 € puis 86,90 €/j dans le chapitre (p. 23) contre 320,66 €/j dans le récap (p. 96)", "correct": true },
+        { "key": "C", "label": "65,84 €/j dans le chapitre (p. 23) contre 65,17 €/j dans le récap (p. 96)", "correct": false },
+        { "key": "D", "label": "86,90 € puis 115,87 €/j dans le chapitre (p. 23) contre 250,00 €/j dans le récap (p. 96)", "correct": false }
+      ],
+      "explanation": "Les repères de lecture soulignent un écart important pour l'IJ salarié AT/MP entre les valeurs du chapitre (65,17 € puis 86,90 €/j, p. 23) et le chiffre indiqué dans le récapitulatif (320,66 €/j, p. 96).",
+      "trapNote": "Écart massif à ne pas confondre : le chapitre affiche 65,17 € puis 86,90 €/j (p. 23), alors que le récap (p. 96) affiche 320,66 €/j.",
+      "sourcePdfPage": 16,
+      "sourceOriginRef": "Santé p. 23, 35, 59, 79 · Prévoyance p. 21, 23, 33, 38, 91, 94, 96 · Dépendance p. 11, 13–17, 34 · Emprunteur p. 17, 42–43.",
+      "sourceExcerpt": "IJ salarié AT/MP : chapitre 65,17 € puis 86,90 €/j (p. 23) vs récap 320,66 €/j (p. 96)."
+    },
+    {
+      "code": "PERS-094",
+      "subTheme": "Repères de lecture — Écarts capital décès salarié",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel écart la page 16 signale-t-elle entre le chapitre Prévoyance et son récapitulatif pour le montant du capital décès salarié ?",
+      "choices": [
+        { "key": "A", "label": "4 009 € dans le chapitre contre 3 844,80 € dans le récap", "correct": false },
+        { "key": "B", "label": "3 977 € au 1er avril 2026 dans le chapitre contre 4 009 € dans le récap", "correct": false },
+        { "key": "C", "label": "4 009 € au 1er avril 2026 dans le chapitre (p. 33) contre 3 977 € dans le récap (p. 96)", "correct": true },
+        { "key": "D", "label": "4 005 € au 1er janvier 2026 dans le chapitre contre 4 009 € dans le récap", "correct": false }
+      ],
+      "explanation": "La page 16 précise que le capital décès salarié s'élève à 4 009 € au 1er avril 2026 dans le chapitre (p. 33), alors que le récapitulatif (p. 96) mentionne 3 977 €.",
+      "trapNote": null,
+      "sourcePdfPage": 16,
+      "sourceOriginRef": "Santé p. 23, 35, 59, 79 · Prévoyance p. 21, 23, 33, 38, 91, 94, 96 · Dépendance p. 11, 13–17, 34 · Emprunteur p. 17, 42–43.",
+      "sourceExcerpt": "Capital décès salarié : chapitre 4 009 € au 1er avril 2026 (p. 33) vs récap 3 977 € (p. 96)."
+    },
+    {
+      "code": "PERS-095",
+      "subTheme": "Repères de lecture — Plancher IJ indépendant et références des pièces jointes",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles vérifications complémentaires figurent dans les repères de lecture de la page 16 concernant le plancher IJ indépendant et les pièces jointes d'origine ?",
+      "choices": [
+        { "key": "A", "label": "Le plancher IJ indépendant est identique dans le chapitre et dans le récapitulatif (25,80 €/j)", "correct": false },
+        { "key": "B", "label": "Le plancher IJ indépendant présente un écart entre 23,33 €/j (p. 38) et 25,80 €/j dans le corrigé et le récap (p. 94 et 96)", "correct": true },
+        { "key": "C", "label": "Le support Dépendance (Stagiaire_NT 10.3.pdf, 87 p.) comporte le pied de page NT 10.4, tandis que Stagiaire_NT 10.4.pdf (60 p.) concerne l'Emprunteur (SECURIMUT)", "correct": true },
+        { "key": "D", "label": "Le support Santé porte la référence NT 10.4 et compte 96 pages", "correct": false }
+      ],
+      "explanation": "La page 16 signale l'écart du plancher IJ indépendant (23,33 €/j p. 38 vs 25,80 €/j p. 94 et 96) ainsi que la liste des quatre pièces jointes : NT 10.1 (Santé, 82 p.), NT 10.2 (Prévoyance, 96 p.), NT 10.3.pdf (Dépendance, 87 p., pied de page NT 10.4) et NT 10.4.pdf (Emprunteur, 60 p., SECURIMUT).",
+      "trapNote": null,
+      "sourcePdfPage": 16,
+      "sourceOriginRef": "Santé p. 23, 35, 59, 79 · Prévoyance p. 21, 23, 33, 38, 91, 94, 96 · Dépendance p. 11, 13–17, 34 · Emprunteur p. 17, 42–43.",
+      "sourceExcerpt": "IJ indépendant : plancher 23,33 €/j (p. 38) vs corrigé et récap 25,80 € (p. 94 et 96). [...] Pièces jointes : Stagiaire_NT 10.1 (Santé, 82 p.), Stagiaire_NT 10.2 (Prévoyance, 96 p.), Stagiaire_NT 10.3.pdf (Dépendance, 87 p., pied de page NT 10.4), Stagiaire_NT 10.4.pdf (Emprunteur, 60 p., SECURIMUT)."
+    }
+  ]
+}

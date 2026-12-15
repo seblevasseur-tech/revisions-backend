@@ -1,0 +1,1181 @@
+{
+  "slug": "macif-habitation",
+  "title": "Macif Habitation",
+  "subtitle": "Logement, surfaces, biens, garanties, RC, sinistre et indemnisation",
+  "pdfTitle": "Macif Habitation",
+  "pageCount": 9,
+  "displayOrder": 2,
+  "defaultSessionSize": 20,
+  "questions": [
+    {
+      "code": "MRH-001",
+      "subTheme": "Fondamentaux de la multirisque habitation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'architecture de la multirisque habitation, quel est le rôle exact du volet « assurance de responsabilité » ?",
+      "choices": [
+        { "key": "A", "label": "Indemniser les dommages matériels subis par les biens assurés dans les limites du contrat", "correct": false },
+        { "key": "B", "label": "Indemniser le tiers lésé lorsque la responsabilité de l'assuré est établie et couverte", "correct": true },
+        { "key": "C", "label": "Couvrir uniquement les dommages causés à l'immeuble par un événement climatique majeur", "correct": false },
+        { "key": "D", "label": "Garantir automatiquement le remboursement sans franchise des biens loués ou confiés", "correct": false }
+      ],
+      "explanation": "La multirisque habitation repose sur deux volets distincts : l'assurance de biens indemnise les dommages aux biens assurés dans les limites du contrat, tandis que l'assurance de responsabilité indemnise le tiers lésé si la responsabilité de l'assuré est établie et couverte.",
+      "trapNote": null,
+      "sourcePdfPage": 1,
+      "sourceOriginRef": "Corpus : supports stagiaires NT 09 J1 et J2, 240 diapositives.",
+      "sourceExcerpt": "L'assurance de responsabilité indemnise le tiers lésé si la responsabilité de l'assuré est établie et couverte."
+    },
+    {
+      "code": "MRH-002",
+      "subTheme": "Fondamentaux de la multirisque habitation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles sont les trois étapes qui structurent la synthèse Macif Habitation (journées 1 et 2) ?",
+      "choices": [
+        { "key": "A", "label": "Tarifer le contrat, déclarer les options et résilier à l'échéance", "correct": false },
+        { "key": "B", "label": "Identifier l'occupant, calculer la vétusté et appliquer la convention IRSI", "correct": false },
+        { "key": "C", "label": "Décrire le logement, assurer les risques et régler le sinistre", "correct": true },
+        { "key": "D", "label": "Évaluer le mobilier, prévenir le vol et exercer le recours judiciaire", "correct": false }
+      ],
+      "explanation": "La synthèse des journées 1 et 2 s'articule en trois grandes étapes : 01 / DÉCRIRE Le logement, 02 / ASSURER Les risques et 03 / RÉGLER Le sinistre.",
+      "trapNote": null,
+      "sourcePdfPage": 1,
+      "sourceOriginRef": "Corpus : supports stagiaires NT 09 J1 et J2, 240 diapositives.",
+      "sourceExcerpt": "01 / DÉCRIRE Le logement · 02 / ASSURER Les risques · 03 / RÉGLER Le sinistre."
+    },
+    {
+      "code": "MRH-003",
+      "subTheme": "Logement et qualité d'occupant",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans le cadre d'un viager occupé, à quelles qualités d'occupant J1 assimile-t-il respectivement le vendeur et l'acheteur ?",
+      "choices": [
+        { "key": "A", "label": "Le vendeur est assimilé à un locataire et l'acheteur à un propriétaire non occupant", "correct": true },
+        { "key": "B", "label": "Le vendeur est assimilé à un propriétaire occupant et l'acheteur à un nu-propriétaire", "correct": false },
+        { "key": "C", "label": "Le vendeur est assimilé à un occupant à titre gratuit et l'acheteur à un propriétaire indivis", "correct": false },
+        { "key": "D", "label": "Le vendeur et l'acheteur sont tous deux assimilés à des copropriétaires occupants", "correct": false }
+      ],
+      "explanation": "En viager occupé, l'acheteur devient propriétaire dès la vente (assimilé à un propriétaire non occupant) et le vendeur qui continue d'occuper le logement est assimilé par J1 à un locataire.",
+      "trapNote": "Ne pas assimiler le vendeur en viager occupé à un propriétaire occupant : il n'est plus propriétaire dès la vente et relève du schéma locataire / PNO.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 19–33, 38–40, 88–89 et 125–127 · J2, 13–28 et 68–70",
+      "sourceExcerpt": "Viager occupé : J1 assimile le vendeur qui continue d'occuper le bien à un locataire, et l'acheteur, propriétaire dès la vente, à un propriétaire non occupant."
+    },
+    {
+      "code": "MRH-004",
+      "subTheme": "Logement et qualité d'occupant",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un propriétaire non occupant détient un appartement en copropriété actuellement vacant. Que prévoit le support sur son obligation d'assurance ?",
+      "choices": [
+        { "key": "A", "label": "Aucune obligation ne s'applique tant que le logement reste inoccupé", "correct": false },
+        { "key": "B", "label": "Seule l'assurance du mobilier présent dans le lot vacant est obligatoire", "correct": false },
+        { "key": "C", "label": "L'obligation d'assurance pèse exclusivement sur le futur locataire dès la signature du bail", "correct": false },
+        { "key": "D", "label": "L'obligation de responsabilité civile du lot en copropriété s'applique aussi au non-occupant", "correct": true }
+      ],
+      "explanation": "Le propriétaire non occupant couvre ses biens et responsabilités lorsque le logement est loué ou vacant. En copropriété, l'obligation de RC du lot s'applique également au propriétaire non occupant.",
+      "trapNote": "La vacance du logement ne dispense pas le copropriétaire non occupant de son obligation de responsabilité civile du lot.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 19–33, 38–40, 88–89 et 125–127 · J2, 13–28 et 68–70",
+      "sourceExcerpt": "Propriétaire non occupant : Couvrir les biens et responsabilités du propriétaire lorsque le logement est loué ou vacant. En copropriété, l'obligation de RC du lot s'applique aussi au non-occupant."
+    },
+    {
+      "code": "MRH-005",
+      "subTheme": "Logement et qualité d'occupant",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle obligation d'assurance pèse sur le locataire selon J1, et comment traiter le colocataire lors de la souscription ?",
+      "choices": [
+        { "key": "A", "label": "L'assurance est facultative pour le locataire, et le colocataire est couvert d'office sans déclaration", "correct": false },
+        { "key": "B", "label": "L'assurance des risques locatifs envers le bailleur est obligatoire, et le colocataire est traité comme un occupant distinct", "correct": true },
+        { "key": "C", "label": "Seule la RC vie privée est obligatoire, et un seul contrat couvre automatiquement tous les colocataires", "correct": false },
+        { "key": "D", "label": "L'assurance du contenu mobilier est obligatoire, et le colocataire bénéficie d'une clause pour le compte du bailleur", "correct": false }
+      ],
+      "explanation": "Selon J1, l'assurance des risques locatifs envers le bailleur est obligatoire pour le locataire. Par ailleurs, le colocataire doit être traité comme un occupant distinct.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 19–33, 38–40, 88–89 et 125–127 · J2, 13–28 et 68–70",
+      "sourceExcerpt": "L'assurance des risques locatifs envers le bailleur est obligatoire selon J1. Le colocataire doit être traité comme un occupant distinct."
+    },
+    {
+      "code": "MRH-006",
+      "subTheme": "Logement et qualité d'occupant",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les situations suivantes, lesquelles comportent dans l'offre présentée (J2) une clause d'assurance « pour le compte de » une autre personne ou entité ?",
+      "choices": [
+        { "key": "A", "label": "L'occupant à titre gratuit (pour le compte du propriétaire)", "correct": true },
+        { "key": "B", "label": "Le propriétaire unique occupant sa maison individuelle hors indivision", "correct": false },
+        { "key": "C", "label": "L'occupant d'une SCI familiale (pour le compte de la SCI familiale)", "correct": true },
+        { "key": "D", "label": "Le propriétaire indivis (pour le compte des autres propriétaires indivis)", "correct": true }
+      ],
+      "explanation": "L'offre présentée prévoit une clause d'assurance pour le compte du propriétaire (occupant à titre gratuit), pour le compte de la SCI familiale (occupant d'une SCI familiale), pour le compte des autres propriétaires indivis (propriétaire indivis), ainsi que pour le compte de l'autre partie en cas de démembrement usufruitier/nu-propriétaire.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 19–33, 38–40, 88–89 et 125–127 · J2, 13–28 et 68–70",
+      "sourceExcerpt": "Occupant à titre gratuit : J2 indique une clause d'assurance pour le compte du propriétaire. Occupant d'une SCI familiale : Clause pour le compte de la SCI familiale. Propriétaire indivis : Clause pour le compte des autres propriétaires indivis."
+    },
+    {
+      "code": "MRH-007",
+      "subTheme": "Logement et qualité d'occupant",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un bien fait l'objet d'un démembrement de propriété entre un usufruitier et un nu-propriétaire. Comment J2 prévoit-il la protection de l'autre partie ?",
+      "choices": [
+        { "key": "A", "label": "Seul l'usufruitier peut souscrire une clause pour le compte du nu-propriétaire", "correct": false },
+        { "key": "B", "label": "Seul le nu-propriétaire peut souscrire une clause pour le compte de l'usufruitier", "correct": false },
+        { "key": "C", "label": "Une clause pour le compte de l'autre partie est prévue dans chaque cas", "correct": true },
+        { "key": "D", "label": "Aucune clause pour le compte de l'autre partie n'existe, chacun devant obligatoirement souscrire un contrat séparé", "correct": false }
+      ],
+      "explanation": "L'usufruitier a la jouissance du bien et le nu-propriétaire en détient la propriété démembrée ; J2 prévoit une clause pour le compte de l'autre partie dans chaque cas.",
+      "trapNote": "La réciprocité de la clause est clé : J2 indique bien qu'une clause pour le compte de l'autre partie est prévue dans chaque cas (usufruitier comme nu-propriétaire).",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 19–33, 38–40, 88–89 et 125–127 · J2, 13–28 et 68–70",
+      "sourceExcerpt": "Usufruitier / nu-propriétaire : L'usufruitier a la jouissance du bien. Le nu-propriétaire en détient la propriété démembrée. J2 prévoit une clause pour le compte de l'autre partie dans chaque cas."
+    },
+    {
+      "code": "MRH-008",
+      "subTheme": "Logement et qualité d'occupant",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Lors de l'équipement d'un étudiant, d'un apprenti ou d'un jeune en service civique dans un petit logement, quelle vérification spécifique est recommandée par le support ?",
+      "choices": [
+        { "key": "A", "label": "Vérifier que la surface du logement dépasse 50 m² pour couvrir le mobilier", "correct": false },
+        { "key": "B", "label": "Exiger une attestation comportementale pour tout déplacement à vélo ou en trottinette", "correct": false },
+        { "key": "C", "label": "Écarter les garanties de risques locatifs dès lors que le capital mobilier est faible", "correct": false },
+        { "key": "D", "label": "Vérifier si la RC vie privée est déjà acquise au contrat familial", "correct": true }
+      ],
+      "explanation": "Pour un étudiant, apprenti ou jeune en service civique (petits logements et faible capital mobilier), il convient de vérifier si la RC vie privée est déjà acquise au contrat familial. J2 illustre aussi des prestations liées aux études, un accident à vélo/trottinette ou un rapatriement lors d'un stage.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 19–33, 38–40, 88–89 et 125–127 · J2, 13–28 et 68–70",
+      "sourceExcerpt": "Étudiant, apprenti ou jeune en service civique : Petits logements et faible capital mobilier. Vérifier si la RC vie privée est déjà acquise au contrat familial."
+    },
+    {
+      "code": "MRH-009",
+      "subTheme": "Logement et qualité d'occupant",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels éléments figurent spécifiquement dans les Conditions particulières (CP) du contrat habitation, par opposition aux Conditions générales (CG) ?",
+      "choices": [
+        { "key": "A", "label": "Les exclusions générales et les mesures de prévention applicables au contrat", "correct": false },
+        { "key": "B", "label": "Les déclarations, la formule retenue et les options souscrites par le sociétaire", "correct": true },
+        { "key": "C", "label": "Les capitaux assurés, les franchises et la cotisation du sociétaire", "correct": true },
+        { "key": "D", "label": "Les modalités générales de règlement des sinistres", "correct": false }
+      ],
+      "explanation": "Les Conditions générales (CG) regroupent les garanties, exclusions, mesures de prévention et modalités du règlement. Les Conditions particulières (CP) personnalisent le contrat avec les déclarations, la formule, les options, les capitaux, les franchises et la cotisation du sociétaire.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 19–33, 38–40, 88–89 et 125–127 · J2, 13–28 et 68–70",
+      "sourceExcerpt": "Conditions générales (CG) : garanties, exclusions, mesures de prévention et modalités du règlement. Conditions particulières (CP) : déclarations, formule, options, capitaux, franchises et cotisation du sociétaire."
+    },
+    {
+      "code": "MRH-010",
+      "subTheme": "Logement et qualité d'occupant",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment J1 qualifie-t-il l'assurance habitation d'un propriétaire occupant de maison individuelle (hors copropriété), et quelle distinction rappelle-t-il pour le copropriétaire ?",
+      "choices": [
+        { "key": "A", "label": "Elle est obligatoire pour le bâti ; en copropriété, le contrat de l'immeuble dispense d'assurer le lot privatif", "correct": false },
+        { "key": "B", "label": "Elle est obligatoire uniquement si la maison comporte des dépendances de plus de 50 m²", "correct": false },
+        { "key": "C", "label": "Elle est facultative en copropriété mais obligatoire pour le propriétaire occupant d'une maison", "correct": false },
+        { "key": "D", "label": "Elle est présentée comme facultative pour le propriétaire de maison ; pour le copropriétaire, il faut distinguer lot privatif et quote-part des parties communes", "correct": true }
+      ],
+      "explanation": "J1 présente l'assurance du propriétaire de maison comme facultative (même s'il a intérêt à assurer bâti, contenu et responsabilités). Pour le copropriétaire, il faut distinguer le lot privatif et la quote-part des parties communes.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 19–33, 38–40, 88–89 et 125–127 · J2, 13–28 et 68–70",
+      "sourceExcerpt": "J1 présente l'assurance du propriétaire de maison comme facultative. Pour le copropriétaire, distinguer lot privatif et quote-part des parties communes."
+    },
+    {
+      "code": "MRH-011",
+      "subTheme": "Pièces, surfaces et dépendances",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une maison comporte une cuisine de 14 m² et une salle de bains de 8 m² (hauteur sous plafond de 2,50 m). Comment sont-elles traitées dans la description du risque ?",
+      "choices": [
+        { "key": "A", "label": "Elles comptent à la fois dans les pièces principales et dans la surface habitable", "correct": false },
+        { "key": "B", "label": "Elles sont exclues des pièces principales, mais peuvent entrer dans la surface habitable", "correct": true },
+        { "key": "C", "label": "Elles sont exclues à la fois des pièces principales et de la surface habitable", "correct": false },
+        { "key": "D", "label": "Elles sont intégrées dans le calcul de la surface totale des annexes", "correct": false }
+      ],
+      "explanation": "Les cuisines et salles d'eau sont écartées du décompte des pièces principales, mais elles peuvent entrer dans la surface habitable dès lors qu'elles respectent les critères (notamment hauteur d'au moins 1,80 m).",
+      "trapNote": "Glissement fréquent entre les deux indicateurs : un espace exclu du nombre de pièces principales peut parfaitement entrer dans la surface habitable.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 20–22, 42 et 96 · J2, 35–38, 45–56 et 106–107",
+      "sourceExcerpt": "La cuisine et la salle de bains peuvent y entrer, même si elles sont exclues du décompte des pièces principales."
+    },
+    {
+      "code": "MRH-012",
+      "subTheme": "Pièces, surfaces et dépendances",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Parmi les espaces suivants, lesquels doivent être retenus dans le décompte des pièces principales ?",
+      "choices": [
+        { "key": "A", "label": "Une pièce de vie laissée entièrement non meublée", "correct": true },
+        { "key": "B", "label": "Une véranda fermée ainsi qu'une mezzanine", "correct": true },
+        { "key": "C", "label": "Une entrée spacieuse et un couloir de circulation", "correct": false },
+        { "key": "D", "label": "Un sous-sol ou un grenier aménagé en véritable pièce", "correct": true }
+      ],
+      "explanation": "Les pièces principales incluent les pièces même non meublées, les vérandas fermées, les mezzanines, ainsi que les sous-sols et greniers aménagés en véritables pièces. En revanche, cuisines, salles d'eau, WC, entrées, circulations, pièces de service, garages et caves sont écartés.",
+      "trapNote": "On oublie souvent qu'une pièce non meublée, une véranda fermée ou une mezzanine comptent comme pièces principales, alors qu'une entrée est toujours écartée.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 20–22, 42 et 96 · J2, 35–38, 45–56 et 106–107",
+      "sourceExcerpt": "Pièces principales : Pièces même non meublées, vérandas fermées et mezzanines. Écarter cuisines, salles d'eau, WC, entrées et circulations, pièces de service, garages et caves. Sous-sols et greniers comptent s'ils sont aménagés en véritables pièces."
+    },
+    {
+      "code": "MRH-013",
+      "subTheme": "Pièces, surfaces et dépendances",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans le calcul de la surface habitable, quelle règle s'applique aux zones mansardées situées sous la toiture ainsi qu'aux cages d'escalier et balcons ?",
+      "choices": [
+        { "key": "A", "label": "Seules les surfaces de hauteur inférieure à 1,50 m sont écartées, mais les balcons couverts sont inclus", "correct": false },
+        { "key": "B", "label": "Les cages d'escalier sont comptées dans la surface au sol, tandis que les parties de moins de 2,00 m sont écartées", "correct": false },
+        { "key": "C", "label": "Les murs, cloisons, marches, cages d'escalier, gaines, embrasures, balcons et toute partie de hauteur inférieure à 1,80 m sont écartés", "correct": true },
+        { "key": "D", "label": "Les combles non aménagés et les terrasses sont comptés pour moitié dès que leur hauteur dépasse 1,80 m", "correct": false }
+      ],
+      "explanation": "La surface habitable correspond à la surface au sol nette des murs, cloisons, marches, cages d'escalier, gaines et embrasures. On écarte les annexes, combles non aménagés, terrasses, balcons et toute partie de hauteur inférieure à 1,80 m.",
+      "trapNote": "Attention au seuil précis de 1,80 m (ni 1,50 m ni 2,00 m) et à l'exclusion stricte des marches, cages d'escalier, terrasses et balcons.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 20–22, 42 et 96 · J2, 35–38, 45–56 et 106–107",
+      "sourceExcerpt": "Surface habitable : Surface au sol nette des murs, cloisons, marches, cages d'escalier, gaines et embrasures. Écarter annexes, combles non aménagés, terrasses, balcons et toute partie de hauteur inférieure à 1,80 m."
+    },
+    {
+      "code": "MRH-014",
+      "subTheme": "Pièces, surfaces et dépendances",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans l'exemple du support (J2, diapo 47), une maison de 100 m² habitables comporte un grenier au-dessus et une cave au-dessous de la partie habitable, une grange de 160 m² surmontée d'un grenier de 120 m², et un garage de 100 m². Quelle est la surface totale des dépendances retenue ?",
+      "choices": [
+        { "key": "A", "label": "380 m² (grange 160 m² + grenier de la grange 120 m² + garage 100 m²)", "correct": true },
+        { "key": "B", "label": "260 m² (grange 160 m² + garage 100 m², sans compter le niveau supérieur de la grange)", "correct": false },
+        { "key": "C", "label": "480 m² (en ajoutant les 100 m² de la cave située sous la partie habitable)", "correct": false },
+        { "key": "D", "label": "580 m² (en additionnant toutes les dépendances ainsi que la cave et le grenier de la maison)", "correct": false }
+      ],
+      "explanation": "On additionne les surfaces couvertes de chaque niveau des annexes : grange 160 m² + grenier de la grange 120 m² + garage 100 m² = 380 m². Pour une maison, le grenier au-dessus et la cave au-dessous de la partie habitable ne sont pas comptés dans les annexes.",
+      "trapNote": "Double piège classique : il faut additionner chaque niveau d'une annexe (le grenier de la grange compte), mais écarter cave et grenier situés au-dessous/au-dessus de la partie habitable d'une maison.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 20–22, 42 et 96 · J2, 35–38, 45–56 et 106–107",
+      "sourceExcerpt": "Exemple du support (J2, diapo 47) : Maison de 100 m² habitables. Dépendances totalisant 380 m² : grange 160 m², grenier de la grange 120 m² et garage 100 m². Le grenier et la cave situés au-dessus et au-dessous de la partie habitable sont écartés de ce total."
+    },
+    {
+      "code": "MRH-015",
+      "subTheme": "Pièces, surfaces et dépendances",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire occupant un appartement possède une cave en sous-sol et un grenier sous les combles, situés à la même adresse. Comment la règle Macif (J2) les qualifie-t-elle ?",
+      "choices": [
+        { "key": "A", "label": "Ils sont écartés des annexes parce qu'ils se trouvent au-dessous et au-dessus de l'immeuble", "correct": false },
+        { "key": "B", "label": "Seul le garage peut être qualifié d'annexe en appartement, jamais la cave ni le grenier", "correct": false },
+        { "key": "C", "label": "Ils sont obligatoirement comptés dans la surface habitable de l'appartement", "correct": false },
+        { "key": "D", "label": "Ce sont des annexes, car pour un appartement tout local privatif non habitable à la même adresse (cave, garage, grenier) est une annexe", "correct": true }
+      ],
+      "explanation": "La règle Macif (J2) distingue la maison de l'appartement : pour un appartement, la cave, le garage, le grenier ou tout autre local privatif non destiné à l'habitation situé à la même adresse constituent bien des annexes.",
+      "trapNote": "Ne pas transposer à l'appartement l'exclusion « ni au-dessus ni en dessous de la partie habitable », qui s'applique uniquement aux maisons, mobile-homes et HLL.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 20–22, 42 et 96 · J2, 35–38, 45–56 et 106–107",
+      "sourceExcerpt": "Appartement : Cave, garage, grenier ou autre local privatif non destiné à l'habitation, situé à la même adresse que l'appartement."
+    },
+    {
+      "code": "MRH-016",
+      "subTheme": "Pièces, surfaces et dépendances",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire déclare aux conditions particulières un box privé de 25 m² situé à une autre adresse que son logement. Un vol survient à l'intérieur. Que prévoit la règle Macif (J2) ?",
+      "choices": [
+        { "key": "A", "label": "Le bâtiment et tout son contenu sont garantis automatiquement tant que la surface reste ≤ 50 m²", "correct": false },
+        { "key": "B", "label": "Le bâtiment est couvert sous réserve d'une surface totale ≤ 50 m² et d'une mention aux CP, mais son contenu est exclu", "correct": true },
+        { "key": "C", "label": "Aucun bâtiment situé à une autre adresse ne peut être assuré sur le contrat habitation", "correct": false },
+        { "key": "D", "label": "Le contenu est garanti à hauteur de 25 % du capital mobilier, sans mention aux CP jusqu'à 50 m²", "correct": false }
+      ],
+      "explanation": "Un bâtiment privatif non habitable situé à une autre adresse (garage, box, etc.) peut être assuré si sa surface totale est ≤ 50 m² et s'il est mentionné aux conditions particulières, mais son contenu est exclu.",
+      "trapNote": "Deux pièges cumulés sur le bâtiment à une autre adresse : la mention aux CP est requise même sous 50 m², et le contenu est exclu.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 20–22, 42 et 96 · J2, 35–38, 45–56 et 106–107",
+      "sourceExcerpt": "Bâtiment à une autre adresse : Garage, box ou autre bâtiment privatif non habitable. Surface totale ≤ 50 m² et mention aux CP. Le contenu est exclu."
+    },
+    {
+      "code": "MRH-017",
+      "subTheme": "Pièces, surfaces et dépendances",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment fonctionne le seuil de 50 m² pour les dépendances situées à la même adresse que le logement assuré ?",
+      "choices": [
+        { "key": "A", "label": "Les dépendances de moins de 50 m² n'ont pas besoin d'être déclarées et sont assurées d'office", "correct": false },
+        { "key": "B", "label": "Toute dépendance entraîne un surcoût immédiat dès le premier mètre carré déclaré", "correct": false },
+        { "key": "C", "label": "Il faut déclarer les dépendances quelle que soit leur surface ; couverture sans surcoût jusqu'à 50 m², puis mention aux CP requise au-delà", "correct": true },
+        { "key": "D", "label": "Les dépendances dépassant 50 m² ne peuvent jamais être assurées sur un contrat habitation Macif", "correct": false }
+      ],
+      "explanation": "Les dépendances doivent être déclarées quelle que soit leur surface. À la même adresse, elles bénéficient d'une couverture sans surcoût jusqu'à 50 m² de surface totale ; au-delà de 50 m², une mention aux conditions particulières est requise pour être assuré.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 20–22, 42 et 96 · J2, 35–38, 45–56 et 106–107",
+      "sourceExcerpt": "Le seuil de 50 m² : Déclarer les dépendances quelle que soit leur surface. À la même adresse, couverture sans surcoût jusqu'à 50 m² de surface totale. Au-delà, la mention aux conditions particulières est requise pour être assuré."
+    },
+    {
+      "code": "MRH-018",
+      "subTheme": "Pièces, surfaces et dépendances",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour une maison en construction, quel élément particulier J2 mentionne-t-il dans la qualification des annexes à la même adresse ?",
+      "choices": [
+        { "key": "A", "label": "Les matériaux du propriétaire présents sur le chantier", "correct": true },
+        { "key": "B", "label": "Les engins de chantier appartenant à l'entreprise de maçonnerie", "correct": false },
+        { "key": "C", "label": "Les combles non aménagés situés au-dessus de la partie habitable", "correct": false },
+        { "key": "D", "label": "Le contenu stocké dans un box loué à une autre adresse", "correct": false }
+      ],
+      "explanation": "Pour une maison, un mobile-home ou une HLL, une annexe est un local privatif non destiné à l'habitation à la même adresse (ni au-dessus ni en dessous de la partie habitable, avec communication et toiture commune possibles). En construction, J2 mentionne aussi les matériaux du propriétaire présents sur le chantier.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 20–22, 42 et 96 · J2, 35–38, 45–56 et 106–107",
+      "sourceExcerpt": "Maison, mobile-home ou HLL : Local privatif non destiné à l'habitation, à la même adresse, situé ni au-dessus ni en dessous de la partie habitable. Communication et toiture commune possibles. En construction, J2 mentionne aussi les matériaux du propriétaire présents sur le chantier."
+    },
+    {
+      "code": "MRH-019",
+      "subTheme": "Biens assurés et valeurs d'évaluation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un réfrigérateur mis en service pour la première fois il y a 6 ans et 8 mois (80 mois) est déclaré économiquement irréparable après un sinistre garanti. Quel taux de vétusté lui applique l'offre Macif ?",
+      "choices": [
+        { "key": "A", "label": "0 %, car les appareils électroménagers sont toujours indemnisés en valeur à neuf sans vétusté", "correct": false },
+        { "key": "B", "label": "80 %, à raison de 1 % par mois sans aucun plafond de vétusté", "correct": false },
+        { "key": "C", "label": "25 %, correspondant au plafond de vétusté général de l'assurance habitation", "correct": false },
+        { "key": "D", "label": "70 %, car la vétusté de 1 % par mois depuis la première mise en service est plafonnée à 70 %", "correct": true }
+      ],
+      "explanation": "Pour les appareils électriques, antennes et paraboles économiquement irréparables, l'indemnisation se fait en valeur à neuf avec une vétusté de 1 % par mois depuis la première mise en service, plafonnée à 70 %. À 80 mois, le plafond de 70 % s'applique.",
+      "trapNote": "Ne pas oublier le plafond de 70 % : au-delà de 70 mois (5 ans et 10 mois), la vétusté cesse d'augmenter.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1, diapos 42–46 et 106–110 · J2, 26–33 et 36–43",
+      "sourceExcerpt": "Appareils électriques, antennes et paraboles : Réparation, ou valeur à neuf si économiquement irréparable avec vétusté de 1 % par mois depuis la première mise en service, plafonnée à 70 %."
+    },
+    {
+      "code": "MRH-020",
+      "subTheme": "Biens assurés et valeurs d'évaluation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un téléviseur d'une valeur à neuf de 1 000 €, mis en service il y a 30 mois, est économiquement irréparable à la suite d'un sinistre garanti dans l'offre Macif. Quelle valeur d'indemnisation (hors franchise) résulte du barème de vétusté ?",
+      "choices": [
+        { "key": "A", "label": "1 000 €", "correct": false },
+        { "key": "B", "label": "700 €", "correct": true },
+        { "key": "C", "label": "300 €", "correct": false },
+        { "key": "D", "label": "750 €", "correct": false }
+      ],
+      "explanation": "La vétusté des appareils électriques est de 1 % par mois depuis la première mise en service, soit 30 % pour 30 mois (inférieur au plafond de 70 %). Sur une valeur à neuf de 1 000 €, la valeur indemnisée hors franchise est de 1 000 € × (1 - 30 %) = 700 €.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1, diapos 42–46 et 106–110 · J2, 26–33 et 36–43",
+      "sourceExcerpt": "Appareils électriques, antennes et paraboles : Réparation, ou valeur à neuf si économiquement irréparable avec vétusté de 1 % par mois depuis la première mise en service, plafonnée à 70 %."
+    },
+    {
+      "code": "MRH-021",
+      "subTheme": "Biens assurés et valeurs d'évaluation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans les règles d'évaluation de l'offre Macif (J2), à quelle catégorie de biens sont rattachées les cuisines et salles de bains intégrées ?",
+      "choices": [
+        { "key": "A", "label": "Au mobilier usuel / ameublement (réparation, ou remplacement si irréparable, évaluation possible par expert)", "correct": true },
+        { "key": "B", "label": "Aux appareils électriques soumis à une vétusté forfaitaire de 1 % par mois plafonnée à 70 %", "correct": false },
+        { "key": "C", "label": "Aux bijoux et objets de valeur évalués sur le marché de l'occasion", "correct": false },
+        { "key": "D", "label": "Aux aménagements extérieurs indemnisés uniquement dans le cadre d'une option dédiée", "correct": false }
+      ],
+      "explanation": "Dans l'offre Macif, les cuisines et salles de bains intégrées sont placées avec l'ameublement (mobilier usuel : réparation, ou remplacement si irréparable, évaluation possible par expert).",
+      "trapNote": "Bien qu'elles soient fixées dans la pièce, les cuisines et salles de bains intégrées sont rattachées à l'ameublement dans le tableau d'évaluation Macif.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1, diapos 42–46 et 106–110 · J2, 26–33 et 36–43",
+      "sourceExcerpt": "Mobilier usuel : Réparation, ou remplacement si irréparable, évaluation possible par expert. Cuisines et salles de bains intégrées placées avec l'ameublement."
+    },
+    {
+      "code": "MRH-022",
+      "subTheme": "Biens assurés et valeurs d'évaluation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment sont évalués les bijoux et objets de valeur irréparables dans l'offre Macif ?",
+      "choices": [
+        { "key": "A", "label": "En valeur à neuf avec déduction d'une vétusté de 1 % par mois plafonnée à 70 %", "correct": false },
+        { "key": "B", "label": "Au coût de reconstruction à l'identique au jour du sinistre sans déduction de vétusté", "correct": false },
+        { "key": "C", "label": "À la valeur d'un bien comparable par sa nature, son état et son ancienneté, d'après les ventes ou le marché de l'occasion", "correct": true },
+        { "key": "D", "label": "Sur un forfait fixe de 800 € par famille quel que soit le marché", "correct": false }
+      ],
+      "explanation": "Dans l'offre Macif, les bijoux et objets de valeur sont évalués sur la base de leur réparation, ou de la valeur d'un bien comparable par sa nature, son état et son ancienneté, d'après les ventes ou le marché de l'occasion.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1, diapos 42–46 et 106–110 · J2, 26–33 et 36–43",
+      "sourceExcerpt": "Bijoux et objets de valeur : Réparation, ou valeur d'un bien comparable par sa nature, son état et son ancienneté, d'après les ventes ou le marché de l'occasion."
+    },
+    {
+      "code": "MRH-023",
+      "subTheme": "Biens assurés et valeurs d'évaluation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'offre Macif (J2), comment est évaluée la partie habitable ainsi que les dépendances de moins de 50 m² ou de plus de 50 m² lorsqu'elles sont contiguës à l'habitation ?",
+      "choices": [
+        { "key": "A", "label": "À la valeur de remplacement avec déduction obligatoire d'une vétusté de 25 %", "correct": false },
+        { "key": "B", "label": "Au coût de réparation ou de reconstruction à l'identique au jour du sinistre, sans déduction de vétusté", "correct": true },
+        { "key": "C", "label": "Selon la cote du marché immobilier de l'occasion au jour du sinistre", "correct": false },
+        { "key": "D", "label": "Uniquement sur présentation de factures d'origine de moins de 5 ans", "correct": false }
+      ],
+      "explanation": "Dans le périmètre présenté en J2, la partie habitable, les installations et aménagements ainsi que les dépendances ≤ 50 m² ou > 50 m² contiguës à l'habitation sont évalués au coût de réparation ou de reconstruction à l'identique au jour du sinistre, sans déduction de vétusté.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1, diapos 42–46 et 106–110 · J2, 26–33 et 36–43",
+      "sourceExcerpt": "Partie habitable, installations et aménagements : Coût de réparation ou de reconstruction à l'identique au jour du sinistre, sans déduction de vétusté, dans le périmètre présenté. J2 vise aussi les dépendances ≤ 50 m² ou > 50 m² lorsqu'elles sont contiguës à l'habitation."
+    },
+    {
+      "code": "MRH-024",
+      "subTheme": "Biens assurés et valeurs d'évaluation",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les biens suivants situés dans l'habitation ou une dépendance assurée, lesquels relèvent de la définition du mobilier assuré ?",
+      "choices": [
+        { "key": "A", "label": "Les biens appartenant à une personne domiciliée chez l'assuré", "correct": true },
+        { "key": "B", "label": "Les bâtiments et éléments fixés ou incorporés comme les panneaux solaires", "correct": false },
+        { "key": "C", "label": "Les biens loués ou prêtés à l'assuré", "correct": true },
+        { "key": "D", "label": "Les biens confiés à l'assuré (étant rappelé que la RC pour bien confié a ses propres exclusions)", "correct": true }
+      ],
+      "explanation": "Le mobilier assuré comprend les biens de l'assuré ou d'une personne domiciliée chez lui, y compris les biens loués, prêtés ou confiés, situés dans l'habitation ou une dépendance assurée (avec vérification spécifique pour voyage, appareils d'assistance médicale et biens extérieurs).",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1, diapos 42–46 et 106–110 · J2, 26–33 et 36–43",
+      "sourceExcerpt": "Mobilier : biens de l'assuré ou d'une personne domiciliée chez lui, y compris biens loués, prêtés ou confiés, dans l'habitation ou une dépendance assurée. RC pour dommages à un bien confié obéit à ses propres exclusions."
+    },
+    {
+      "code": "MRH-025",
+      "subTheme": "Biens assurés et valeurs d'évaluation",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon J2 (diapo 33), quels éléments immobiliers ou extérieurs sont expressément cités comme assurables en option ?",
+      "choices": [
+        { "key": "A", "label": "Les murs porteurs et la toiture de la partie habitable", "correct": false },
+        { "key": "B", "label": "Les portails et les installations de jardin", "correct": true },
+        { "key": "C", "label": "Les embellissements intérieurs et le chauffage incorporé selon les CG", "correct": false },
+        { "key": "D", "label": "Les piscines", "correct": true }
+      ],
+      "explanation": "Parmi les biens immobiliers, les bâtiments et éléments fixés/incorporés (aménagements, panneaux solaires, chauffage, embellissements selon CG) relèvent de l'immobilier ; la diapo 33 distingue ensuite les portails, installations de jardin et piscines assurables en option.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1, diapos 42–46 et 106–110 · J2, 26–33 et 36–43",
+      "sourceExcerpt": "Diapo 33 : panneaux, borne de recharge, monuments funéraires, puis portails, installations de jardin et piscines assurables en option."
+    },
+    {
+      "code": "MRH-026",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels événements figurent parmi les extensions légales citées par J1 dans les garanties de dommages ?",
+      "choices": [
+        { "key": "A", "label": "La garantie tempête", "correct": true },
+        { "key": "B", "label": "Les catastrophes naturelles (CatNat)", "correct": true },
+        { "key": "C", "label": "Les attentats et les catastrophes technologiques", "correct": true },
+        { "key": "D", "label": "La panne interne des appareils électroménagers", "correct": false }
+      ],
+      "explanation": "J1 identifie quatre extensions légales : tempête, CatNat, attentats et catastrophes technologiques. La panne interne relève quant à elle d'une option contractuelle distincte.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "Extensions légales (J1) : tempête, CatNat, attentats et catastrophes technologiques."
+    },
+    {
+      "code": "MRH-027",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une fuite accidentelle survient sur une canalisation encastrée, obligeant à casser un mur pour la localiser et endommageant le parquet. Quelle dépense J1 cite-t-il parmi les exclusions fréquentes en Dégât des eaux ?",
+      "choices": [
+        { "key": "A", "label": "La recherche de fuite effectuée à l'intérieur du logement", "correct": false },
+        { "key": "B", "label": "Les dégradations consécutives causées au mur pour accéder à la fuite", "correct": false },
+        { "key": "C", "label": "La réparation du bien à l'origine du sinistre", "correct": true },
+        { "key": "D", "label": "L'humidité intérieure résultant directement de la fuite accidentelle", "correct": false }
+      ],
+      "explanation": "La garantie Dégât des eaux et gel couvre les dommages intérieurs (et l'humidité qui en résulte), la recherche de fuite à l'intérieur et les dégradations consécutives, mais J1 cite la réparation du bien à l'origine du sinistre parmi les exclusions fréquentes.",
+      "trapNote": "Attention à ne pas confondre la prise en charge de la recherche de fuite (garantie) avec le remplacement ou la réparation de la canalisation ou de l'appareil qui a fui (exclusion fréquente).",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "Recherche de fuite garantie à l'intérieur et dégradations consécutives. J1 cite la réparation du bien à l'origine du sinistre parmi les exclusions fréquentes."
+    },
+    {
+      "code": "MRH-028",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire laisse sa résidence principale inhabitée pendant 45 jours consécutifs en été. Quelle mesure de prévention Macif s'impose et quel est l'effet sur la garantie vol ?",
+      "choices": [
+        { "key": "A", "label": "Il doit fermer l'eau (au-delà de 30 jours) ; la réduction du vol mobilier à 25 % et la suspension des objets de valeur ne jouent qu'au-delà de 60 jours", "correct": true },
+        { "key": "B", "label": "Aucune mesure n'est requise pour l'eau en été, mais la garantie vol est suspendue dès le 31e jour", "correct": false },
+        { "key": "C", "label": "Il doit fermer l'eau dès 15 jours d'absence et le vol est limité à 25 % dès le 30e jour", "correct": false },
+        { "key": "D", "label": "La fermeture de l'eau et la suspension des objets de valeur s'appliquent ensemble à compter du 60e jour", "correct": false }
+      ],
+      "explanation": "Les règles de prévention Macif distinguent deux seuils : au-delà de 30 jours consécutifs sans occupation, il faut fermer l'eau ; au-delà de 60 jours consécutifs d'inhabitation en résidence principale, le vol du mobilier est limité à 25 % du capital et la couverture des objets de valeur est suspendue.",
+      "trapNote": "Confusion très classique entre les deux seuils d'inhabitation : 30 jours pour la fermeture de l'eau, 60 jours pour la limitation vol (25 %) et la suspension des objets de valeur.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "Au-delà de 30 jours consécutifs sans occupation, fermer l'eau. [...] En résidence principale inhabitée plus de 60 jours consécutifs, le vol du mobilier est limité à 25 % du capital et la couverture des objets de valeur est suspendue."
+    },
+    {
+      "code": "MRH-029",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une résidence principale est cambriolée alors qu'elle était inhabitée depuis 75 jours consécutifs. Quelle limitation contractuelle Macif s'applique ?",
+      "choices": [
+        { "key": "A", "label": "L'indemnisation du vol est totalement refusée pour l'ensemble du mobilier comme pour les objets de valeur", "correct": false },
+        { "key": "B", "label": "Une franchise majorée de 1 520 € est déduite, sans réduction du capital garanti", "correct": false },
+        { "key": "C", "label": "Le mobilier est indemnisé à 50 % du capital et les objets de valeur sont plafonnés à 25 %", "correct": false },
+        { "key": "D", "label": "Le vol du mobilier est limité à 25 % du capital et la couverture des objets de valeur est suspendue", "correct": true }
+      ],
+      "explanation": "Lorsque la résidence principale est inhabitée plus de 60 jours consécutifs, la garantie vol n'est pas totalement supprimée pour le mobilier usuel : elle est limitée à 25 % du capital, tandis que la couverture des objets de valeur est suspendue.",
+      "trapNote": "Piège sur la portée de la sanction au-delà de 60 jours : le mobilier reste couvert jusqu'à 25 % du capital, seules les garanties sur objets de valeur sont suspendues.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "En résidence principale inhabitée plus de 60 jours consécutifs, le vol du mobilier est limité à 25 % du capital et la couverture des objets de valeur est suspendue."
+    },
+    {
+      "code": "MRH-030",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "À la suite d'une tempête ayant endommagé la toiture, dans quel délai les précipitations doivent-elles pénétrer dans le bâtiment pour que les dommages d'eau consécutifs soient garantis ?",
+      "choices": [
+        { "key": "A", "label": "Dans les 24 heures", "correct": false },
+        { "key": "B", "label": "Dans les 5 jours ouvrés", "correct": false },
+        { "key": "C", "label": "Dans les 72 heures", "correct": false },
+        { "key": "D", "label": "Dans les 48 heures", "correct": true }
+      ],
+      "explanation": "Au titre de la garantie Tempête, grêle et autres événements climatiques, les dommages d'eau consécutifs sont garantis si les précipitations pénètrent dans les 48 h.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "Tempête, grêle et autres événements climatiques : Vent et projections, grêle, poids neige/glace, dommages d'eau consécutifs si précipitations pénètrent dans les 48 h."
+    },
+    {
+      "code": "MRH-031",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles sont les franchises légales citées par J1 pour une Catastrophe naturelle (cas général et sécheresse/réhydratation), et quelle règle de franchise s'applique en Catastrophe technologique ?",
+      "choices": [
+        { "key": "A", "label": "300 € en CatNat générale, 750 € en sécheresse/réhydratation, et 380 € en Catastrophe technologique", "correct": false },
+        { "key": "B", "label": "380 € en CatNat générale, 800 € en sécheresse/réhydratation, et sans franchise en Catastrophe technologique", "correct": false },
+        { "key": "C", "label": "380 € en CatNat générale, 1 520 € en sécheresse/réhydratation, et sans franchise en Catastrophe technologique", "correct": true },
+        { "key": "D", "label": "1 520 € en CatNat générale, 380 € en sécheresse/réhydratation, et 380 € en Catastrophe technologique", "correct": false }
+      ],
+      "explanation": "En Catastrophe naturelle, J1 mentionne une franchise de 380 € et de 1 520 € pour sécheresse/réhydratation (après arrêté au Journal officiel). En Catastrophe technologique (après arrêté), l'indemnisation des dommages directs et du déblaiement/démolition s'effectue sans franchise.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "Franchises J1 : 380 € et 1 520 € pour sécheresse/réhydratation. [...] Catastrophe technologique : arrêté, dommages directs, déblaiement/démolition, sans franchise."
+    },
+    {
+      "code": "MRH-032",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Au titre de la garantie Incendie et explosion, quelle mesure favorable s'applique aux dispositifs anti-feu à usage unique et à la recharge d'extincteur utilisés lors d'un sinistre ?",
+      "choices": [
+        { "key": "A", "label": "Ils sont pris en charge sans franchise", "correct": true },
+        { "key": "B", "label": "Ils sont indemnisés après application d'une vétusté de 1 % par mois", "correct": false },
+        { "key": "C", "label": "Ils sont couverts uniquement si le sociétaire a souscrit l'option Panne d'un appareil", "correct": false },
+        { "key": "D", "label": "Ils restent à la charge de l'assuré au titre des mesures de prévention", "correct": false }
+      ],
+      "explanation": "La garantie Incendie et explosion couvre l'incendie, l'explosion/implosion, les fumées accidentelles, les dommages causés par les secours, ainsi que les dispositifs anti-feu à usage unique et la recharge d'extincteur utilisés, sans franchise.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "Incendie et explosion : Incendie, explosion/implosion et fumées accidentelles. Dommages causés par les secours. Dispositifs anti-feu à usage unique et recharge d'extincteur utilisés sans franchise."
+    },
+    {
+      "code": "MRH-033",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Une surtension endommage un appareil électroménager, tandis qu'un autre appareil subit une panne interne sans cause extérieure. Comment J2 traite-t-il ces deux événements ?",
+      "choices": [
+        { "key": "A", "label": "Les deux relèvent de la garantie de base Dommages électriques / foudre", "correct": false },
+        { "key": "B", "label": "La surtension relève de la garantie Dommages électriques / foudre, alors que la panne interne relève d'une option distincte", "correct": true },
+        { "key": "C", "label": "Les appareils mobiliers sont exclus des Dommages électriques, seuls les appareils incorporés étant couverts", "correct": false },
+        { "key": "D", "label": "La panne interne est couverte en base jusqu'à 70 % de vétusté, et la surtension est en option", "correct": false }
+      ],
+      "explanation": "La garantie Dommages électriques / foudre (J2) couvre la surtension, le court-circuit et la foudre sur les installations/appareils incorporés, les appareils mobiliers, les antennes et les paraboles. La panne interne relève en revanche d'une option distincte.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "Dommages électriques / foudre : Surtension, court-circuit ou foudre. J2 couvre installations/appareils incorporés, appareils mobiliers, antennes et paraboles. La panne interne relève d'une option distincte."
+    },
+    {
+      "code": "MRH-034",
+      "subTheme": "Garanties de dommages et prévention",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les événements suivants, lesquels sont garantis au titre du Bris de vitres ou du Choc de véhicules selon J2 ?",
+      "choices": [
+        { "key": "A", "label": "Le bris des parties transparentes des panneaux solaires et des éléments synthétiques assimilés aux vitrages du bâti", "correct": true },
+        { "key": "B", "label": "Le vol d'objets précieux rangés dans une véranda ou une dépendance", "correct": false },
+        { "key": "C", "label": "Le choc d'un véhicule terrestre à moteur (VTM) et de ses accessoires", "correct": true },
+        { "key": "D", "label": "La chute d'un aéronef ou d'un engin spatial, ainsi que les dommages liés au mur du son", "correct": true }
+      ],
+      "explanation": "Selon J2, le Bris de vitres couvre les vitrages du bâti, les éléments synthétiques assimilés et les parties transparentes des panneaux solaires ; le Choc de véhicules inclut les VTM et accessoires, la chute d'aéronef ou d'engin spatial et le mur du son. Le vol d'objets précieux en véranda ou dépendance est en revanche cité parmi les exclusions vol J1.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1, diapos 50–74 et 80 · J2, 29 et 73–84",
+      "sourceExcerpt": "Bris de vitres / choc de véhicules : Bris des vitrages du bâti, éléments synthétiques assimilés et parties transparentes des panneaux solaires (J2). Choc inclut VTM et accessoires, chute d'aéronef ou engin spatial, mur du son."
+    },
+    {
+      "code": "MRH-035",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un locataire fait tomber un objet lourd qui fissure la baignoire du logement loué. Comment s'analyse la prise en charge au titre de la RC Locataire ou occupant ?",
+      "choices": [
+        { "key": "A", "label": "La RC Locataire indemnise automatiquement tout dommage matériel causé aux équipements du bailleur", "correct": false },
+        { "key": "B", "label": "Le dommage est pris en charge par la garantie Dégât des eaux même en l'absence de fuite", "correct": false },
+        { "key": "C", "label": "La responsabilité du locataire n'est jamais engagée envers le bailleur pour une dégradation accidentelle", "correct": false },
+        { "key": "D", "label": "La RC Locataire vise les événements garantis (incendie, explosion, fumées, dégât des eaux) ; un simple bris de baignoire peut engager le locataire sans relever de ces événements", "correct": true }
+      ],
+      "explanation": "La RC Locataire ou occupant couvre la responsabilité envers le propriétaire pour les dommages matériels et immatériels aux locaux/immeuble liés aux événements garantis (incendie, explosion, fumées, dégât des eaux). Comme le souligne J1, un simple bris de baignoire peut engager le locataire sans relever des événements garantis.",
+      "trapNote": "Ne pas confondre responsabilité juridique du locataire (qui existe) et garantie d'assurance RC locative (limitée aux événements garantis).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "RC Locataire ou occupant : Responsabilité envers le propriétaire pour dommages matériels et immatériels aux locaux/immeuble liés aux événements garantis (incendie, explosion, fumées, dégât des eaux). [...] Un simple bris de baignoire peut engager le locataire sans relever des événements garantis."
+    },
+    {
+      "code": "MRH-036",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Selon l'exemple de J2, l'enfant de 21 ans d'un sociétaire, sans enfant, est parti poursuivre ses études à Barcelone. Quelle est sa qualité au regard de la RC vie privée du contrat parental ?",
+      "choices": [
+        { "key": "A", "label": "Il est assuré, car il a moins de 25 ans, est sans enfant et poursuit ses études", "correct": true },
+        { "key": "B", "label": "Il perd la qualité d'assuré dès qu'il ne vit plus physiquement sous le toit parental", "correct": false },
+        { "key": "C", "label": "Il est considéré comme un tiers parce qu'il étudie en dehors du territoire national", "correct": false },
+        { "key": "D", "label": "Il est assuré uniquement jusqu'à sa majorité à 18 ans, même en cas d'études supérieures", "correct": false }
+      ],
+      "explanation": "En RC vie privée, sont assurés les enfants de moins de 25 ans, sans enfant, vivant au foyer ou poursuivant leurs études. J2 donne l'exemple précis d'un enfant de 21 ans parti étudier à Barcelone : il reste assuré.",
+      "trapNote": "Le départ du foyer pour études (y compris à l'étranger) ne retire pas la qualité d'assuré tant que l'enfant a moins de 25 ans et n'a pas d'enfant.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "Enfants de moins de 25 ans, sans enfant, au foyer ou poursuivant leurs études. [...] Exemples J2 : un enfant de 21 ans parti étudier à Barcelone est assuré."
+    },
+    {
+      "code": "MRH-037",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Deux colocataires vivent sous le même toit et un seul est sociétaire du contrat habitation Macif. Le colocataire acquiert-il la qualité d'assuré en RC vie privée ?",
+      "choices": [
+        { "key": "A", "label": "Oui, dès lors qu'il vit de manière permanente sous le même toit que le sociétaire", "correct": false },
+        { "key": "B", "label": "Oui, à condition qu'il ait moins de 25 ans et soit étudiant", "correct": false },
+        { "key": "C", "label": "Non, un colocataire ne prend pas la qualité d'assuré par sa seule colocation", "correct": true },
+        { "key": "D", "label": "Oui, grâce à la clause pour le compte des autres occupants prévue en colocation", "correct": false }
+      ],
+      "explanation": "Sont assurés en vie privée le sociétaire, son conjoint/partenaire/concubin notoire sous le même toit, les enfants répondant aux critères, les ascendants au foyer et certains majeurs protégés/mineurs confiés par décision judiciaire. J2 précise explicitement qu'un colocataire ne prend pas la qualité d'assuré par sa seule colocation.",
+      "trapNote": "La simple cohabitation en colocation ne crée pas le lien de concubinage notoire : le colocataire n'est pas assuré d'office en RC vie privée.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "Exemples J2 : un enfant de 21 ans parti étudier à Barcelone est assuré ; un colocataire ne prend pas la qualité d'assuré par sa seule colocation."
+    },
+    {
+      "code": "MRH-038",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En RC vie privée, quelles personnes sont exclues de la qualité de « tiers » ?",
+      "choices": [
+        { "key": "A", "label": "Un voisin dont le véhicule est endommagé par le chien de l'assuré", "correct": false },
+        { "key": "B", "label": "Les ascendants et descendants de l'assuré, ainsi que leurs conjoints ou partenaires", "correct": true },
+        { "key": "C", "label": "Les préposés de l'assuré dans l'exercice de leur service", "correct": true },
+        { "key": "D", "label": "Le représentant légal d'une personne morale", "correct": true }
+      ],
+      "explanation": "La notion de tiers exclut les assurés, les ascendants et descendants et leurs conjoints/partenaires, les préposés en service, ainsi que le représentant légal d'une personne morale. En revanche, un voisin est bien un tiers (exemple J1 : chien qui raye la voiture d'un voisin).",
+      "trapNote": "Attention : même s'ils ne vivent pas au foyer (et ne sont donc pas assurés), les ascendants et descendants et leurs conjoints/partenaires sont exclus de la qualité de tiers.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "Qui est tiers ? Exclut assurés, ascendants et descendants et leurs conjoints/partenaires, préposés en service, représentant légal d'une personne morale."
+    },
+    {
+      "code": "MRH-039",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Malgré l'exclusion de principe des activités professionnelles en RC vie privée, quelle activité d'accueil à domicile figure parmi les exceptions encadrées et dans quelle limite ?",
+      "choices": [
+        { "key": "A", "label": "Les chambres d'hôtes, dans la limite de 5 chambres", "correct": false },
+        { "key": "B", "label": "Les chambres d'hôtes, dans la limite de 2 chambres", "correct": true },
+        { "key": "C", "label": "La gestion d'une crèche privée au domicile, sans limite d'enfants", "correct": false },
+        { "key": "D", "label": "La location saisonnière de tout immeuble professionnel, jusqu'à 50 m²", "correct": false }
+      ],
+      "explanation": "Parmi les exceptions encadrées aux exclusions de la RC vie privée, le support cite le baby-sitting, l'entraide bénévole et les chambres d'hôtes dans la limite de 2 chambres.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "Exceptions encadrées : usage d'un véhicule à l'insu des adultes par un enfant mineur, certains engins en lieu privé, drone de loisirs, fauteuils motorisés ; baby-sitting, entraide bénévole, chambres d'hôtes dans la limite de 2 chambres."
+    },
+    {
+      "code": "MRH-040",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelle est la portée exacte de l'extension RC dédiée à l'assistant maternel agréé dans le contrat habitation ?",
+      "choices": [
+        { "key": "A", "label": "Elle couvre l'activité au domicile, hors crèche et hors activité d'assistant familial", "correct": true },
+        { "key": "B", "label": "Elle couvre indifféremment l'assistant maternel agréé, l'assistant familial et l'exercice en crèche", "correct": false },
+        { "key": "C", "label": "Elle concerne uniquement l'activité d'assistant familial exercée à domicile", "correct": false },
+        { "key": "D", "label": "Elle s'applique uniquement aux gardes occasionnelles de baby-sitting sans agrément", "correct": false }
+      ],
+      "explanation": "Le support prévoit une extension au domicile pour l'assistant maternel agréé, tout en excluant expressément l'exercice en crèche et l'activité d'assistant familial.",
+      "trapNote": "Ne pas confondre assistant maternel agréé (couvert au domicile via l'extension) et assistant familial (exclu, tout comme la crèche).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "Assistant maternel agréé : extension au domicile, hors crèche et activité d'assistant familial."
+    },
+    {
+      "code": "MRH-041",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire détient un chien de 2e catégorie dont l'attestation comportementale indique un niveau 2. Quelle est la règle d'acceptation et de suivi Macif (J2) ?",
+      "choices": [
+        { "key": "A", "label": "Refus automatique, tous les chiens catégorisés étant exclus de la RC vie privée", "correct": false },
+        { "key": "B", "label": "Acceptation définitive sans aucun renouvellement, seul le niveau 3 exigeant un contrôle", "correct": false },
+        { "key": "C", "label": "Acceptation sous réserve d'un renouvellement annuel de l'attestation comportementale", "correct": false },
+        { "key": "D", "label": "Acceptation au titre des niveaux 1 et 2, avec renouvellement de l'attestation comportementale tous les 3 ans au niveau 2", "correct": true }
+      ],
+      "explanation": "La 1re catégorie est refusée. Pour les chiens de 2e catégorie, l'acceptation repose sur l'attestation comportementale : les niveaux 1 et 2 sont acceptés, les niveaux 3 et 4 sont refusés, avec un renouvellement tous les 3 ans au niveau 2 (J2).",
+      "trapNote": "Retenir les trois repères : 1re catégorie refusée ; 2e catégorie niveaux 1-2 acceptés / 3-4 refusés ; renouvellement tous les 3 ans au niveau 2.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "Chiens catégorisés : 1re catégorie refusée. 2e catégorie : attestation comportementale — niveaux 1 et 2 acceptés, niveaux 3 et 4 refusés ; renouvellement tous les 3 ans au niveau 2 (J2)."
+    },
+    {
+      "code": "MRH-042",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon J2, quelles limites techniques définissent le vélo à assistance au pédalage dont les dommages aux tiers relèvent de la RC vie privée ?",
+      "choices": [
+        { "key": "A", "label": "Coupure de l'assistance à 45 km/h et moteur limité à 500 W", "correct": false },
+        { "key": "B", "label": "Propulsion motorisée autonome jusqu'à 25 km/h sans obligation de pédalage", "correct": false },
+        { "key": "C", "label": "Assistance au pédalage avec coupure à 25 km/h et moteur limité à 250 W", "correct": true },
+        { "key": "D", "label": "Assistance au pédalage avec coupure à 20 km/h et moteur limité à 150 W", "correct": false }
+      ],
+      "explanation": "J2 distingue l'engin non motorisé, le vélo à assistance au pédalage (coupure à 25 km/h, moteur limité à 250 W) et la propulsion motorisée. Pour les deux premiers, les dommages aux tiers relèvent de la RC vie privée, les blessures d'une garantie accident et les dommages/vol de l'engin d'une option.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "Mobilité : distinguer engin non motorisé, vélo à assistance au pédalage (coupure à 25 km/h, moteur limité à 250 W selon J2) et propulsion motorisée. Pour les deux premiers : dommages aux tiers en RC vie privée, blessures via garantie accident, dommages/vol de l'engin en option."
+    },
+    {
+      "code": "MRH-043",
+      "subTheme": "Responsabilité civile, tiers et mobilité",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les situations suivantes, lesquelles bénéficient d'une exception encadrée aux exclusions de la RC vie privée ?",
+      "choices": [
+        { "key": "A", "label": "L'usage d'un véhicule à l'insu des adultes par un enfant mineur", "correct": true },
+        { "key": "B", "label": "L'utilisation d'un drone de loisirs ou d'un fauteuil motorisé", "correct": true },
+        { "key": "C", "label": "Les actes volontaires et la pratique de la chasse", "correct": false },
+        { "key": "D", "label": "Les dommages immatériels purs et les dommages aux biens loués, confiés ou empruntés", "correct": false }
+      ],
+      "explanation": "Les exclusions J1 incluent les actes volontaires, les dommages immatériels purs, les activités professionnelles, les VTAM/remorques/embarcations, la chasse et les dommages aux biens loués/confiés/empruntés. En revanche, l'usage d'un véhicule à l'insu des adultes par un enfant mineur, certains engins en lieu privé, le drone de loisirs et les fauteuils motorisés constituent des exceptions encadrées.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1, diapos 74, 81–92 et 129 · J2, 86–96",
+      "sourceExcerpt": "Exclusions J1 : actes volontaires, dommages immatériels purs, activités professionnelles, VTAM/remorques/embarcations, chasse, dommages aux biens loués/confiés/empruntés. Exceptions encadrées : usage d'un véhicule à l'insu des adultes par un enfant mineur, certains engins en lieu privé, drone de loisirs, fauteuils motorisés."
+    },
+    {
+      "code": "MRH-044",
+      "subTheme": "Options, défense-recours et assistance",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire ayant souscrit l'option « Objets emportés » égare sa prothèse auditive ainsi que son téléphone mobile (simple perte, sans vol ni accident). Comment joue l'option selon J2 ?",
+      "choices": [
+        { "key": "A", "label": "La perte est couverte pour tous les appareils nomades comme pour les prothèses auditives", "correct": false },
+        { "key": "B", "label": "La perte est prévue pour les prothèses auditives et leurs accessoires, alors que les mobiles/appareils nomades sont couverts pour le vol et les dommages accidentels", "correct": true },
+        { "key": "C", "label": "La perte n'est jamais couverte par l'option Objets emportés, même pour les prothèses auditives", "correct": false },
+        { "key": "D", "label": "L'option Objets emportés ne s'applique qu'au domicile et exclut les déplacements", "correct": false }
+      ],
+      "explanation": "L'option Objets emportés couvre en tous lieux le vol et les dommages accidentels des mobiles/appareils nomades et des instruments de musique/matériels de loisirs. Spécifiquement pour les prothèses auditives et leurs accessoires, la perte est également prévue.",
+      "trapNote": "Exception importante au sein de l'option Objets emportés : seule la catégorie prothèses auditives et accessoires inclut la perte.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1, diapos 74, 77 et 91–92 · J2, 96–100",
+      "sourceExcerpt": "Objets emportés : En tous lieux pour mobiles/appareils nomades et instruments de musique/matériels de loisirs (vol et dommages accidentels). Pour les prothèses auditives et accessoires, la perte est également prévue."
+    },
+    {
+      "code": "MRH-045",
+      "subTheme": "Options, défense-recours et assistance",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Que couvre l'option Macif « Vélos et mobilité douce » présentée en J2 ?",
+      "choices": [
+        { "key": "A", "label": "Le vol et les dommages accidentels en tous lieux pour vélos et tricycles (y compris VAE), accessoires fixés et autres engins personnels sans moteur", "correct": true },
+        { "key": "B", "label": "Uniquement le vol au domicile dans un local fermé à clé pour les vélos non motorisés", "correct": false },
+        { "key": "C", "label": "Les dommages aux tiers causés par tout véhicule à propulsion motorisée autonome", "correct": false },
+        { "key": "D", "label": "La panne interne mécanique et électrique des vélos électriques uniquement à domicile", "correct": false }
+      ],
+      "explanation": "L'option Vélos et mobilité douce garantit le vol et les dommages accidentels en tous lieux pour les vélos et tricycles (y compris VAE), leurs accessoires fixés et les autres engins personnels sans moteur.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1, diapos 74, 77 et 91–92 · J2, 96–100",
+      "sourceExcerpt": "Vélos et mobilité douce : Vol et dommages accidentels en tous lieux pour vélos et tricycles (y compris VAE), accessoires fixés et autres engins personnels sans moteur."
+    },
+    {
+      "code": "MRH-046",
+      "subTheme": "Options, défense-recours et assistance",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire subit un préjudice non indemnisé imputable à un tiers d'un montant de 520 €. Quel niveau d'intervention la garantie Défense-recours Macif (J2) permet-elle d'engager ?",
+      "choices": [
+        { "key": "A", "label": "Aucun recours, le seuil minimal d'intervention amiable étant fixé à 750 €", "correct": false },
+        { "key": "B", "label": "Un recours amiable puis un recours judiciaire faute d'accord, les deux seuils étant dépassés", "correct": false },
+        { "key": "C", "label": "Un recours judiciaire direct, car le recours amiable est réservé aux préjudices de moins de 300 €", "correct": false },
+        { "key": "D", "label": "Un recours amiable (seuil dépassé au-delà de 300 €), mais pas de recours judiciaire (seuil requis au-delà de 750 €)", "correct": true }
+      ],
+      "explanation": "Dans la garantie Défense-recours (J2), pour le préjudice non indemnisé imputable à un tiers, le recours amiable intervient au-delà de 300 €, puis le recours judiciaire au-delà de 750 € faute d'accord. Pour 520 €, seul le recours amiable est ouvert.",
+      "trapNote": "Bien distinguer les deux seuils de la garantie Défense-recours : > 300 € pour l'amiable et > 750 € pour le judiciaire.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1, diapos 74, 77 et 91–92 · J2, 96–100",
+      "sourceExcerpt": "Défense-recours : Défense amiable ou devant juridiction quand une RC du contrat peut jouer. Pour le préjudice non indemnisé imputable à un tiers : recours amiable au-delà de 300 €, puis judiciaire au-delà de 750 € faute d'accord (J2)."
+    },
+    {
+      "code": "MRH-047",
+      "subTheme": "Options, défense-recours et assistance",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle différence le support (J2) met-il en avant entre le Niveau 1 et le Niveau 2 de l'option Protection juridique ?",
+      "choices": [
+        { "key": "A", "label": "Le Niveau 1 ne fournit que des infos téléphoniques et le Niveau 2 ouvre le recours amiable au-delà de 300 €", "correct": false },
+        { "key": "B", "label": "Le Niveau 1 vise les successions et donations, tandis que le Niveau 2 vise le voisinage et les travaux", "correct": false },
+        { "key": "C", "label": "Le Niveau 1 couvre notamment les travaux sur la résidence et le voisinage ; le Niveau 2 couvre notamment les litiges individuels du travail, les successions ou donations", "correct": true },
+        { "key": "D", "label": "Le Niveau 1 est réservé aux locataires et le Niveau 2 est réservé aux propriétaires non occupants", "correct": false }
+      ],
+      "explanation": "Dans l'option Protection juridique (J2), le Niveau 1 porte notamment sur les travaux sur la résidence et le voisinage, tandis que le Niveau 2 inclut notamment les litiges individuels du travail, les successions ou les donations.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1, diapos 74, 77 et 91–92 · J2, 96–100",
+      "sourceExcerpt": "Protection juridique : Niveau 1 (travaux sur la résidence, voisinage, entre autres). Niveau 2 (litiges individuels du travail, succession ou donation, entre autres)."
+    },
+    {
+      "code": "MRH-048",
+      "subTheme": "Options, défense-recours et assistance",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En cas d'incident domestique sérieux hors sinistre, quelle prestation l'assistance Macif prévoit-elle ?",
+      "choices": [
+        { "key": "A", "label": "La prise en charge du déplacement et de la 1re heure de main-d'œuvre, jusqu'à 5 fois par an d'assurance", "correct": true },
+        { "key": "B", "label": "La prise en charge intégrale des pièces et de la main-d'œuvre, sans limite annuelle", "correct": false },
+        { "key": "C", "label": "Une enveloppe forfaitaire de 800 € par famille pour remplacer les appareils défectueux", "correct": false },
+        { "key": "D", "label": "Aucune intervention, l'assistance étant strictement réservée aux suites d'un sinistre garanti", "correct": false }
+      ],
+      "explanation": "Même hors sinistre, l'assistance Macif intervient en cas d'incident domestique sérieux en prenant en charge le déplacement et la 1re heure de main-d'œuvre, jusqu'à 5 fois par an d'assurance (ainsi que l'assistance nuisibles en résidence principale et les infos juridiques par téléphone ou MacifJuris).",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1, diapos 74, 77 et 91–92 · J2, 96–100",
+      "sourceExcerpt": "Incident domestique sérieux hors sinistre : déplacement et 1re heure de main-d'œuvre, jusqu'à 5 fois par an d'assurance."
+    },
+    {
+      "code": "MRH-049",
+      "subTheme": "Options, défense-recours et assistance",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Après un événement garanti, quel plafond l'assistance Macif prévoit-elle pour les vêtements et effets essentiels ?",
+      "choices": [
+        { "key": "A", "label": "Jusqu'à 300 € par personne", "correct": false },
+        { "key": "B", "label": "Jusqu'à 800 € par famille", "correct": true },
+        { "key": "C", "label": "Jusqu'à 750 € par sinistre", "correct": false },
+        { "key": "D", "label": "Jusqu'à 1 520 € par famille", "correct": false }
+      ],
+      "explanation": "Après un événement garanti, l'assistance prévoit l'intervention urgente, le gardiennage si le bâtiment n'est pas sécurisable, ainsi que les vêtements et effets essentiels jusqu'à 800 € par famille.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1, diapos 74, 77 et 91–92 · J2, 96–100",
+      "sourceExcerpt": "Après événement garanti : intervention urgente, gardiennage si bâtiment non sécurisable, vêtements et effets essentiels jusqu'à 800 € par famille."
+    },
+    {
+      "code": "MRH-050",
+      "subTheme": "Options, défense-recours et assistance",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles prises en charge peuvent intervenir selon le cas au titre de l'option Macif « Canalisations extérieures » (réseaux enterrés d'eau, d'évacuation, d'eaux pluviales ou piscine/spa) ?",
+      "choices": [
+        { "key": "A", "label": "La recherche de fuite et les dégradations de recherche", "correct": true },
+        { "key": "B", "label": "La panne interne des appareils d'image et son du salon", "correct": false },
+        { "key": "C", "label": "Les réparations et le débouchage", "correct": true },
+        { "key": "D", "label": "La surconsommation d'eau", "correct": true }
+      ],
+      "explanation": "L'option Canalisations extérieures couvre les réseaux enterrés d'eau, d'évacuation, d'eaux pluviales ou de piscine/spa pour la recherche de fuite, les dégradations de recherche, les réparations, la surconsommation et le débouchage selon le cas.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1, diapos 74, 77 et 91–92 · J2, 96–100",
+      "sourceExcerpt": "Canalisations extérieures : Réseaux enterrés d'eau, d'évacuation, d'eaux pluviales ou piscine/spa. Recherche de fuite, dégradations de recherche, réparations, surconsommation et débouchage selon le cas."
+    },
+    {
+      "code": "MRH-051",
+      "subTheme": "Options, défense-recours et assistance",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels postes figurent parmi les frais et pertes après sinistre recensés dans le support ?",
+      "choices": [
+        { "key": "A", "label": "Le financement d'un robot tondeuse et des équipements de sécurité d'une piscine", "correct": false },
+        { "key": "B", "label": "Le déblaiement/démolition, la mise aux normes et la prime dommages-ouvrage", "correct": true },
+        { "key": "C", "label": "Le relogement ou la perte d'usage, la perte de loyers et l'insolvabilité du tiers responsable", "correct": true },
+        { "key": "D", "label": "La perte d'une prothèse auditive en dehors de tout sinistre garanti", "correct": false }
+      ],
+      "explanation": "Les frais et pertes après sinistre cités comprennent : déblaiement/démolition, mise aux normes, gardiennage/clôture, déplacement du mobilier, prime dommages-ouvrage, relogement ou perte d'usage, frais indirects, perte de loyers et insolvabilité du tiers responsable.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1, diapos 74, 77 et 91–92 · J2, 96–100",
+      "sourceExcerpt": "Frais et pertes après sinistre : déblaiement/démolition, mise aux normes, gardiennage/clôture, déplacement du mobilier, prime dommages-ouvrage, relogement ou perte d'usage, frais indirects, perte de loyers, insolvabilité du tiers responsable."
+    },
+    {
+      "code": "MRH-052",
+      "subTheme": "Tarif, traitement de sinistre et IRSI",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon l'exemple chiffré de J1, si 15 incendies sur 10 000 maisons engendrent 530 000 € de dommages, à combien s'élève la prime pure incendie par maison ?",
+      "choices": [
+        { "key": "A", "label": "15 € par maison", "correct": false },
+        { "key": "B", "label": "35,33 € par maison", "correct": false },
+        { "key": "C", "label": "53 € par maison", "correct": true },
+        { "key": "D", "label": "530 € par maison", "correct": false }
+      ],
+      "explanation": "La prime pure est égale à la fréquence multipliée par le coût moyen : (15 / 10 000) × (530 000 € / 15) = 530 000 € / 10 000 = 53 € par maison.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J1, diapos 38–40, 80, 96–105 et 111–113 · J2, 18–20 et 27–29",
+      "sourceExcerpt": "Prime pure = fréquence × coût moyen. Exemple J1 : 15 incendies sur 10 000 maisons engendrent 530 000 € de dommages -> prime pure incendie de 53 € par maison."
+    },
+    {
+      "code": "MRH-053",
+      "subTheme": "Tarif, traitement de sinistre et IRSI",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire est victime d'un cambriolage, puis plus tard d'une inondation reconnue par arrêté de catastrophe naturelle au Journal officiel. Quels délais de déclaration (J1) s'appliquent respectivement à ces deux sinistres ?",
+      "choices": [
+        { "key": "A", "label": "5 jours ouvrés pour le vol et 10 jours après la publication de l'arrêté CatNat", "correct": false },
+        { "key": "B", "label": "2 jours ouvrés pour le vol et 30 jours après la publication de l'arrêté CatNat", "correct": true },
+        { "key": "C", "label": "48 heures calendaires pour le vol et 5 jours ouvrés après la publication de l'arrêté CatNat", "correct": false },
+        { "key": "D", "label": "2 jours ouvrés pour le vol et 60 jours après la publication de l'arrêté CatNat", "correct": false }
+      ],
+      "explanation": "Les délais de déclaration présentés en J1 sont de 5 jours ouvrés dans le cas général, 2 jours ouvrés en cas de vol et 30 jours après la publication de l'arrêté au Journal officiel en Catastrophe naturelle.",
+      "trapNote": "Ne pas confondre le délai général (5 jours ouvrés), le délai raccourci pour le vol (2 jours ouvrés) et le délai spécifique CatNat (30 jours après publication de l'arrêté).",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J1, diapos 38–40, 80, 96–105 et 111–113 · J2, 18–20 et 27–29",
+      "sourceExcerpt": "Protéger et déclarer : Délais J1 : 5 jours ouvrés (cas général), 2 jours ouvrés (vol), 30 jours après publication arrêté CatNat."
+    },
+    {
+      "code": "MRH-054",
+      "subTheme": "Tarif, traitement de sinistre et IRSI",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Lors d'un dégât des eaux évalué à 3 200 € HT, un assuré invoque la convention IRSI pour contester les règles d'indemnisation prévues à son contrat. Que rappelle le support sur la portée juridique d'IRSI ?",
+      "choices": [
+        { "key": "A", "label": "La convention IRSI prime toujours sur les conditions générales et particulières du contrat de l'assuré", "correct": false },
+        { "key": "B", "label": "La convention IRSI ne concerne que les sinistres supérieurs à 5 000 € HT", "correct": false },
+        { "key": "C", "label": "La convention IRSI supprime la franchise contractuelle de l'assuré pour les dégâts des eaux", "correct": false },
+        { "key": "D", "label": "La convention IRSI organise les relations entre assureurs et n'est pas opposable aux assurés", "correct": true }
+      ],
+      "explanation": "La convention IRSI vise les dégâts des eaux et incendies jusqu'à 5 000 € HT, organise les relations entre assureurs et n'est pas opposable aux assurés.",
+      "trapNote": "Point fondamental d'examen : une convention inter-assureurs comme IRSI organise les rapports entre assureurs et n'est jamais opposable aux assurés.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J1, diapos 38–40, 80, 96–105 et 111–113 · J2, 18–20 et 27–29",
+      "sourceExcerpt": "Convention IRSI : Succède à la CIDRE depuis le 1er juin 2018, vise les dégâts des eaux et incendies jusqu'à 5 000 € HT et organise les relations entre assureurs. Non opposable aux assurés."
+    },
+    {
+      "code": "MRH-055",
+      "subTheme": "Tarif, traitement de sinistre et IRSI",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "À quelle convention la convention IRSI a-t-elle succédé, depuis quelle date, et quel est son périmètre d'application ?",
+      "choices": [
+        { "key": "A", "label": "Elle succède à la CIDRE depuis le 1er juin 2018 pour les dégâts des eaux et incendies jusqu'à 5 000 € HT", "correct": true },
+        { "key": "B", "label": "Elle succède à la CIDRE depuis le 1er janvier 2020 pour les vols et bris de vitres jusqu'à 5 000 € TTC", "correct": false },
+        { "key": "C", "label": "Elle succède à la CIDRE depuis le 1er juin 2018 pour les dégâts des eaux uniquement, sans plafond de montant", "correct": false },
+        { "key": "D", "label": "Elle succède à la CIDRE depuis le 1er juin 2015 pour les catastrophes naturelles jusqu'à 10 000 € HT", "correct": false }
+      ],
+      "explanation": "La convention IRSI succède à la CIDRE depuis le 1er juin 2018 et vise les dégâts des eaux et incendies jusqu'à 5 000 € HT.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J1, diapos 38–40, 80, 96–105 et 111–113 · J2, 18–20 et 27–29",
+      "sourceExcerpt": "Convention IRSI : Succède à la CIDRE depuis le 1er juin 2018, vise les dégâts des eaux et incendies jusqu'à 5 000 € HT et organise les relations entre assureurs."
+    },
+    {
+      "code": "MRH-056",
+      "subTheme": "Tarif, traitement de sinistre et IRSI",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'exemple d'un sinistre grêle (J2), une fois le bâchage d'urgence réalisé et le chiffrage effectué par l'expert, quelles options de réparation s'offrent au sociétaire ?",
+      "choices": [
+        { "key": "A", "label": "Il est obligé de passer par une entreprise agréée Macif, à peine de déchéance", "correct": false },
+        { "key": "B", "label": "Il doit obligatoirement avancer les frais auprès d'un artisan, sans possibilité de paiement direct", "correct": false },
+        { "key": "C", "label": "Il peut réparer lui-même, choisir une entreprise ou recourir à une entreprise agréée payée directement", "correct": true },
+        { "key": "D", "label": "Seule une indemnisation financière différée est possible, l'autoréparation étant interdite", "correct": false }
+      ],
+      "explanation": "Dans l'exemple grêle de J2, après le bâchage en urgence et le chiffrage par expert, le sociétaire dispose de trois choix : réparer lui-même, choisir son entreprise ou recourir à une entreprise agréée payée directement.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J1, diapos 38–40, 80, 96–105 et 111–113 · J2, 18–20 et 27–29",
+      "sourceExcerpt": "Exemple grêle (J2) : bâchage en urgence, chiffrage par expert ; le sociétaire peut réparer lui-même, choisir une entreprise ou recourir à une entreprise agréée payée directement."
+    },
+    {
+      "code": "MRH-057",
+      "subTheme": "Tarif, traitement de sinistre et IRSI",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Lors de l'instruction d'un dossier de bris de vitres (trois vérifications J1), pourquoi faut-il distinguer une porte de douche fixe d'une table en verre ?",
+      "choices": [
+        { "key": "A", "label": "Parce que la table en verre relève de la convention IRSI contrairement à la porte de douche", "correct": false },
+        { "key": "B", "label": "Parce que la porte de douche fixe et la table en verre relèvent de catégories de biens différentes", "correct": true },
+        { "key": "C", "label": "Parce que la porte de douche fixe est soumise au délai de déclaration du vol de 2 jours ouvrés", "correct": false },
+        { "key": "D", "label": "Parce qu'une table en verre est évaluée selon la règle proportionnelle de prime L113-9", "correct": false }
+      ],
+      "explanation": "Parmi les trois vérifications illustrées par J1 (cambriolage, fuite de machine à laver, bris de vitres), il faut distinguer la porte de douche fixe de la table en verre car elles appartiennent à des catégories de biens différentes.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J1, diapos 38–40, 80, 96–105 et 111–113 · J2, 18–20 et 27–29",
+      "sourceExcerpt": "Trois vérifications J1 : cambriolage (porte forcée, bijoux objets de valeur, vélo laissé dehors) ; fuite machine à laver (vérifier capital mobilier) ; bris de vitres (porte de douche fixe vs table en verre = catégories de biens différentes)."
+    },
+    {
+      "code": "MRH-058",
+      "subTheme": "Tarif, traitement de sinistre et IRSI",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles évolutions en cours de vie du contrat doivent amener à réexaminer la cotisation et les déclarations selon le support ?",
+      "choices": [
+        { "key": "A", "label": "L'aménagement de combles en nouvelles pièces", "correct": true },
+        { "key": "B", "label": "Un départ en congés de 10 jours sans changement d'usage du logement", "correct": false },
+        { "key": "C", "label": "Une augmentation du capital mobilier détenu dans le logement", "correct": true },
+        { "key": "D", "label": "La mise en location du logement", "correct": true }
+      ],
+      "explanation": "La cotisation dépend notamment du type/usage du logement, du statut d'occupant, de la zone, du nombre de pièces, de la surface, des dépendances, du capital mobilier et des objets de valeur. Il faut la réexaminer en cas de combles aménagés, d'augmentation du capital mobilier ou de mise en location.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J1, diapos 38–40, 80, 96–105 et 111–113 · J2, 18–20 et 27–29",
+      "sourceExcerpt": "Réexaminer si combles aménagés, capital mobilier augmente ou mise en location."
+    },
+    {
+      "code": "MRH-059",
+      "subTheme": "Indemnisation, vétusté et déclaration inexacte",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans le mécanisme valeur à neuf et vétusté illustré par J1 avec un plafond de complément différé de 25 %, un bien sinistré présente une vétusté constatée de 30 %. Quelle répartition s'applique ?",
+      "choices": [
+        { "key": "A", "label": "70 % d'indemnité immédiate, 30 % de complément différé et 0 % de reste à charge", "correct": false },
+        { "key": "B", "label": "75 % d'indemnité immédiate, 25 % de complément différé et 0 % de reste à charge", "correct": false },
+        { "key": "C", "label": "70 % d'indemnité immédiate, 25 % de complément différé et 5 % de reste à charge", "correct": true },
+        { "key": "D", "label": "70 % d'indemnité immédiate, 0 % de complément différé et 30 % de reste à charge", "correct": false }
+      ],
+      "explanation": "Avec une vétusté constatée de 30 %, l'indemnité immédiate est de 70 % (100 % - 30 %). Le complément différé en valeur à neuf étant plafonné à 25 % dans l'exemple J1, il reste 5 % à la charge de l'assuré (30 % - 25 %).",
+      "trapNote": "La garantie valeur à neuf plafonnée (ici 25 %) ne supprime pas totalement le reste à charge dès que la vétusté constatée dépasse le plafond.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J1, diapos 38–40, 106–120 et 130–131 · Pour les bases propres à l'offre Macif : J2, 39 et 43",
+      "sourceExcerpt": "Valeur à neuf et vétusté (J1, plafond d'exemple 25 %) : Vétusté constatée de 30 % -> 70 % indemnité immédiate + 25 % complément différé + 5 % reste à charge."
+    },
+    {
+      "code": "MRH-060",
+      "subTheme": "Indemnisation, vétusté et déclaration inexacte",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le même exemple J1 (plafond de complément différé de 25 %), comment s'articule le règlement si la vétusté constatée est de 20 % ?",
+      "choices": [
+        { "key": "A", "label": "80 % d'indemnité immédiate, 20 % de complément différé et 0 % de reste à charge", "correct": true },
+        { "key": "B", "label": "75 % d'indemnité immédiate, 25 % de complément différé et 0 % de reste à charge", "correct": false },
+        { "key": "C", "label": "80 % d'indemnité immédiate, 15 % de complément différé et 5 % de reste à charge", "correct": false },
+        { "key": "D", "label": "100 % d'indemnité immédiate sans justificatifs de reconstruction", "correct": false }
+      ],
+      "explanation": "Lorsque la vétusté constatée (20 %) reste inférieure au plafond de 25 %, l'indemnité immédiate est de 80 % et le complément différé couvre intégralement les 20 % restants (0 % de reste à charge).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J1, diapos 38–40, 106–120 et 130–131 · Pour les bases propres à l'offre Macif : J2, 39 et 43",
+      "sourceExcerpt": "Vétusté constatée de 20 % -> 80 % indemnité immédiate + 20 % complément différé (0 % reste à charge)."
+    },
+    {
+      "code": "MRH-061",
+      "subTheme": "Indemnisation, vétusté et déclaration inexacte",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Après un sinistre, il est constaté qu'une maison déclarée pour 5 pièces en comporte en réalité 7, sans que la mauvaise foi de l'assuré soit établie. Quelle règle du Code des assurances s'applique ?",
+      "choices": [
+        { "key": "A", "label": "La nullité automatique du contrat au titre de l'article L113-8", "correct": false },
+        { "key": "B", "label": "L'indemnisation intégrale sans réduction dès lors que l'assuré n'est pas de mauvaise foi", "correct": false },
+        { "key": "C", "label": "La suspension des garanties pendant 60 jours avec plafonnement de l'indemnité à 25 %", "correct": false },
+        { "key": "D", "label": "La règle proportionnelle de prime (article L113-9) : indemnité calculée × cotisation payée ÷ cotisation due", "correct": true }
+      ],
+      "explanation": "En cas de déclaration inexacte découverte après sinistre sans mauvaise foi établie, c'est la règle proportionnelle de prime (article L113-9 du Code des assurances) qui s'applique : Indemnité corrigée = indemnité calculée × cotisation payée ÷ cotisation due.",
+      "trapNote": "Ne pas confondre L113-9 (mauvaise foi non établie -> réduction proportionnelle de prime) et L113-8 (inexactitude intentionnelle -> nullité du contrat).",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J1, diapos 38–40, 106–120 et 130–131 · Pour les bases propres à l'offre Macif : J2, 39 et 43",
+      "sourceExcerpt": "Mauvaise foi non établie : règle proportionnelle de prime (article L113-9 du Code des assurances) : Indemnité corrigée = indemnité calculée × cotisation payée ÷ cotisation due."
+    },
+    {
+      "code": "MRH-062",
+      "subTheme": "Indemnisation, vétusté et déclaration inexacte",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'exemple chiffré de J1 (pavillon assuré pour 5 pièces au lieu de 7, cotisation payée 230 € au lieu de 300 €, sinistre de 122 000 € avec 15 % de vétusté), quel est le total indemnisé après application de l'article L113-9 et le reste à charge ?",
+      "choices": [
+        { "key": "A", "label": "Total indemnisé de 103 700 € et reste à charge de 18 300 €", "correct": false },
+        { "key": "B", "label": "Total indemnisé de 93 533 € (79 503 € immédiat + 14 030 € différé) et reste à charge de 28 467 €", "correct": true },
+        { "key": "C", "label": "Total indemnisé de 79 503 € sans complément différé et reste à charge de 42 497 €", "correct": false },
+        { "key": "D", "label": "Total indemnisé de 122 000 € sous réserve de régler le différentiel de 70 € de cotisation", "correct": false }
+      ],
+      "explanation": "Avant correction, l'indemnité en valeur à neuf sur factures est de 103 700 € (immédiate) + 18 300 € (différée) = 122 000 €. Après application du rapport 230/300 : immédiate 79 503 €, différée 14 030 €, total 93 533 €, soit un reste à charge de 28 467 €.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J1, diapos 38–40, 106–120 et 130–131 · Pour les bases propres à l'offre Macif : J2, 39 et 43",
+      "sourceExcerpt": "Exemple J1 : pavillon assuré pour 5 pièces en compte 7. Cotisation réglée 230 €, due 300 €. Sinistre 122 000 € avec vétusté 15 %. [...] Après correction × 230/300 : immédiate 79 503 €, différée 14 030 €, total 93 533 € -> reste à charge 28 467 €."
+    },
+    {
+      "code": "MRH-063",
+      "subTheme": "Indemnisation, vétusté et déclaration inexacte",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle sanction est prévue par le Code des assurances en cas de déclaration inexacte intentionnelle constatée après sinistre ?",
+      "choices": [
+        { "key": "A", "label": "La nullité du contrat au titre de l'article L113-8", "correct": true },
+        { "key": "B", "label": "Une simple règle proportionnelle de prime au titre de l'article L113-9", "correct": false },
+        { "key": "C", "label": "Le doublement de la franchise contractuelle sans remise en cause du contrat", "correct": false },
+        { "key": "D", "label": "Une réduction forfaitaire de 25 % de l'indemnité sur le mobilier", "correct": false }
+      ],
+      "explanation": "Lorsque l'inexactitude de la déclaration est intentionnelle, l'article L113-8 du Code des assurances prévoit la nullité du contrat.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J1, diapos 38–40, 106–120 et 130–131 · Pour les bases propres à l'offre Macif : J2, 39 et 43",
+      "sourceExcerpt": "Inexactitude intentionnelle : nullité du contrat (article L113-8)."
+    },
+    {
+      "code": "MRH-064",
+      "subTheme": "Indemnisation, vétusté et déclaration inexacte",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En cas de cumul d'assurances couvrant un même bien auprès de plusieurs assureurs, comment se déroule l'indemnisation selon J1 ?",
+      "choices": [
+        { "key": "A", "label": "L'assuré peut cumuler intégralement les indemnités de chaque contrat au-delà de la valeur du bien", "correct": false },
+        { "key": "B", "label": "Les contrats s'annulent mutuellement et aucun assureur n'est tenu d'indemniser", "correct": false },
+        { "key": "C", "label": "L'assuré peut choisir l'assureur à solliciter, avec répartition entre assureurs et respect du principe indemnitaire", "correct": true },
+        { "key": "D", "label": "Seul le contrat souscrit le plus récemment est autorisé à intervenir", "correct": false }
+      ],
+      "explanation": "En cas de cumul d'assurances, l'assuré peut choisir l'assureur qu'il souhaite solliciter ; les assureurs se répartissent ensuite la charge dans le strict respect du principe indemnitaire.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J1, diapos 38–40, 106–120 et 130–131 · Pour les bases propres à l'offre Macif : J2, 39 et 43",
+      "sourceExcerpt": "Cumul d'assurances : l'assuré peut choisir l'assureur à solliciter, avec répartition entre assureurs et respect du principe indemnitaire."
+    },
+    {
+      "code": "MRH-065",
+      "subTheme": "Indemnisation, vétusté et déclaration inexacte",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment J1 distingue-t-il les conséquences de la sous-assurance et de la surassurance (hors fraude) en multirisque habitation ?",
+      "choices": [
+        { "key": "A", "label": "La sous-assurance entraîne toujours la nullité, et la surassurance permet d'être indemnisé au-delà de la valeur réelle", "correct": false },
+        { "key": "B", "label": "La surassurance hors fraude entraîne automatiquement la nullité du contrat selon L113-8", "correct": false },
+        { "key": "C", "label": "La règle proportionnelle de capitaux est obligatoire et systématique dans tous les contrats MRH", "correct": false },
+        { "key": "D", "label": "La sous-assurance peut conduire à une règle proportionnelle de capitaux (souvent écartée en MRH selon J1), et la surassurance plafonne l'indemnité à la valeur réelle hors fraude", "correct": true }
+      ],
+      "explanation": "Selon J1, la sous-assurance peut conduire à une règle proportionnelle de capitaux (souvent écartée en MRH), tandis que la surassurance plafonne l'indemnité à la valeur réelle hors fraude (la fraude prouvée pouvant quant à elle entraîner la nullité).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J1, diapos 38–40, 106–120 et 130–131 · Pour les bases propres à l'offre Macif : J2, 39 et 43",
+      "sourceExcerpt": "Sous-assurance : peut conduire à une règle proportionnelle de capitaux, souvent écartée en MRH selon J1. Surassurance : indemnité plafonnée à la valeur réelle hors fraude. Fraude prouvée : peut entraîner la nullité."
+    }
+  ]
+}

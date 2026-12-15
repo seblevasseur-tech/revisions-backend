@@ -1,0 +1,1541 @@
+{
+  "slug": "assurance-et-relation-client",
+  "title": "Assurance et relation client",
+  "subtitle": "Mécanismes, DDA/ACPR, conseil, téléphone, renonciation, RGPD et médiation",
+  "pdfTitle": "Assurance et relation client",
+  "pageCount": 12,
+  "displayOrder": 6,
+  "defaultSessionSize": 20,
+  "questions": [
+    {
+      "code": "REL-001",
+      "subTheme": "Mécanismes de l'assurance : mutualiser et tarifer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance, que désigne la notion de « cycle inversé » ?",
+      "choices": [
+        { "key": "A", "label": "La cotisation est ajustée en fin d'exercice une fois tous les sinistres réglés", "correct": false },
+        { "key": "B", "label": "La cotisation est fixée et encaissée avant de connaître le coût réel des sinistres", "correct": true },
+        { "key": "C", "label": "Les sinistres sont payés par le réassureur avant que l'assureur n'encaisse les cotisations", "correct": false },
+        { "key": "D", "label": "Le tarif diminue automatiquement à chaque exercice grâce à la loi des grands nombres", "correct": false }
+      ],
+      "explanation": "L'activité d'assurance fonctionne en cycle inversé : l'assureur fixe et encaisse le prix (la cotisation) avant de connaître le coût réel des sinistres qu'il aura à indemniser.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 12–18, 21–29, 37–38 et 64–67",
+      "sourceExcerpt": "Cycle inversé : cotisation fixée et encaissée avant de connaître le coût réel des sinistres."
+    },
+    {
+      "code": "REL-002",
+      "subTheme": "Mécanismes de l'assurance : mutualiser et tarifer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un prospect souhaite souscrire une garantie pour couvrir un dégât survenu la veille dans son garage, ou un dommage qu'il provoquerait volontairement. Quelle est la règle applicable ?",
+      "choices": [
+        { "key": "A", "label": "Ces risques sont assurables moyennant une majoration de la cotisation pure", "correct": false },
+        { "key": "B", "label": "Seul le dégât survenu la veille est assurable s'il est mesurable et licite", "correct": false },
+        { "key": "C", "label": "Ces événements ne sont pas assurables : le risque déjà réalisé et la faute intentionnelle sont exclus", "correct": true },
+        { "key": "D", "label": "Ils peuvent être assurés uniquement dans le cadre d'un contrat géré en capitalisation", "correct": false }
+      ],
+      "explanation": "Un risque assurable doit être futur ou de date incertaine, indépendant de la volonté de l'assuré, mesurable et licite. Un risque déjà réalisé et une faute intentionnelle ne sont donc pas assurables.",
+      "trapNote": "Un risque mesurable ne suffit pas : l'aléa disparaît dès lors que l'événement est déjà réalisé ou résulte d'une faute intentionnelle.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 12–18, 21–29, 37–38 et 64–67",
+      "sourceExcerpt": "Risque assurable : événement futur ou de date incertaine, indépendant de la volonté de l'assuré, mesurable et licite (hors risque déjà réalisé et faute intentionnelle)."
+    },
+    {
+      "code": "REL-003",
+      "subTheme": "Mécanismes de l'assurance : mutualiser et tarifer",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles caractéristiques doit réunir un événement pour constituer un risque assurable ?",
+      "choices": [
+        { "key": "A", "label": "Être futur ou de date incertaine", "correct": true },
+        { "key": "B", "label": "Être indépendant de la volonté de l'assuré", "correct": true },
+        { "key": "C", "label": "Avoir un coût définitif connu avant l'encaissement de la cotisation", "correct": false },
+        { "key": "D", "label": "Être mesurable et licite", "correct": true }
+      ],
+      "explanation": "Le risque assurable réunit ces trois ensembles de critères : événement futur ou de date incertaine, indépendant de la volonté de l'assuré, mesurable et licite. Son coût définitif n'est pas connu à l'avance (cycle inversé).",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 12–18, 21–29, 37–38 et 64–67",
+      "sourceExcerpt": "Risque assurable : événement futur ou de date incertaine, indépendant de la volonté de l'assuré, mesurable et licite (hors risque déjà réalisé et faute intentionnelle)."
+    },
+    {
+      "code": "REL-004",
+      "subTheme": "Mécanismes de l'assurance : mutualiser et tarifer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Comment se définit précisément la « cotisation pure » en tarification d'assurance ?",
+      "choices": [
+        { "key": "A", "label": "Fréquence × coût moyen, incluant les frais de gestion mais hors taxes", "correct": false },
+        { "key": "B", "label": "Fréquence × coût moyen, incluant les taxes réglementaires et les frais", "correct": false },
+        { "key": "C", "label": "Coût moyen des sinistres divisé par la fréquence de réalisation du risque", "correct": false },
+        { "key": "D", "label": "Fréquence × coût moyen, avant l'ajout des frais et des taxes", "correct": true }
+      ],
+      "explanation": "La cotisation pure est égale à la fréquence multipliée par le coût moyen. Les frais et les taxes s'ajoutent ensuite pour aboutir à la cotisation totale payée par l'assuré.",
+      "trapNote": "Piège classique : la cotisation pure n'inclut ni les frais ni les taxes, qui ne viennent s'y ajouter qu'ensuite.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 12–18, 21–29, 37–38 et 64–67",
+      "sourceExcerpt": "Cotisation pure = fréquence × coût moyen (frais et taxes s'ajoutent ensuite)."
+    },
+    {
+      "code": "REL-005",
+      "subTheme": "Mécanismes de l'assurance : mutualiser et tarifer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'exercice automobile du support portant sur 1 000 véhicules avec 20 sinistres (fréquence de 2 %) pour un coût équivalent à 13 véhicules de 15 244 €, quelle est la cotisation pure par véhicule ?",
+      "choices": [
+        { "key": "A", "label": "198,17 € par véhicule", "correct": true },
+        { "key": "B", "label": "304,88 € par véhicule", "correct": false },
+        { "key": "C", "label": "152,44 € par véhicule", "correct": false },
+        { "key": "D", "label": "260,00 € par véhicule", "correct": false }
+      ],
+      "explanation": "Le coût total des sinistres équivaut à 13 × 15 244 € = 198 172 €. Réparti sur la mutualité de 1 000 véhicules, cela donne une cotisation pure de 198,17 € par véhicule.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 12–18, 21–29, 37–38 et 64–67",
+      "sourceExcerpt": "Exercice auto : 1 000 véhicules, 20 sinistres (fréquence 2 %), coût équivalent à 13 véhicules de 15 244 € -> cotisation pure = 198,17 € par véhicule."
+    },
+    {
+      "code": "REL-006",
+      "subTheme": "Mécanismes de l'assurance : mutualiser et tarifer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Selon le support de formation, de quel mode de gestion relèvent l'assurance construction décennale et la dommages-ouvrage, au même titre que l'assurance vie ?",
+      "choices": [
+        { "key": "A", "label": "La gestion en répartition, avec constitution de provisions pour sinistres à régler", "correct": false },
+        { "key": "B", "label": "La gestion en capitalisation, avec constitution de provisions mathématiques", "correct": true },
+        { "key": "C", "label": "La gestion en coassurance obligatoire, sans constitution de provisions", "correct": false },
+        { "key": "D", "label": "La gestion en répartition annuelle, comme les assurances de biens et de responsabilité civile", "correct": false }
+      ],
+      "explanation": "Selon le support, relèvent de la capitalisation (versements constituant des fonds pour engagements futurs et provisions mathématiques) : l'assurance vie, la construction décennale et la dommages-ouvrage.",
+      "trapNote": "Piège très fréquent : on associe spontanément la capitalisation à la seule assurance vie, alors que le support y rattache aussi la construction décennale et la dommages-ouvrage.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 12–18, 21–29, 37–38 et 64–67",
+      "sourceExcerpt": "Capitalisation : versements constituent des fonds pour engagements futurs (provisions mathématiques ; assurance vie, construction décennale, dommages-ouvrage selon le support)."
+    },
+    {
+      "code": "REL-007",
+      "subTheme": "Mécanismes de l'assurance : mutualiser et tarifer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le mode de gestion en répartition (biens, RC, accidents, maladie), comment les sinistres sont-ils financés et quelles provisions sont constituées ?",
+      "choices": [
+        { "key": "A", "label": "Les versements capitalisés financent les engagements futurs via des provisions mathématiques", "correct": false },
+        { "key": "B", "label": "Les sinistres sont financés par un fonds de garantie externe sans provisions techniques", "correct": false },
+        { "key": "C", "label": "Les cotisations de l'exercice financent les sinistres réglés pendant cet exercice, avec des provisions pour sinistres à régler", "correct": true },
+        { "key": "D", "label": "Les cotisations de l'exercice précédent financent uniquement les sinistres corporels de l'année en cours", "correct": false }
+      ],
+      "explanation": "En répartition, les cotisations de l'exercice financent les sinistres réglés pendant ce même exercice, et l'assureur constitue des provisions pour sinistres à régler (biens, RC, accidents, maladie).",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 12–18, 21–29, 37–38 et 64–67",
+      "sourceExcerpt": "Répartition : cotisations de l'exercice financent les sinistres réglés pendant cet exercice (provisions pour sinistres à régler ; biens, RC, accidents, maladie)."
+    },
+    {
+      "code": "REL-008",
+      "subTheme": "Mécanismes de l'assurance : mutualiser et tarifer",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les affirmations suivantes relatives à la mutualité et au partage du risque, lesquelles sont exactes ?",
+      "choices": [
+        { "key": "A", "label": "La mutualité repose sur la loi des grands nombres", "correct": true },
+        { "key": "B", "label": "La réassurance et la coassurance sont les mécanismes de partage du risque", "correct": true },
+        { "key": "C", "label": "La répartition et la capitalisation sont les deux formes de partage du risque entre assureurs", "correct": false },
+        { "key": "D", "label": "La loi des grands nombres supprime le cycle inversé de l'assurance", "correct": false }
+      ],
+      "explanation": "La mutualité s'appuie sur la loi des grands nombres, et le partage du risque passe par la réassurance et la coassurance. Répartition et capitalisation sont des modes de gestion financière, non de partage du risque.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 12–18, 21–29, 37–38 et 64–67",
+      "sourceExcerpt": "Mutualité : loi des grands nombres. [...] Partage du risque : réassurance et coassurance."
+    },
+    {
+      "code": "REL-009",
+      "subTheme": "Mécanismes de l'assurance : garanties et effets",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelle distinction caractérise l'assurance de responsabilité civile par rapport à l'assurance de dommages aux biens ?",
+      "choices": [
+        { "key": "A", "label": "La responsabilité civile couvre l'actif de l'assuré et interdit l'action directe de la victime", "correct": false },
+        { "key": "B", "label": "Les dommages aux biens couvrent le passif de l'assuré et ouvrent une action directe aux tiers", "correct": false },
+        { "key": "C", "label": "Les deux branches couvrent uniquement l'actif de l'assuré selon une logique forfaitaire", "correct": false },
+        { "key": "D", "label": "La responsabilité civile couvre le passif de l'assuré et ouvre une action directe de la victime contre l'assureur du responsable", "correct": true }
+      ],
+      "explanation": "Les dommages aux biens couvrent l'actif de l'assuré (principe indemnitaire), tandis que la responsabilité civile couvre le passif de l'assuré (dette de réparation envers un tiers) avec action directe de la victime contre l'assureur du responsable.",
+      "trapNote": "Ne pas inverser actif et passif : dommages aux biens = actif (patrimoine possédé), responsabilité civile = passif (dette envers la victime).",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 31–42, 46–63 et 70–73",
+      "sourceExcerpt": "Dommages aux biens : couvre l'ACTIF de l'assuré ; principe indemnitaire. Responsabilité civile : couvre le PASSIF de l'assuré ; action directe de la victime contre l'assureur du responsable."
+    },
+    {
+      "code": "REL-010",
+      "subTheme": "Mécanismes de l'assurance : garanties et effets",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Peut-on affirmer que toutes les assurances de personnes obéissent à un fonctionnement forfaitaire et cumulable ?",
+      "choices": [
+        { "key": "A", "label": "Non, les frais de santé et certaines garanties accident suivent une logique indemnitaire", "correct": true },
+        { "key": "B", "label": "Oui, le principe indemnitaire ne concerne jamais les assurances de personnes", "correct": false },
+        { "key": "C", "label": "Non, seule l'assurance décès est forfaitaire, toutes les autres garanties étant indemnitaires", "correct": false },
+        { "key": "D", "label": "Oui, à condition que le souscripteur n'ait pas cumulé plus de deux contrats", "correct": false }
+      ],
+      "explanation": "Si les assurances de personnes prévoient souvent un montant forfaitaire et cumulable, il existe des exceptions importantes : les frais de santé et certaines garanties accident suivent une logique indemnitaire.",
+      "trapNote": "Piège classique : « assurances de personnes = toujours forfaitaire » est faux en raison des frais de santé et de certaines garanties accident.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 31–42, 46–63 et 70–73",
+      "sourceExcerpt": "Assurances de personnes : montant souvent forfaitaire et cumulable (sauf frais de santé et certaines garanties accident qui suivent une logique indemnitaire)."
+    },
+    {
+      "code": "REL-011",
+      "subTheme": "Mécanismes de l'assurance : garanties et effets",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un bien d'une valeur réelle de 40 000 € n'est assuré que pour 20 000 €. Il subit un dommage de 10 000 €. Sauf dérogation, quelle indemnisation découle de la sous-assurance ?",
+      "choices": [
+        { "key": "A", "label": "10 000 €, car le dommage reste inférieur à la valeur assurée", "correct": false },
+        { "key": "B", "label": "5 000 €, par réduction selon le rapport valeur assurée ÷ valeur réelle", "correct": true },
+        { "key": "C", "label": "0 €, la sous-assurance entraînant la nullité du contrat", "correct": false },
+        { "key": "D", "label": "20 000 €, correspondant au capital assuré au contrat", "correct": false }
+      ],
+      "explanation": "En cas de sous-assurance (sauf dérogation), l'indemnité est réduite selon le rapport valeur assurée ÷ valeur réelle : ici 20 000 ÷ 40 000 = 0,5, soit 10 000 € × 0,5 = 5 000 €.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 31–42, 46–63 et 70–73",
+      "sourceExcerpt": "Sous-assurance : réduction selon rapport valeur assurée ÷ valeur réelle (sauf dérogation)."
+    },
+    {
+      "code": "REL-012",
+      "subTheme": "Mécanismes de l'assurance : garanties et effets",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un assuré de bonne foi assure un bien pour une valeur supérieure à sa valeur réelle (surassurance sans fraude). Quelle est la conséquence en cas de sinistre ?",
+      "choices": [
+        { "key": "A", "label": "Le contrat est automatiquement frappé de nullité dès la découverte de l'écart", "correct": false },
+        { "key": "B", "label": "L'assureur verse la valeur assurée au contrat afin de respecter l'engagement tarifaire", "correct": false },
+        { "key": "C", "label": "L'indemnisation est plafonnée au dommage réel, la nullité ne s'appliquant qu'en cas de fraude", "correct": true },
+        { "key": "D", "label": "L'indemnisation est réduite selon le rapport valeur réelle ÷ valeur assurée", "correct": false }
+      ],
+      "explanation": "En vertu du principe indemnitaire, la surassurance sans fraude ne provoque pas la nullité : l'indemnisation est simplement plafonnée au dommage réel. Seule la fraude entraîne la nullité.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 31–42, 46–63 et 70–73",
+      "sourceExcerpt": "Surassurance et cumul : sans fraude, plafonné au dommage réel ; en cumul, l'assuré choisit l'assureur puis répartition entre assureurs ; fraude -> nullité."
+    },
+    {
+      "code": "REL-013",
+      "subTheme": "Mécanismes de l'assurance : garanties et effets",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En cas de cumul d'assurances de dommages sans fraude sur un même bien, comment s'effectue le règlement d'un sinistre ?",
+      "choices": [
+        { "key": "A", "label": "L'assuré perçoit l'intégralité de l'indemnité auprès de chaque assureur concerné", "correct": false },
+        { "key": "B", "label": "Seul le contrat souscrit le plus anciennement peut être mobilisé par l'assuré", "correct": false },
+        { "key": "C", "label": "Les deux contrats sont résiliés de plein droit et l'assuré saisit le médiateur", "correct": false },
+        { "key": "D", "label": "L'assuré choisit l'assureur qui l'indemnise dans la limite du dommage réel, puis les assureurs se répartissent la charge", "correct": true }
+      ],
+      "explanation": "En cumul sans fraude, le paiement reste plafonné au dommage réel : l'assuré choisit librement l'assureur auprès duquel il demande réparation, puis une répartition intervient entre les assureurs.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 31–42, 46–63 et 70–73",
+      "sourceExcerpt": "Surassurance et cumul : sans fraude, plafonné au dommage réel ; en cumul, l'assuré choisit l'assureur puis répartition entre assureurs ; fraude -> nullité."
+    },
+    {
+      "code": "REL-014",
+      "subTheme": "Mécanismes de l'assurance : garanties et effets",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "À la suite d'un accident causé par un tiers responsable, dans quel cas l'assuré peut-il cumuler la prestation reçue de son assureur avec la réparation versée par le tiers responsable ?",
+      "choices": [
+        { "key": "A", "label": "Lorsque la prestation de son assureur est forfaitaire, la subrogation ne jouant qu'après paiement d'une prestation indemnitaire", "correct": true },
+        { "key": "B", "label": "Lorsque la prestation de son assureur est indemnitaire et couvre des dommages aux biens", "correct": false },
+        { "key": "C", "label": "Dans tous les cas, car la subrogation ne s'exerce jamais contre un tiers responsable particulier", "correct": false },
+        { "key": "D", "label": "Jamais, toute prestation d'assurance ouvrant systématiquement un recours subrogatoire", "correct": false }
+      ],
+      "explanation": "La subrogation est le recours de l'assureur contre le tiers responsable après paiement d'une prestation indemnitaire. À l'inverse, une prestation forfaitaire peut se cumuler avec la réparation due par le tiers.",
+      "trapNote": "Distinguer la logique indemnitaire (qui déclenche la subrogation de l'assureur et interdit le cumul) de la logique forfaitaire (cumulable avec la réparation du tiers).",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 31–42, 46–63 et 70–73",
+      "sourceExcerpt": "Subrogation : recours de l'assureur contre tiers responsable après paiement d'une prestation indemnitaire (une prestation forfaitaire peut se cumuler avec réparation du tiers)."
+    },
+    {
+      "code": "REL-015",
+      "subTheme": "Mécanismes de l'assurance : garanties et effets",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles garanties le support classe-t-il parmi les « garanties à inclure dans certains contrats » ?",
+      "choices": [
+        { "key": "A", "label": "La responsabilité locative", "correct": false },
+        { "key": "B", "label": "Les catastrophes naturelles (CatNat)", "correct": true },
+        { "key": "C", "label": "Les tempêtes", "correct": true },
+        { "key": "D", "label": "Les attentats", "correct": true }
+      ],
+      "explanation": "Le support distingue les assurances obligatoires (RC auto, responsabilité locative), les garanties à inclure dans certains contrats (CatNat, tempêtes, attentats) et les garanties facultatives.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 31–42, 46–63 et 70–73",
+      "sourceExcerpt": "Distinctions : assurances obligatoires (RC auto, responsabilité locative), garanties à inclure dans certains contrats (CatNat, tempêtes, attentats), garanties facultatives."
+    },
+    {
+      "code": "REL-016",
+      "subTheme": "Mécanismes de l'assurance : garanties et effets",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les assurances citées dans le support, lesquelles relèvent de la catégorie des assurances obligatoires ?",
+      "choices": [
+        { "key": "A", "label": "La responsabilité civile automobile (RC auto)", "correct": true },
+        { "key": "B", "label": "La garantie tempêtes", "correct": false },
+        { "key": "C", "label": "La garantie attentats", "correct": false },
+        { "key": "D", "label": "La responsabilité locative", "correct": true }
+      ],
+      "explanation": "La RC auto et la responsabilité locative sont citées comme des assurances obligatoires, alors que tempêtes et attentats sont des garanties à inclure dans certains contrats.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 31–42, 46–63 et 70–73",
+      "sourceExcerpt": "Distinctions : assurances obligatoires (RC auto, responsabilité locative), garanties à inclure dans certains contrats (CatNat, tempêtes, attentats), garanties facultatives."
+    },
+    {
+      "code": "REL-017",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un salarié d'une mutuelle d'assurance qui participe au conseil ou à la souscription de contrats est-il concerné par la Directive sur la Distribution d'Assurances (DDA) ?",
+      "choices": [
+        { "key": "A", "label": "Non, la DDA vise uniquement les courtiers et agents généraux immatriculés à l'ORIAS", "correct": false },
+        { "key": "B", "label": "Oui, la DDA encadre la conception et la distribution, y compris les salariés participant au conseil ou à la souscription", "correct": true },
+        { "key": "C", "label": "Uniquement s'il commercialise des contrats d'assurance vie en unité de compte", "correct": false },
+        { "key": "D", "label": "Non, la distribution directe par les mutuelles bénéficie d'une exemption totale de la DDA", "correct": false }
+      ],
+      "explanation": "La DDA encadre la conception et la distribution des produits d'assurance, et couvre expressément les salariés qui participent au conseil ou à la souscription.",
+      "trapNote": "Ne pas restreindre la DDA aux seuls intermédiaires externes : les salariés en distribution directe participant au conseil ou à la souscription y sont pleinement soumis.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "DDA : encadre conception et distribution, y compris salariés participant au conseil ou à la souscription."
+    },
+    {
+      "code": "REL-018",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelle affirmation distingue exactement le courtier de l'agent général d'assurance ?",
+      "choices": [
+        { "key": "A", "label": "L'agent général détient son portefeuille sans exclusivité, tandis que le courtier a un mandat écrit d'une compagnie", "correct": false },
+        { "key": "B", "label": "Le courtier et l'agent général sont tous deux propriétaires de leur portefeuille, seul le courtier étant inscrit au RCS", "correct": false },
+        { "key": "C", "label": "Le courtier détient son portefeuille sans exclusivité (RCS + association pro agréée), tandis que l'agent général a un mandat écrit de la compagnie qui reste propriétaire du portefeuille", "correct": true },
+        { "key": "D", "label": "La compagnie reste propriétaire du portefeuille dans les deux cas, mais l'agent général n'a pas d'obligation de mandat écrit", "correct": false }
+      ],
+      "explanation": "Le courtier est propriétaire de son portefeuille, exerce sans exclusivité et relève du RCS et d'une association professionnelle agréée. L'agent général dispose d'un mandat écrit de la compagnie, qui reste propriétaire du portefeuille.",
+      "trapNote": "Piège classique sur la propriété du portefeuille : elle appartient au courtier lui-même, mais reste à la compagnie dans le cas de l'agent général.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "Courtier : détient son portefeuille, sans exclusivité, RCS + association pro agréée. Agent général : mandat écrit de la compagnie, qui reste propriétaire du portefeuille."
+    },
+    {
+      "code": "REL-019",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle différence distingue le mandataire d'assurance du mandataire d'intermédiaire d'assurance ?",
+      "choices": [
+        { "key": "A", "label": "Le mandataire d'assurance agit uniquement en ligne, tandis que le mandataire d'intermédiaire agit en agence", "correct": false },
+        { "key": "B", "label": "Le mandataire d'assurance est propriétaire de son portefeuille, contrairement au mandataire d'intermédiaire", "correct": false },
+        { "key": "C", "label": "Le mandataire d'intermédiaire agit pour une mutuelle, alors que le mandataire d'assurance agit pour un courtier", "correct": false },
+        { "key": "D", "label": "Le mandataire d'assurance agit pour une compagnie ou une mutuelle, alors que le mandataire d'intermédiaire agit pour un courtier, un agent ou un mandataire d'assurance", "correct": true }
+      ],
+      "explanation": "Le support oppose le mandataire d'assurance, mandaté par une compagnie ou une mutuelle, au mandataire d'intermédiaire, qui agit pour le compte d'un courtier, d'un agent ou d'un mandataire d'assurance.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "Mandataires : mandataire d'assurance (pour compagnie/mutuelle) vs mandataire d'intermédiaire (pour courtier/agent/mandataire d'assurance)."
+    },
+    {
+      "code": "REL-020",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "De quel mode de distribution relève la Macif, et quel est le statut d'un comparateur en ligne permettant la souscription ?",
+      "choices": [
+        { "key": "A", "label": "La Macif relève de la distribution directe, et un comparateur en ligne permettant la souscription relève également de la distribution", "correct": true },
+        { "key": "B", "label": "La Macif relève du courtage mutualiste, et un comparateur en ligne reste un simple média publicitaire", "correct": false },
+        { "key": "C", "label": "La Macif relève de la distribution accessoire, tandis qu'un comparateur en ligne relève de la distribution directe", "correct": false },
+        { "key": "D", "label": "La Macif relève des mandataires d'assurance, et les comparateurs en ligne sont hors champ de la distribution", "correct": false }
+      ],
+      "explanation": "La Macif relève de la distribution directe. Par ailleurs, un comparateur en ligne qui permet la souscription d'un contrat relève aussi de l'activité de distribution d'assurance.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "Distribution accessoire ou directe : Macif relève de la distribution directe. Comparateur en ligne permettant souscription relève aussi de la distribution."
+    },
+    {
+      "code": "REL-021",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Concernant la garantie financière vérifiée par l'ORIAS (minimum 115 000 € selon J2), dans quelle situation un intermédiaire qui encaisse des fonds peut-il en être dispensé ?",
+      "choices": [
+        { "key": "A", "label": "S'il exerce uniquement en vente à distance sans accueillir de public", "correct": false },
+        { "key": "B", "label": "S'il dispose d'un mandat écrit d'encaissement", "correct": true },
+        { "key": "C", "label": "S'il justifie d'une assurance de responsabilité civile professionnelle", "correct": false },
+        { "key": "D", "label": "S'il réalise moins de 115 000 € de commissions annuelles", "correct": false }
+      ],
+      "explanation": "L'ORIAS exige une garantie financière (minimum 115 000 € selon J2) lorsque l'intermédiaire encaisse des fonds, sauf s'il dispose d'un mandat écrit d'encaissement.",
+      "trapNote": "La RC professionnelle ne dispense jamais de la garantie financière ; seul un mandat écrit d'encaissement écarte l'obligation de garantie financière (115 000 € minimum).",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "ORIAS : vérifie accès et renouvellement annuel des intermédiaires : honorabilité, capacité, RC pro, garantie financière si fonds encaissés sauf mandat écrit d'encaissement (minimum 115 000 € selon J2)."
+    },
+    {
+      "code": "REL-022",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles conditions l'ORIAS vérifie-t-il lors de l'accès et du renouvellement annuel des intermédiaires d'assurance ?",
+      "choices": [
+        { "key": "A", "label": "L'honorabilité", "correct": true },
+        { "key": "B", "label": "La capacité professionnelle", "correct": true },
+        { "key": "C", "label": "L'exclusivité commerciale auprès d'une compagnie unique", "correct": false },
+        { "key": "D", "label": "La responsabilité civile professionnelle (et la garantie financière si fonds encaissés sans mandat écrit)", "correct": true }
+      ],
+      "explanation": "Pour l'immatriculation et le renouvellement annuel, l'ORIAS vérifie l'honorabilité, la capacité, la RC pro et, le cas échéant, la garantie financière (minimum 115 000 €).",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "ORIAS : vérifie accès et renouvellement annuel des intermédiaires : honorabilité, capacité, RC pro, garantie financière si fonds encaissés sauf mandat écrit d'encaissement (minimum 115 000 € selon J2)."
+    },
+    {
+      "code": "REL-023",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment s'exercent la surveillance et les pouvoirs de l'ACPR ?",
+      "choices": [
+        { "key": "A", "label": "Elle contrôle uniquement la solvabilité par des audits sur pièces sans pouvoir de sanction pécuniaire", "correct": false },
+        { "key": "B", "label": "Elle règle les litiges individuels des assurés à la place du Médiateur de l'Assurance", "correct": false },
+        { "key": "C", "label": "Elle surveille la solvabilité et les pratiques commerciales via des contrôles sur pièces ou sur place (phase contradictoire), et peut prononcer des mesures conservatoires ou sanctions disciplinaires", "correct": true },
+        { "key": "D", "label": "Elle immatricule annuellement les intermédiaires et vérifie leur garantie financière de 115 000 €", "correct": false }
+      ],
+      "explanation": "L'ACPR surveille à la fois la solvabilité et les pratiques commerciales, mène des contrôles sur pièces ou sur place avec phase contradictoire, et peut prendre des mesures conservatoires ou des sanctions disciplinaires (blâme, interdiction, sanction pécuniaire, publication).",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "ACPR : surveille solvabilité et pratiques commerciales ; contrôle sur pièces ou sur place (phase contradictoire) ; mesures conservatoires ou sanctions disciplinaires (blâme, interdiction, sanction pécuniaire, publication)."
+    },
+    {
+      "code": "REL-024",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels sont les trois piliers de Solvabilité II présentés dans le support ?",
+      "choices": [
+        { "key": "A", "label": "Les exigences quantitatives", "correct": true },
+        { "key": "B", "label": "La fixation réglementaire des tarifs d'assurance non-vie", "correct": false },
+        { "key": "C", "label": "La gouvernance et la maîtrise des risques", "correct": true },
+        { "key": "D", "label": "La publication et l'information du superviseur", "correct": true }
+      ],
+      "explanation": "Solvabilité II repose sur trois piliers : exigences quantitatives, gouvernance et maîtrise des risques, publication et information du superviseur.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "Solvabilité II (3 piliers) : exigences quantitatives, gouvernance et maîtrise des risques, publication et information du superviseur."
+    },
+    {
+      "code": "REL-025",
+      "subTheme": "Distribution et supervision : DDA, intermédiaires et contrôles",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon la hiérarchie des normes rappelée en J2, quel ordre décroissant est exact ?",
+      "choices": [
+        { "key": "A", "label": "Lois et ordonnances > normes internationales > règlements > jurisprudence > normes privées", "correct": false },
+        { "key": "B", "label": "Normes internationales > règlements > lois et ordonnances > normes privées et internes > jurisprudence", "correct": false },
+        { "key": "C", "label": "Normes internationales > lois et ordonnances > principes et jurisprudence > règlements > normes internes", "correct": false },
+        { "key": "D", "label": "Normes internationales > lois et ordonnances > règlements > principes et jurisprudence > normes privées et internes", "correct": true }
+      ],
+      "explanation": "La hiérarchie des normes retenue en J2 classe dans l'ordre décroissant : normes internationales > lois et ordonnances > règlements > principes et jurisprudence > normes privées et internes.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2 · p. 21–38, 42–54, 89–99 et 105–106 · J3 p. 46–54 · J5 p. 51–56",
+      "sourceExcerpt": "Hiérarchie des normes (J2) : normes internationales > lois et ordonnances > règlements > principes et jurisprudence > normes privées et internes."
+    },
+    {
+      "code": "REL-026",
+      "subTheme": "Avant et pendant le contrat : informer, conseiller, tracer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans quel ordre s'enchaînent les 5 étapes de la démarche d'information, de conseil et de traçabilité ?",
+      "choices": [
+        { "key": "A", "label": "Découvrir -> Informer -> Remettre les pièces -> Recommander -> Formaliser et suivre sur support durable", "correct": true },
+        { "key": "B", "label": "Informer -> Remettre les pièces -> Découvrir -> Recommander -> Formaliser sur support durable", "correct": false },
+        { "key": "C", "label": "Découvrir -> Recommander -> Informer -> Remettre les pièces -> Archiver le devis", "correct": false },
+        { "key": "D", "label": "Remettre les pièces -> Découvrir -> Informer -> Formaliser -> Recommander", "correct": false }
+      ],
+      "explanation": "La démarche suit précisément 5 étapes : 1. Découvrir -> 2. Informer -> 3. Remettre les pièces -> 4. Recommander -> 5. Formaliser et suivre sur support durable.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2 · p. 42–45 · J3 p. 12–17, 21–37, 42–54 et 73–83",
+      "sourceExcerpt": "5 étapes : 1. Découvrir -> 2. Informer [...] -> 3. Remettre les pièces [...] -> 4. Recommander -> 5. Formaliser et suivre sur support durable."
+    },
+    {
+      "code": "REL-027",
+      "subTheme": "Avant et pendant le contrat : informer, conseiller, tracer",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles informations doivent être communiquées dès le devis à l'étape 2 (« Informer ») ?",
+      "choices": [
+        { "key": "A", "label": "L'identité du distributeur et les coordonnées de l'ACPR", "correct": true },
+        { "key": "B", "label": "Les modalités de réclamation et de médiation", "correct": true },
+        { "key": "C", "label": "La transparence sur les partenaires et la rémunération", "correct": true },
+        { "key": "D", "label": "Le procès-verbal du dernier contrôle sur place de l'ACPR", "correct": false }
+      ],
+      "explanation": "Dès le devis, l'étape 2 impose d'informer sur l'identité, les coordonnées de l'ACPR, la réclamation/médiation et la transparence sur les partenaires et la rémunération.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2 · p. 42–45 · J3 p. 12–17, 21–37, 42–54 et 73–83",
+      "sourceExcerpt": "2. Informer (dès le devis : identité, coordonnées ACPR, réclamation/médiation, transparence partenaires/rémunération)"
+    },
+    {
+      "code": "REL-028",
+      "subTheme": "Avant et pendant le contrat : informer, conseiller, tracer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Lors de la remise des pièces précontractuelles (étape 3), quel document d'information normalisé correspond à l'assurance non-vie et lequel correspond à l'assurance vie ?",
+      "choices": [
+        { "key": "A", "label": "Le DIC pour l'assurance non-vie et le DIPA pour l'assurance vie", "correct": false },
+        { "key": "B", "label": "Le DIPA pour l'assurance non-vie et le DIC pour l'assurance vie", "correct": true },
+        { "key": "C", "label": "Le DIPA pour l'ensemble des contrats, le DIC étant réservé aux seuls courtiers", "correct": false },
+        { "key": "D", "label": "Le DIC pour les contrats à distance et le DIPA pour les contrats souscrits en agence", "correct": false }
+      ],
+      "explanation": "À l'étape 3 (remettre les pièces), le document normalisé remis est le DIPA pour les contrats non-vie et le DIC pour les contrats d'assurance vie.",
+      "trapNote": "Ne pas inverser les deux sigles : DIPA = non-vie, DIC = vie.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2 · p. 42–45 · J3 p. 12–17, 21–37, 42–54 et 73–83",
+      "sourceExcerpt": "3. Remettre les pièces (fiche prix/garanties, projet/notice, DIPA non-vie ou DIC vie, fiche fonctionnement RC dans le temps)"
+    },
+    {
+      "code": "REL-029",
+      "subTheme": "Avant et pendant le contrat : informer, conseiller, tracer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon l'illustration J3 d'une personne pressée appelant pour assurer un studio, quelle attitude le conseiller doit-il adopter ?",
+      "choices": [
+        { "key": "A", "label": "Proposer immédiatement la formule étudiante pour répondre à l'urgence exprimée", "correct": false },
+        { "key": "B", "label": "Refuser le devis tant que le prospect n'a pas envoyé son bail par courrier recommandé", "correct": false },
+        { "key": "C", "label": "Mener la phase de découverte sans déduire une formule étudiante à partir de la voix ou de l'urgence", "correct": true },
+        { "key": "D", "label": "Émettre un contrat provisoire puis reporter la découverte des besoins après la signature", "correct": false }
+      ],
+      "explanation": "L'illustration J3 rappelle qu'il ne faut jamais présumer le profil d'un interlocuteur : face à une personne pressée pour un studio, le conseiller ne doit pas déduire une formule étudiante à la voix ou à l'urgence.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2 · p. 42–45 · J3 p. 12–17, 21–37, 42–54 et 73–83",
+      "sourceExcerpt": "Illustration J3 : personne pressée pour un studio -> ne pas déduire formule étudiante à la voix/urgence."
+    },
+    {
+      "code": "REL-030",
+      "subTheme": "Avant et pendant le contrat : informer, conseiller, tracer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En assurance vie, suffit-il de recueillir l'autoévaluation du client sur ses connaissances financières pour satisfaire au devoir de conseil ?",
+      "choices": [
+        { "key": "A", "label": "Oui, dès lors que le client signe une décharge sur le risque de perte", "correct": false },
+        { "key": "B", "label": "Oui, si le versement initial est inférieur au seuil de la grille AERAS", "correct": false },
+        { "key": "C", "label": "Non, il faut uniquement vérifier la clause bénéficiaire en complément", "correct": false },
+        { "key": "D", "label": "Non, un recueil renforcé s'impose : situation financière, objectifs, connaissances et expérience au-delà de l'autoévaluation, risque de perte et clause bénéficiaire", "correct": true }
+      ],
+      "explanation": "L'assurance vie exige un recueil renforcé portant sur la situation financière, les objectifs, les connaissances et l'expérience au-delà de la simple autoévaluation, ainsi que sur le risque de perte et la clause bénéficiaire.",
+      "trapNote": "L'autoévaluation seule ne suffit jamais en assurance vie : le conseiller doit objectiver les connaissances et l'expérience du client.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2 · p. 42–45 · J3 p. 12–17, 21–37, 42–54 et 73–83",
+      "sourceExcerpt": "Assurance vie : recueil renforcé (situation financière, objectifs, connaissances et expérience au-delà de l'autoévaluation ; risque de perte et clause bénéficiaire)."
+    },
+    {
+      "code": "REL-031",
+      "subTheme": "Avant et pendant le contrat : informer, conseiller, tracer",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En assurance vie ou capitalisation, quelle conséquence peut entraîner la non-remise des pièces précontractuelles pour un souscripteur de bonne foi ?",
+      "choices": [
+        { "key": "A", "label": "La prolongation du délai de renonciation jusqu'à 30 jours après remise effective des pièces, dans la limite de 8 ans", "correct": true },
+        { "key": "B", "label": "La prolongation du délai de renonciation jusqu'à 14 jours après remise effective, dans la limite de 3 ans", "correct": false },
+        { "key": "C", "label": "Une prolongation illimitée du délai de renonciation, même en cas de mauvaise foi du souscripteur", "correct": false },
+        { "key": "D", "label": "Aucune prolongation du délai, seule une sanction pécuniaire de l'ACPR étant encourue", "correct": false }
+      ],
+      "explanation": "En cas de non-remise des pièces en assurance vie ou capitalisation, le délai de renonciation peut être prolongé jusqu'à 30 jours après leur remise effective, dans la limite de 8 ans, au profit du souscripteur de bonne foi.",
+      "trapNote": "Retenir les trois garde-fous cumulatifs : 30 jours après remise effective, plafond maximal de 8 ans, et exigence de bonne foi du souscripteur.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2 · p. 42–45 · J3 p. 12–17, 21–37, 42–54 et 73–83",
+      "sourceExcerpt": "Litige vie/capitalisation : non-remise des pièces peut prolonger le délai de renonciation jusqu'à 30 jours après remise effective, dans la limite de 8 ans, pour le souscripteur de bonne foi."
+    },
+    {
+      "code": "REL-032",
+      "subTheme": "Avant et pendant le contrat : informer, conseiller, tracer",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les documents suivants, lesquels font partie des pièces à remettre lors de l'étape 3 du conseil ?",
+      "choices": [
+        { "key": "A", "label": "L'attestation de garantie financière ORIAS de l'assureur", "correct": false },
+        { "key": "B", "label": "La fiche prix/garanties et le projet de contrat ou la notice", "correct": true },
+        { "key": "C", "label": "Le DIPA (non-vie) ou le DIC (vie)", "correct": true },
+        { "key": "D", "label": "La fiche sur le fonctionnement de la responsabilité civile dans le temps", "correct": true }
+      ],
+      "explanation": "Les pièces à remettre à l'étape 3 comprennent la fiche prix/garanties, le projet ou la notice, le DIPA (non-vie) ou le DIC (vie), ainsi que la fiche de fonctionnement de la RC dans le temps.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2 · p. 42–45 · J3 p. 12–17, 21–37, 42–54 et 73–83",
+      "sourceExcerpt": "3. Remettre les pièces (fiche prix/garanties, projet/notice, DIPA non-vie ou DIC vie, fiche fonctionnement RC dans le temps)"
+    },
+    {
+      "code": "REL-033",
+      "subTheme": "Distribution à distance : la vente par téléphone",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un particulier appelle spontanément la Macif par téléphone pour souscrire un contrat, sans aucune rencontre physique entre la proposition et la souscription. De quelle opération s'agit-il ?",
+      "choices": [
+        { "key": "A", "label": "Un démarchage téléphonique nécessitant un accord préalable horodaté", "correct": false },
+        { "key": "B", "label": "Une vente à distance (le démarchage correspondant à la prospection sortante)", "correct": true },
+        { "key": "C", "label": "Une distribution accessoire dispensée de formalisme sur support durable", "correct": false },
+        { "key": "D", "label": "Un démarchage à domicile assimilé à l'article L. 112-9", "correct": false }
+      ],
+      "explanation": "Il y a vente à distance dès lors que les parties ne se rencontrent jamais entre la proposition et la souscription. Lorsque le client appelle, c'est une vente à distance, le démarchage désignant la prospection sortante.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2 · p. 56–67 · J3 p. 16–18 et 55–62",
+      "sourceExcerpt": "Vente à distance : parties ne se rencontrent jamais entre proposition et souscription. Client appelle : vente à distance (démarchage = prospection sortante)."
+    },
+    {
+      "code": "REL-034",
+      "subTheme": "Distribution à distance : la vente par téléphone",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Avant d'appeler un prospect en prospection téléphonique, quelle est la durée maximale de validité de son accord exprès et combien de temps la preuve numérique horodatée doit-elle être conservée ?",
+      "choices": [
+        { "key": "A", "label": "Accord valable 3 ans maximum ; preuve conservée 1 an", "correct": false },
+        { "key": "B", "label": "Accord valable 6 mois maximum ; preuve conservée 5 ans", "correct": false },
+        { "key": "C", "label": "Accord valable pour une durée ≤ 1 an ; preuve numérique horodatée conservée 3 ans", "correct": true },
+        { "key": "D", "label": "Accord valable sans limite de durée jusqu'au retrait ; preuve conservée 2 ans", "correct": false }
+      ],
+      "explanation": "Avant d'appeler un prospect, le professionnel doit recueillir un accord exprès, positif et traçable mentionnant le professionnel, le produit, une durée ≤ 1 an et la faculté de retrait, puis conserver la preuve numérique horodatée pendant 3 ans.",
+      "trapNote": "Ne pas inverser les deux durées : validité de l'accord ≤ 1 an, conservation de la preuve horodatée = 3 ans.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2 · p. 56–67 · J3 p. 16–18 et 55–62",
+      "sourceExcerpt": "Professionnel appelle un prospect : recueillir AVANT l'appel un accord exprès, positif et traçable (professionnel, produit, durée ≤ 1 an, retrait) ; conserver preuve numérique horodatée 3 ans (si oral, l'enregistrer)."
+    },
+    {
+      "code": "REL-035",
+      "subTheme": "Distribution à distance : la vente par téléphone",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Si l'accord préalable d'un prospect pour être rappelé en prospection est recueilli oralement, quelle règle s'applique ?",
+      "choices": [
+        { "key": "A", "label": "Une simple mention dans la zone de texte libre du dossier suffit à le prouver", "correct": false },
+        { "key": "B", "label": "L'accord oral est toujours nul et interdit en matière de prospection", "correct": false },
+        { "key": "C", "label": "L'accord oral dispense le professionnel de conserver une preuve pendant 3 ans", "correct": false },
+        { "key": "D", "label": "L'accord oral doit être enregistré, la preuve numérique horodatée étant conservée 3 ans", "correct": true }
+      ],
+      "explanation": "L'accord exprès, positif et traçable recueilli avant l'appel d'un prospect doit être enregistré lorsqu'il est donné oralement, et sa preuve numérique horodatée est conservée 3 ans.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2 · p. 56–67 · J3 p. 16–18 et 55–62",
+      "sourceExcerpt": "conserver preuve numérique horodatée 3 ans (si oral, l'enregistrer)."
+    },
+    {
+      "code": "REL-036",
+      "subTheme": "Distribution à distance : la vente par téléphone",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans quels cas un professionnel peut-il appeler un client existant au titre de l'exception au recueil d'accord préalable de prospection ?",
+      "choices": [
+        { "key": "A", "label": "Pour l'exécution d'un contrat en cours ou une proposition liée, complémentaire ou améliorant ce contrat, tout en respectant son opposition", "correct": true },
+        { "key": "B", "label": "Pour lui proposer tout produit d'assurance de la gamme, même sans lien avec son contrat en cours", "correct": false },
+        { "key": "C", "label": "Même si le client a exprimé son opposition, dès lors qu'il s'agit d'améliorer un contrat en cours", "correct": false },
+        { "key": "D", "label": "Uniquement pour un contrat d'assurance vie en cours, jamais en assurance dommages", "correct": false }
+      ],
+      "explanation": "L'exception permettant d'appeler un client existant vaut pour l'exécution d'un contrat en cours ou une proposition liée, complémentaire ou améliorant ce contrat, à condition de respecter son opposition.",
+      "trapNote": "Double garde-fou : la proposition doit rester liée/complémentaire/améliorant le contrat en cours, et l'opposition du client doit toujours être respectée.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2 · p. 56–67 · J3 p. 16–18 et 55–62",
+      "sourceExcerpt": "Professionnel appelle un client : exception pour exécution contrat en cours ou proposition liée/complémentaire/améliorant ce contrat ; respecter opposition."
+    },
+    {
+      "code": "REL-037",
+      "subTheme": "Distribution à distance : la vente par téléphone",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles informations doivent être annoncées dès l'ouverture d'un appel commercial ?",
+      "choices": [
+        { "key": "A", "label": "La finalité commerciale de l'appel", "correct": true },
+        { "key": "B", "label": "L'identité de l'appelant, celle de l'assureur et leur lien", "correct": true },
+        { "key": "C", "label": "Le montant exact de la garantie financière ORIAS de l'assureur", "correct": false },
+        { "key": "D", "label": "L'enregistrement de l'appel", "correct": true }
+      ],
+      "explanation": "En ouverture d'appel commercial, le conseiller doit annoncer la finalité de l'appel, son identité, celle de l'assureur, leur lien, ainsi que l'enregistrement de la conversation.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2 · p. 56–67 · J3 p. 16–18 et 55–62",
+      "sourceExcerpt": "En ouverture d'appel commercial : annoncer finalité, identité appelant et assureur, leur lien et enregistrement."
+    },
+    {
+      "code": "REL-038",
+      "subTheme": "Distribution à distance : la vente par téléphone",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En prospection téléphonique, quel délai minimal doit être respecté après l'envoi des informations avant d'effectuer un rappel selon J2 ?",
+      "choices": [
+        { "key": "A", "label": "48 heures minimum", "correct": false },
+        { "key": "B", "label": "24 heures minimum", "correct": true },
+        { "key": "C", "label": "3 jours ouvrés minimum", "correct": false },
+        { "key": "D", "label": "14 jours calendaires minimum", "correct": false }
+      ],
+      "explanation": "Selon J2, en matière de prospection, un délai minimum de 24 heures doit s'écouler après l'envoi des informations avant de rappeler le prospect.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2 · p. 56–67 · J3 p. 16–18 et 55–62",
+      "sourceExcerpt": "En prospection : 24 h minimum après envoi des informations avant un rappel (J2)."
+    },
+    {
+      "code": "REL-039",
+      "subTheme": "Distribution à distance : la vente par téléphone",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "À compter du 1er janvier 2027 (J2/J3), quelle règle encadre les contrats conclus par téléphone ?",
+      "choices": [
+        { "key": "A", "label": "Seuls les appels sortants imposent une confirmation écrite ; en appel entrant l'accord oral engage immédiatement", "correct": false },
+        { "key": "B", "label": "La conclusion par téléphone est totalement interdite en appel entrant comme en appel sortant", "correct": false },
+        { "key": "C", "label": "En appel entrant comme en appel sortant, l'offre doit être confirmée sur papier ou support durable et le souscripteur n'est engagé qu'après signature", "correct": true },
+        { "key": "D", "label": "Le souscripteur est engagé dès la réception du courriel de confirmation, sans signature requise", "correct": false }
+      ],
+      "explanation": "À compter du 1er janvier 2027, pour tout contrat conclu par téléphone (qu'il s'agisse d'un appel entrant ou sortant), une confirmation de l'offre sur papier ou support durable est requise et le souscripteur n'est engagé qu'après signature.",
+      "trapNote": "Piège majeur : l'échéance du 1er janvier 2027 s'applique aux appels ENTRANTS comme aux appels SORTANTS, et l'engagement intervient uniquement après signature.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2 · p. 56–67 · J3 p. 16–18 et 55–62",
+      "sourceExcerpt": "1er janvier 2027 (J2/J3) : contrats conclus par téléphone (appel entrant ou sortant) -> confirmation offre papier/support durable, souscripteur engagé après signature."
+    },
+    {
+      "code": "REL-040",
+      "subTheme": "Distribution à distance : la vente par téléphone",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quels créneaux horaires et quelle fréquence maximale de tentatives d'appel sont retenus dans les repères datés du support (11 ou 12 août 2026, sous réserve de décret) ?",
+      "choices": [
+        { "key": "A", "label": "Du lundi au samedi de 9 h à 20 h en continu, avec 4 tentatives max par semaine", "correct": false },
+        { "key": "B", "label": "Du lundi au vendredi de 9 h à 12 h et 14 h à 19 h, avec 3 tentatives max sur 30 jours", "correct": false },
+        { "key": "C", "label": "Du lundi au samedi de 10 h à 13 h et 14 h à 20 h hors jours fériés, 4 tentatives max sur 30 jours", "correct": false },
+        { "key": "D", "label": "Du lundi au vendredi de 10 h à 13 h et 14 h à 20 h hors jours fériés, 4 tentatives max par personne sur 30 jours", "correct": true }
+      ],
+      "explanation": "Les repères datés (11 ou 12 août 2026, sous réserve de décret) fixent les créneaux du lundi au vendredi de 10 h à 13 h et de 14 h à 20 h hors jours fériés, avec un maximum de 4 tentatives par personne sur 30 jours.",
+      "trapNote": "Attention aux trois pièges cumulés : pas d'appel le samedi, coupure entre 13 h et 14 h, et plafond de 4 tentatives sur 30 jours (et non par semaine).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2 · p. 56–67 · J3 p. 16–18 et 55–62",
+      "sourceExcerpt": "Repères datés (11 ou 12 août 2026, sous réserve décret) : créneaux lundi–vendredi 10 h–13 h et 14 h–20 h hors jours fériés, 4 tentatives max par personne sur 30 jours."
+    },
+    {
+      "code": "REL-041",
+      "subTheme": "Formation et fin du contrat : renoncer ou résilier",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance vie et capitalisation (article L. 132-5-1), quelles sont les modalités de la faculté de renonciation ?",
+      "choices": [
+        { "key": "A", "label": "30 jours calendaires révolus depuis l'information de la conclusion, par LRAR papier ou électronique, avec restitution intégrale sous 30 jours", "correct": true },
+        { "key": "B", "label": "14 jours calendaires révolus depuis la signature, avec retenue de cotisation au prorata du temps couru", "correct": false },
+        { "key": "C", "label": "30 jours ouvrés depuis la réception du premier relevé annuel, avec remboursement sous 60 jours", "correct": false },
+        { "key": "D", "label": "14 jours ouvrables depuis la proposition, par simple appel téléphonique enregistré", "correct": false }
+      ],
+      "explanation": "Au titre de l'article L. 132-5-1 (assurance vie / capitalisation), le souscripteur dispose de 30 jours calendaires révolus à compter de l'information de la conclusion, exercés par LRAR papier ou électronique, avec restitution intégrale sous 30 jours.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J2 · p. 58–61 · J3 p. 64–70 · J5 p. 58–68",
+      "sourceExcerpt": "Assurance vie / capitalisation (L. 132-5-1) : 30 jours calendaires révolus depuis info conclusion ; LRAR papier/électronique ; restitution intégrale sous 30 jours."
+    },
+    {
+      "code": "REL-042",
+      "subTheme": "Formation et fin du contrat : renoncer ou résilier",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un particulier souscrit une assurance RC automobile obligatoire et souhaite exercer sa faculté de renonciation. Quelle différence existe entre la vente à distance (L. 112-2-1) et le démarchage (L. 112-9) ?",
+      "choices": [
+        { "key": "A", "label": "La RC auto obligatoire est exclue de la renonciation dans les deux régimes", "correct": false },
+        { "key": "B", "label": "La RC auto/2R obligatoire est exclue en vente à distance (L. 112-2-1), mais la RC auto est incluse en démarchage (L. 112-9)", "correct": true },
+        { "key": "C", "label": "La RC auto est incluse en vente à distance (L. 112-2-1), mais exclue en démarchage (L. 112-9)", "correct": false },
+        { "key": "D", "label": "La RC auto est incluse dans les deux régimes, seul le délai passant de 14 à 30 jours en démarchage", "correct": false }
+      ],
+      "explanation": "En vente à distance (L. 112-2-1), la RC auto/2R obligatoire est exclue de la renonciation. En revanche, en démarchage à domicile, à la résidence ou sur le lieu de travail (L. 112-9), la RC auto est incluse.",
+      "trapNote": "Piège emblématique du CAPA : vente à distance (L. 112-2-1) = RC auto/2R obligatoire EXCLUE ; démarchage (L. 112-9) = RC auto INCLUSE.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J2 · p. 58–61 · J3 p. 64–70 · J5 p. 58–68",
+      "sourceExcerpt": "Vente à distance (L. 112-2-1) : [...] RC auto/2R obligatoire EXCLUE [...] Démarchage domicile/résidence/travail (L. 112-9) : [...] RC auto INCLUSE"
+    },
+    {
+      "code": "REL-043",
+      "subTheme": "Formation et fin du contrat : renoncer ou résilier",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Comment diffèrent les effets de la renonciation entre la vente à distance (L. 112-2-1) et le démarchage (L. 112-9) ?",
+      "choices": [
+        { "key": "A", "label": "Les deux régimes produisent un effet rétroactif avec remboursement intégral sans prorata", "correct": false },
+        { "key": "B", "label": "En vente à distance la cotisation est due au prorata ; en démarchage l'effet est rétroactif", "correct": false },
+        { "key": "C", "label": "En vente à distance l'effet est rétroactif ; en démarchage l'effet intervient à réception de la LRAR, avec cotisation au prorata et solde remboursé sous 30 jours", "correct": true },
+        { "key": "D", "label": "Dans les deux régimes, la renonciation ne prend effet qu'à l'échéance mensuelle suivante", "correct": false }
+      ],
+      "explanation": "La renonciation en vente à distance (L. 112-2-1) a un effet rétroactif. En démarchage (L. 112-9), elle prend effet à réception de la LRAR, l'assureur conserve la cotisation au prorata et rembourse le solde sous 30 jours.",
+      "trapNote": "Ne pas confondre les effets financiers : rétroactivité en vente à distance vs effet à réception LRAR + prorata en démarchage.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J2 · p. 58–61 · J3 p. 64–70 · J5 p. 58–68",
+      "sourceExcerpt": "Vente à distance (L. 112-2-1) : [...] effet rétroactif [...] Démarchage domicile/résidence/travail (L. 112-9) : [...] effet à réception LRAR, cotisation au prorata, solde remboursé sous 30 jours"
+    },
+    {
+      "code": "REL-044",
+      "subTheme": "Formation et fin du contrat : renoncer ou résilier",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un particulier invite lui-même un conseiller à son domicile pour conclure un contrat d'assurance non-vie. Bénéficie-t-il de la faculté de renonciation de l'article L. 112-9 ?",
+      "choices": [
+        { "key": "A", "label": "Non, la demande de visite par le client supprime toute faculté de renonciation", "correct": false },
+        { "key": "B", "label": "Oui, mais le délai est réduit de 14 jours à 7 jours calendaires", "correct": false },
+        { "key": "C", "label": "Uniquement si le contrat est signé sur le lieu de travail et non au domicile", "correct": false },
+        { "key": "D", "label": "Oui, il dispose de 14 jours calendaires révolus après la conclusion, même si la visite a été demandée", "correct": true }
+      ],
+      "explanation": "La faculté de renonciation de 14 jours calendaires révolus après conclusion prévue par l'article L. 112-9 (démarchage domicile, résidence ou travail) s'applique même lorsque la visite a été demandée par le client.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J2 · p. 58–61 · J3 p. 64–70 · J5 p. 58–68",
+      "sourceExcerpt": "Démarchage domicile/résidence/travail (L. 112-9) : 14 jours calendaires révolus après conclusion (même si visite demandée)"
+    },
+    {
+      "code": "REL-045",
+      "subTheme": "Formation et fin du contrat : renoncer ou résilier",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans le cadre d'un contrat souscrit par démarchage (L. 112-9), un sinistre garanti survient et est connu du souscripteur pendant le délai de 14 jours. Quelle est la règle ?",
+      "choices": [
+        { "key": "A", "label": "Le sinistre est couvert et la faculté de renonciation prend fin", "correct": true },
+        { "key": "B", "label": "Le sinistre n'est pas couvert tant que le délai de 14 jours n'est pas expiré", "correct": false },
+        { "key": "C", "label": "Le sinistre est couvert et le souscripteur peut tout de même renoncer sans frais", "correct": false },
+        { "key": "D", "label": "Le délai de renonciation est suspendu jusqu'à la clôture de l'expertise du sinistre", "correct": false }
+      ],
+      "explanation": "En démarchage (L. 112-9), dès lors qu'un sinistre garanti survient et est connu pendant le délai de 14 jours, il est pris en charge par le contrat et la faculté de renonciation prend fin.",
+      "trapNote": "Deux effets indissociables à retenir ensemble : le sinistre garanti connu est couvert ET il met fin à la faculté de renonciation.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J2 · p. 58–61 · J3 p. 64–70 · J5 p. 58–68",
+      "sourceExcerpt": "Démarchage domicile/résidence/travail (L. 112-9) : [...] si sinistre garanti connu -> couvert et faculté prend fin"
+    },
+    {
+      "code": "REL-046",
+      "subTheme": "Formation et fin du contrat : renoncer ou résilier",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels contrats sont exclus de la faculté de renonciation prévue en cas de démarchage (article L. 112-9) ?",
+      "choices": [
+        { "key": "A", "label": "Les contrats d'assurance voyages", "correct": true },
+        { "key": "B", "label": "Les contrats d'assurance responsabilité civile automobile", "correct": false },
+        { "key": "C", "label": "Les contrats d'assurance bagages", "correct": true },
+        { "key": "D", "label": "Les contrats d'une durée inférieure ou égale à 1 mois", "correct": true }
+      ],
+      "explanation": "En démarchage (L. 112-9), sont exclus les contrats voyages, bagages et contrats d'une durée ≤ 1 mois. La RC auto, elle, est bien incluse dans ce régime.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J2 · p. 58–61 · J3 p. 64–70 · J5 p. 58–68",
+      "sourceExcerpt": "Démarchage domicile/résidence/travail (L. 112-9) : [...] RC auto INCLUSE ; [...] exclus : voyages, bagages, contrats ≤ 1 mois."
+    },
+    {
+      "code": "REL-047",
+      "subTheme": "Formation et fin du contrat : renoncer ou résilier",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En vente à distance (article L. 112-2-1), quel est le point de départ du délai de renonciation (14 jours, ou 30 jours en vie) et quelle fonctionnalité est prévue depuis juin 2026 ?",
+      "choices": [
+        { "key": "A", "label": "Depuis la date du premier appel téléphonique ; signature manuscrite obligatoire en agence depuis juin 2026", "correct": false },
+        { "key": "B", "label": "Depuis la conclusion du contrat ou la réception des informations si elle est postérieure ; fonction de renonciation en ligne depuis juin 2026", "correct": true },
+        { "key": "C", "label": "Depuis le premier prélèvement de cotisation ; envoi d'une LRAR papier exclusivement depuis juin 2026", "correct": false },
+        { "key": "D", "label": "Depuis l'émission du devis ; délai uniformisé à 30 jours pour tous les contrats depuis juin 2026", "correct": false }
+      ],
+      "explanation": "En vente à distance (L. 112-2-1), le délai de 14 jours calendaires révolus (30 jours en vie) court depuis la conclusion ou depuis la réception des informations si elle est postérieure, avec une fonction de renonciation en ligne depuis juin 2026.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J2 · p. 58–61 · J3 p. 64–70 · J5 p. 58–68",
+      "sourceExcerpt": "Vente à distance (L. 112-2-1) : 14 jours calendaires révolus (30 jours vie) depuis conclusion ou réception infos si postérieure ; effet rétroactif ; RC auto/2R obligatoire EXCLUE ; fonction de renonciation en ligne depuis juin 2026."
+    },
+    {
+      "code": "REL-048",
+      "subTheme": "Formation et fin du contrat : renoncer ou résilier",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assureur résilie à l'échéance le contrat d'un particulier (hors activité professionnelle) en invoquant une « altération des relations commerciales », motif qui ne figure pas expressément dans les conditions générales. Selon l'exemple du médiateur cité en J5, cette résiliation respecte-t-elle l'obligation de motiver ?",
+      "choices": [
+        { "key": "A", "label": "Non, seuls les motifs listés mot pour mot dans les conditions générales sont valables", "correct": false },
+        { "key": "B", "label": "Non, l'assureur n'a aucune obligation de motiver une résiliation à l'échéance pour un particulier", "correct": false },
+        { "key": "C", "label": "Oui, l'obligation de motiver est satisfaite même si ce motif n'est pas mentionné expressément aux conditions générales", "correct": true },
+        { "key": "D", "label": "Uniquement si l'assuré a également déclaré au moins deux sinistres au cours de l'exercice", "correct": false }
+      ],
+      "explanation": "L'assureur doit motiver la résiliation pour un particulier hors activité professionnelle. Dans l'exemple du médiateur (J5), une résiliation à l'échéance motivée par l'altération des relations commerciales satisfait à cette obligation même si le motif n'est pas expressément inscrit aux CG.",
+      "trapNote": "Ne pas croire que l'obligation de motivation impose que le motif figure dans une liste limitative aux conditions générales.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J2 · p. 58–61 · J3 p. 64–70 · J5 p. 58–68",
+      "sourceExcerpt": "Résiliation J5 : assureur doit motiver pour un particulier hors activité pro. Exemple médiateur J5 : résiliation à l'échéance pour altération des relations commerciales -> obligation de motiver satisfaite même si motif non mentionné expressément aux CG."
+    },
+    {
+      "code": "REL-049",
+      "subTheme": "Protection du consommateur : loyauté, déontologie et secret",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles situations sont identifiées par le support comme des conflits d'intérêts ?",
+      "choices": [
+        { "key": "A", "label": "Un avantage ou un cadeau reçu dans le cadre de l'activité", "correct": true },
+        { "key": "B", "label": "Une commission favorisant la vente d'un produit particulier", "correct": true },
+        { "key": "C", "label": "L'authentification préalable d'un interlocuteur avant communication de données", "correct": false },
+        { "key": "D", "label": "Des intérêts opposés lors du traitement d'un sinistre", "correct": true }
+      ],
+      "explanation": "Le support cite trois exemples de conflits d'intérêts : un avantage ou un cadeau, une commission favorisant un produit, et des intérêts opposés lors d'un sinistre.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4 · p. 11–14, 17–30 et 34–40 · J2 p. 81–82 · CP p. 13, 37–38",
+      "sourceExcerpt": "Conflits d'intérêts : avantage/cadeau, commission favorisant un produit, intérêts opposés lors d'un sinistre."
+    },
+    {
+      "code": "REL-050",
+      "subTheme": "Protection du consommateur : loyauté, déontologie et secret",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Une autorité sollicite la communication de données relatives à un sociétaire. Quelle procédure le conseiller doit-il respecter au titre du secret professionnel ?",
+      "choices": [
+        { "key": "A", "label": "Transmettre immédiatement les données par téléphone dès que l'interlocuteur décline sa fonction", "correct": false },
+        { "key": "B", "label": "Refuser par principe toute communication, même en présence d'une réquisition écrite", "correct": false },
+        { "key": "C", "label": "Communiquer les données directement puis attendre la fin du mois pour en aviser le sociétaire", "correct": false },
+        { "key": "D", "label": "Authentifier l'interlocuteur, exiger un justificatif ou une réquisition écrite et informer la hiérarchie", "correct": true }
+      ],
+      "explanation": "Le secret professionnel impose d'authentifier tout interlocuteur avant de communiquer des données et, face à une autorité, d'obtenir un justificatif ou une réquisition écrite tout en informant la hiérarchie.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4 · p. 11–14, 17–30 et 34–40 · J2 p. 81–82 · CP p. 13, 37–38",
+      "sourceExcerpt": "Secret professionnel : authentifier interlocuteur avant de communiquer des données ; pour une autorité -> justificatif ou réquisition écrite + informer hiérarchie."
+    },
+    {
+      "code": "REL-051",
+      "subTheme": "Protection du consommateur : loyauté, déontologie et secret",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans le cadre d'un dossier santé ou prévoyance, le médecin traitant de l'assuré peut-il transmettre directement des informations médicales à l'assureur au titre du « secret partagé » ?",
+      "choices": [
+        { "key": "A", "label": "Non, le secret partagé concerne uniquement les professionnels participant aux soins ; le médecin traitant ne transmet pas les informations à l'assureur", "correct": true },
+        { "key": "B", "label": "Oui, l'assureur appartient au cercle du secret partagé dès la signature du contrat", "correct": false },
+        { "key": "C", "label": "Oui, à condition que le conseiller en fasse la demande sur support durable", "correct": false },
+        { "key": "D", "label": "Oui, uniquement en cas de sinistre d'un montant supérieur à 15 000 €", "correct": false }
+      ],
+      "explanation": "Le secret médical partagé ne concerne que les professionnels participant aux soins. Le médecin traitant ne transmet pas les informations médicales à l'assureur ; les documents destinés au médecin-conseil circulent sous pli confidentiel.",
+      "trapNote": "Piège fréquent sur la notion de secret partagé : il est strictement limité aux professionnels participant aux soins, ce qui exclut l'assureur et ses conseillers.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4 · p. 11–14, 17–30 et 34–40 · J2 p. 81–82 · CP p. 13, 37–38",
+      "sourceExcerpt": "Secret médical : secret partagé concerne uniquement les professionnels participant aux soins ; le médecin traitant ne transmet pas les infos à l'assureur ; documents destinés au médecin-conseil sous pli confidentiel."
+    },
+    {
+      "code": "REL-052",
+      "subTheme": "Protection du consommateur : loyauté, déontologie et secret",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon quelles modalités les pièces médicales doivent-elles être acheminées vers le médecin-conseil de l'assureur ?",
+      "choices": [
+        { "key": "A", "label": "En copie ouverte au conseiller pour archivage préalable dans la zone de texte libre", "correct": false },
+        { "key": "B", "label": "Sous pli confidentiel destiné au médecin-conseil", "correct": true },
+        { "key": "C", "label": "Par courriel non chiffré adressé à l'agence de gestion du sociétaire", "correct": false },
+        { "key": "D", "label": "Directement du médecin traitant au service sinistres au titre du secret partagé", "correct": false }
+      ],
+      "explanation": "Afin de préserver le secret médical, les documents médicaux destinés au médecin-conseil doivent lui être transmis sous pli confidentiel.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4 · p. 11–14, 17–30 et 34–40 · J2 p. 81–82 · CP p. 13, 37–38",
+      "sourceExcerpt": "documents destinés au médecin-conseil sous pli confidentiel."
+    },
+    {
+      "code": "REL-053",
+      "subTheme": "Protection du consommateur : loyauté, déontologie et secret",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon J4, quelles sanctions pénales sont encourues en cas de violation du secret (article 226-13 du Code pénal) ?",
+      "choices": [
+        { "key": "A", "label": "6 mois d'emprisonnement et 7 500 € d'amende", "correct": false },
+        { "key": "B", "label": "2 ans d'emprisonnement et 30 000 € d'amende", "correct": false },
+        { "key": "C", "label": "1 an d'emprisonnement et 15 000 € d'amende", "correct": true },
+        { "key": "D", "label": "Uniquement une sanction disciplinaire sans peine pénale", "correct": false }
+      ],
+      "explanation": "L'article 226-13 du Code pénal punit la violation du secret d'un an d'emprisonnement et de 15 000 € d'amende, auxquels peuvent s'ajouter des sanctions civiles (préjudice) et disciplinaires (médecin).",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4 · p. 11–14, 17–30 et 34–40 · J2 p. 81–82 · CP p. 13, 37–38",
+      "sourceExcerpt": "Violation du secret (J4) : pénales = 1 an d'emprisonnement et 15 000 € d'amende (article 226-13 Code pénal) ; civiles (préjudice) ; disciplinaires (médecin)."
+    },
+    {
+      "code": "REL-054",
+      "subTheme": "Protection du consommateur : loyauté, déontologie et secret",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré évoque de manière vague un changement de risque lors d'un échange, puis reproche ultérieurement à l'assureur un défaut de conseil. Quelle position le support rappelle-t-il en matière de preuve ?",
+      "choices": [
+        { "key": "A", "label": "Toute allusion, même vague, suffit à engager automatiquement la responsabilité de l'assureur", "correct": false },
+        { "key": "B", "label": "L'assureur doit modifier le contrat d'office dès qu'il suspecte une évolution du risque", "correct": false },
+        { "key": "C", "label": "L'assuré perd toute garantie pour fausse déclaration intentionnelle", "correct": false },
+        { "key": "D", "label": "Une information vague sur un changement du risque est insuffisante pour engager la responsabilité pour défaut de conseil", "correct": true }
+      ],
+      "explanation": "En matière de preuve lors d'un changement du risque, une information vague communiquée par l'assuré est insuffisante pour engager la responsabilité de l'assureur pour défaut de conseil.",
+      "trapNote": "Le devoir de conseil ne se transforme pas en obligation de deviner une modification non précisée : une information vague ne suffit pas.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4 · p. 11–14, 17–30 et 34–40 · J2 p. 81–82 · CP p. 13, 37–38",
+      "sourceExcerpt": "Preuves : souscription (droit à l'oubli AERAS omis sans fausse déclaration), changement du risque (info vague insuffisante pour engager responsabilité défaut de conseil), sinistre (photos, factures, conserver biens endommagés pour expertise)."
+    },
+    {
+      "code": "REL-055",
+      "subTheme": "Protection du consommateur : loyauté, déontologie et secret",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "À la souscription, un candidat omet de mentionner une ancienne pathologie relevant du droit à l'oubli AERAS, et en cas de sinistre matériel un assuré s'interroge sur ses preuves. Quelle affirmation est exacte ?",
+      "choices": [
+        { "key": "A", "label": "L'omission au titre du droit à l'oubli AERAS n'est pas une fausse déclaration ; en sinistre, il faut réunir photos, factures et conserver les biens endommagés pour expertise", "correct": true },
+        { "key": "B", "label": "Omettre une pathologie couverte par le droit à l'oubli AERAS constitue une fausse déclaration non intentionnelle", "correct": false },
+        { "key": "C", "label": "En sinistre, des photos suffisent toujours et l'assuré peut jeter les biens endommagés avant l'expertise", "correct": false },
+        { "key": "D", "label": "Le droit à l'oubli AERAS oblige à déclarer la pathologie sous pli confidentiel au conseiller d'agence", "correct": false }
+      ],
+      "explanation": "Une pathologie relevant du droit à l'oubli AERAS peut être omise à la souscription sans constituer de fausse déclaration. En cas de sinistre, la preuve passe par les photos, factures et la conservation des biens endommagés pour l'expertise.",
+      "trapNote": "Omettre une pathologie couverte par le droit à l'oubli AERAS est un droit légal et ne peut jamais être qualifié de fausse déclaration.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4 · p. 11–14, 17–30 et 34–40 · J2 p. 81–82 · CP p. 13, 37–38",
+      "sourceExcerpt": "Preuves : souscription (droit à l'oubli AERAS omis sans fausse déclaration), changement du risque (info vague insuffisante pour engager responsabilité défaut de conseil), sinistre (photos, factures, conserver biens endommagés pour expertise)."
+    },
+    {
+      "code": "REL-056",
+      "subTheme": "Protection des données : le RGPD au quotidien",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conseiller conserve sur son bureau des fiches papier contenant les coordonnées et informations contractuelles de sociétaires. Ces documents relèvent-ils du RGPD ?",
+      "choices": [
+        { "key": "A", "label": "Non, le RGPD s'applique exclusivement aux bases de données informatiques et fichiers numériques", "correct": false },
+        { "key": "B", "label": "Oui, le RGPD couvre aussi le papier, sous le contrôle de la CNIL et la coordination du DPO", "correct": true },
+        { "key": "C", "label": "Uniquement si les fiches papier comportent des données médicales sensibles", "correct": false },
+        { "key": "D", "label": "Non, les dossiers papier relèvent uniquement du contrôle de l'ACPR et non du RGPD", "correct": false }
+      ],
+      "explanation": "Le RGPD couvre aussi les supports papier. Son respect est contrôlé par la CNIL et coordonné en interne par le DPO (Délégué à la Protection des Données).",
+      "trapNote": "Idée reçue très répandue : le RGPD ne vise pas seulement le numérique, il s'applique aussi aux dossiers et notes papier.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2 · p. 70–82 · J4 p. 20–24, 30 et 35–36 · CP p. 12–13",
+      "sourceExcerpt": "Couvre aussi le papier. 3 principes : Transparence, Minimisation, Responsabilité (CNIL contrôle, DPO coordonne)."
+    },
+    {
+      "code": "REL-057",
+      "subTheme": "Protection des données : le RGPD au quotidien",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels sont les trois principes du RGPD mis en avant dans le support ?",
+      "choices": [
+        { "key": "A", "label": "La transparence", "correct": true },
+        { "key": "B", "label": "La mutualisation", "correct": false },
+        { "key": "C", "label": "La minimisation", "correct": true },
+        { "key": "D", "label": "La responsabilité", "correct": true }
+      ],
+      "explanation": "Les trois principes RGPD cités dans le support sont la Transparence, la Minimisation et la Responsabilité.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2 · p. 70–82 · J4 p. 20–24, 30 et 35–36 · CP p. 12–13",
+      "sourceExcerpt": "3 principes : Transparence, Minimisation, Responsabilité (CNIL contrôle, DPO coordonne)."
+    },
+    {
+      "code": "REL-058",
+      "subTheme": "Protection des données : le RGPD au quotidien",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Selon la classification des données personnelles présentée dans le support, dans quelle catégorie se rangent les données d'identité et bancaires, par opposition aux données de santé et de biométrie ?",
+      "choices": [
+        { "key": "A", "label": "Identité et bancaires = données courantes ; santé et biométrie = données hautement confidentielles", "correct": false },
+        { "key": "B", "label": "Identité, bancaires, santé et biométrie relèvent toutes de la catégorie des données sensibles", "correct": false },
+        { "key": "C", "label": "Identité et bancaires = données hautement confidentielles ; santé, biométrie, opinions et convictions = données sensibles", "correct": true },
+        { "key": "D", "label": "Nom et bancaires = données courantes ; seule la santé relève des données sensibles", "correct": false }
+      ],
+      "explanation": "Le support distingue 3 catégories : données courantes (nom, coordonnées), données hautement confidentielles (identité, bancaires) et données sensibles (santé, biométrie, opinions, convictions -> consentement explicite et spécifique si requis).",
+      "trapNote": "Piège classique : les coordonnées bancaires sont « hautement confidentielles » et non « sensibles » au sens strict du RGPD (qui vise santé, biométrie, opinions, convictions).",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2 · p. 70–82 · J4 p. 20–24, 30 et 35–36 · CP p. 12–13",
+      "sourceExcerpt": "3 catégories : courantes (nom, coordonnées), hautement confidentielles (identité, bancaires), sensibles (santé, biométrie, opinions, convictions -> consentement explicite et spécifique si requis)."
+    },
+    {
+      "code": "REL-059",
+      "subTheme": "Protection des données : le RGPD au quotidien",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle règle de rédaction s'impose dans les zones de texte libre des outils de gestion client ?",
+      "choices": [
+        { "key": "A", "label": "Y noter le ressenti personnel du conseiller pour prévenir les collègues en cas d'appel ultérieur", "correct": false },
+        { "key": "B", "label": "Y reporter les antécédents médicaux évoqués par le sociétaire afin de gagner du temps", "correct": false },
+        { "key": "C", "label": "Ne jamais rien y écrire, ces zones étant réservées exclusivement aux managers", "correct": false },
+        { "key": "D", "label": "N'y inscrire que des faits utiles (motif d'appel, accord), sans aucun jugement ni commentaire excessif, car la personne peut y accéder", "correct": true }
+      ],
+      "explanation": "Les zones de texte libre doivent contenir uniquement des faits utiles (motif de l'appel, accord) et aucun jugement ni commentaire excessif, car la personne concernée peut y accéder via son droit d'accès.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2 · p. 70–82 · J4 p. 20–24, 30 et 35–36 · CP p. 12–13",
+      "sourceExcerpt": "Zones de texte libre : faits utiles uniquement (motif appel, accord), aucun jugement/commentaire excessif ; la personne peut y accéder !"
+    },
+    {
+      "code": "REL-060",
+      "subTheme": "Protection des données : le RGPD au quotidien",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel est le délai de traitement d'une demande d'exercice des droits RGPD (accès, rectification, effacement, limitation, portabilité, opposition) ?",
+      "choices": [
+        { "key": "A", "label": "1 mois à compter de la réception de la demande (en ligne ou transmise au DPO par le manager)", "correct": true },
+        { "key": "B", "label": "15 jours ouvrés à compter de la réception, aligné sur le délai de réclamation Macif", "correct": false },
+        { "key": "C", "label": "2 mois calendaires à compter de la date d'envoi, comme la réponse ACPR", "correct": false },
+        { "key": "D", "label": "21 jours calendaires à compter de la vérification d'identité par le DPO", "correct": false }
+      ],
+      "explanation": "Les demandes d'exercice des droits RGPD doivent être traitées dans un délai de 1 mois à compter de leur réception (demande faite en ligne ou transmise au DPO par le manager).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2 · p. 70–82 · J4 p. 20–24, 30 et 35–36 · CP p. 12–13",
+      "sourceExcerpt": "Délai de traitement des demandes de droits : 1 mois à compter de la réception (en ligne ou transmis au DPO par le manager)."
+    },
+    {
+      "code": "REL-061",
+      "subTheme": "Protection des données : le RGPD au quotidien",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un sociétaire souhaite exercer son droit d'opposition à la prospection commerciale au titre du RGPD. Quelle condition s'applique ?",
+      "choices": [
+        { "key": "A", "label": "Il doit fournir un motif légitime prouvé par écrit au DPO", "correct": false },
+        { "key": "B", "label": "L'opposition à la prospection commerciale s'exerce sans avoir à fournir de justification", "correct": true },
+        { "key": "C", "label": "Il doit attendre l'échéance annuelle de son contrat pour faire valoir son opposition", "correct": false },
+        { "key": "D", "label": "L'opposition entraîne automatiquement l'effacement de son contrat en cours", "correct": false }
+      ],
+      "explanation": "Parmi les droits RGPD (accès, rectification, effacement, limitation, portabilité, opposition), le droit d'opposition à la prospection commerciale s'exerce sans justification.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2 · p. 70–82 · J4 p. 20–24, 30 et 35–36 · CP p. 12–13",
+      "sourceExcerpt": "Droits : accès, rectification, effacement, limitation, portabilité, opposition (prospection commerciale sans justification)."
+    },
+    {
+      "code": "REL-062",
+      "subTheme": "Protection des données : le RGPD au quotidien",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quels sont les seuils respectifs de la dispense de questionnaire médical (loi Lemoine) et de la grille AERAS selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Loi Lemoine : 420 000 € ; grille AERAS : 200 000 € et moins de 71 ans", "correct": false },
+        { "key": "B", "label": "Loi Lemoine : 200 000 € ; grille AERAS : 320 000 € et moins de 65 ans", "correct": false },
+        { "key": "C", "label": "Loi Lemoine : 200 000 € (dispense de questionnaire médical) ; grille AERAS : 420 000 € et moins de 71 ans", "correct": true },
+        { "key": "D", "label": "Loi Lemoine : 115 000 € ; grille AERAS : 420 000 € sans condition d'âge", "correct": false }
+      ],
+      "explanation": "Le support rappelle la dispense de questionnaire médical de la loi Lemoine à 200 000 €, et la grille AERAS à 420 000 € avec une condition d'âge inférieure à 71 ans.",
+      "trapNote": "Ne pas intervertir les deux plafonds : 200 000 € pour la dispense de questionnaire médical (loi Lemoine) et 420 000 € + < 71 ans pour la grille AERAS.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2 · p. 70–82 · J4 p. 20–24, 30 et 35–36 · CP p. 12–13",
+      "sourceExcerpt": "AERAS & Lemoine : droit à l'oubli 5 ans (cancers, hépatite C) ; grille AERAS 420 000 € et < 71 ans ; loi Lemoine dispense questionnaire médical 200 000 €."
+    },
+    {
+      "code": "REL-063",
+      "subTheme": "Protection des données : le RGPD au quotidien",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle durée et quelles pathologies sont citées par le support au titre du droit à l'oubli AERAS ?",
+      "choices": [
+        { "key": "A", "label": "10 ans pour l'ensemble des affections de longue durée", "correct": false },
+        { "key": "B", "label": "3 ans pour les cancers et les pathologies cardiovasculaires", "correct": false },
+        { "key": "C", "label": "8 ans pour les cancers et l'hépatite C", "correct": false },
+        { "key": "D", "label": "5 ans pour les cancers et l'hépatite C", "correct": true }
+      ],
+      "explanation": "Le support indique un droit à l'oubli de 5 ans concernant les cancers et l'hépatite C.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2 · p. 70–82 · J4 p. 20–24, 30 et 35–36 · CP p. 12–13",
+      "sourceExcerpt": "AERAS & Lemoine : droit à l'oubli 5 ans (cancers, hépatite C)"
+    },
+    {
+      "code": "REL-064",
+      "subTheme": "Conformité et maîtrise des risques : le contrôle permanent",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans le dispositif de contrôle à trois niveaux, comment se situent l'audit interne d'une part, et l'ACPR ainsi que la CNIL d'autre part ?",
+      "choices": [
+        { "key": "A", "label": "L'audit interne constitue le 3e niveau interne (contrôle périodique indépendant), tandis que l'ACPR et la CNIL relèvent de la supervision externe", "correct": true },
+        { "key": "B", "label": "L'audit interne relève du 2e niveau et l'ACPR ainsi que la CNIL forment le 3e niveau du contrôle permanent", "correct": false },
+        { "key": "C", "label": "La CNIL assure le 2e niveau, l'ACPR assure le 3e niveau, et l'audit interne assure la supervision externe", "correct": false },
+        { "key": "D", "label": "L'audit interne et l'ACPR forment ensemble le contrôle de 1er niveau sur les opérations", "correct": false }
+      ],
+      "explanation": "Les 3 niveaux internes sont : 1. Opérations (réseau), 2. Contrôle permanent (Direction des Risques et Contrôles Permanents et équipes de pilotage), 3. Contrôle périodique (audit interne, qui évalue indépendamment). L'ACPR et la CNIL assurent la supervision externe.",
+      "trapNote": "Piège très fréquent : ne pas placer l'ACPR et la CNIL au 3e niveau ; le 3e niveau est l'audit interne (contrôle périodique), et ACPR/CNIL sont la supervision externe.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "CP · p. 8–17, 20–31 et 33–40 · J5 p. 9",
+      "sourceExcerpt": "3. Contrôle périodique : audit interne (évalue indépendamment). ACPR et CNIL = supervision externe."
+    },
+    {
+      "code": "REL-065",
+      "subTheme": "Conformité et maîtrise des risques : le contrôle permanent",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Qui assure le contrôle de 1er niveau (« Opérations ») et quelles sont ses missions ?",
+      "choices": [
+        { "key": "A", "label": "L'audit interne, qui évalue indépendamment les processus de l'entreprise", "correct": false },
+        { "key": "B", "label": "Le réseau, qui vérifie les dossiers, repère les anomalies, corrige et conserve les preuves", "correct": true },
+        { "key": "C", "label": "La Direction des Risques et Contrôles Permanents, qui définit le cadre et supervise", "correct": false },
+        { "key": "D", "label": "Le DPO, qui vérifie mensuellement les dossiers contenant des données sensibles", "correct": false }
+      ],
+      "explanation": "Le 1er niveau de contrôle (« Opérations ») est assuré par le réseau : il vérifie les dossiers, repère les anomalies, les corrige et conserve les preuves.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "CP · p. 8–17, 20–31 et 33–40 · J5 p. 9",
+      "sourceExcerpt": "1. Opérations : le réseau vérifie dossiers, repère anomalies, corrige, conserve preuves."
+    },
+    {
+      "code": "REL-066",
+      "subTheme": "Conformité et maîtrise des risques : le contrôle permanent",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Qui porte le 2e niveau de contrôle (« Contrôle permanent ») ?",
+      "choices": [
+        { "key": "A", "label": "L'assistance technique seule, lors de la clôture des dossiers CAP", "correct": false },
+        { "key": "B", "label": "Les conseillers du réseau chargés de l'autocontrôle de leurs propres ventes", "correct": false },
+        { "key": "C", "label": "La Direction des Risques et Contrôles Permanents et les équipes de pilotage (cadre, supervision, contrôles 2e niveau)", "correct": true },
+        { "key": "D", "label": "L'ACPR, par l'intermédiaire de ses contrôles sur pièces et sur place", "correct": false }
+      ],
+      "explanation": "Le contrôle permanent de 2e niveau est porté par la Direction des Risques et Contrôles Permanents et les équipes de pilotage, chargées du cadre, de la supervision et des contrôles de 2e niveau.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "CP · p. 8–17, 20–31 et 33–40 · J5 p. 9",
+      "sourceExcerpt": "2. Contrôle permanent : Direction des Risques et Contrôles Permanents et équipes de pilotage (cadre, supervision, contrôles 2e niveau)."
+    },
+    {
+      "code": "REL-067",
+      "subTheme": "Conformité et maîtrise des risques : le contrôle permanent",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans le processus CAP (Contrôles Activités Production), comment se répartissent les rôles entre conseiller, manager et assistance technique ?",
+      "choices": [
+        { "key": "A", "label": "Le conseiller analyse et valide la correction, tandis que le manager informe directement l'ACPR", "correct": false },
+        { "key": "B", "label": "L'assistance technique détecte l'anomalie, le conseiller trace l'exécution et le manager valide", "correct": false },
+        { "key": "C", "label": "Le manager analyse et propose la correction, puis le conseiller la valide sur support durable", "correct": false },
+        { "key": "D", "label": "Le conseiller analyse et propose la correction, le manager trace l'exécution et l'assistance technique valide", "correct": true }
+      ],
+      "explanation": "Les anomalies sont signalées au manager. Dans CAP (Contrôles Activités Production), le conseiller analyse et propose la correction, le manager trace l'exécution et c'est l'assistance technique qui valide.",
+      "trapNote": "Ne pas confondre les trois rôles dans CAP : conseiller = analyse et propose ; manager = trace l'exécution ; assistance technique = valide.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "CP · p. 8–17, 20–31 et 33–40 · J5 p. 9",
+      "sourceExcerpt": "Anomalies : signaler au manager ; dans CAP (Contrôles Activités Production), conseiller analyse et propose correction, manager trace l'exécution, assistance technique valide."
+    },
+    {
+      "code": "REL-068",
+      "subTheme": "Conformité et maîtrise des risques : le contrôle permanent",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En matière de LCB/FT et de KYC, quelle conduite doit tenir le conseiller lorsqu'il repère une opération atypique ?",
+      "choices": [
+        { "key": "A", "label": "Alerter son manager selon le circuit conformité-Tracfin et garder la déclaration strictement confidentielle", "correct": true },
+        { "key": "B", "label": "Informer le client par écrit qu'un signalement Tracfin a été ouvert afin de recueillir ses explications", "correct": false },
+        { "key": "C", "label": "Résilier immédiatement le contrat sans prévenir sa hiérarchie ni la conformité", "correct": false },
+        { "key": "D", "label": "Inscrire le soupçon de blanchiment dans la zone de texte libre du dossier client", "correct": false }
+      ],
+      "explanation": "En LCB/FT & KYC, il faut identifier le client, actualiser les pièces et, en cas d'opération atypique, alerter le manager selon le circuit conformité-Tracfin tout en gardant la déclaration confidentielle.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "CP · p. 8–17, 20–31 et 33–40 · J5 p. 9",
+      "sourceExcerpt": "LCB/FT & KYC : identifier client, actualiser pièces, repérer opérations atypiques -> alerter manager selon circuit conformité-Tracfin ; garder déclaration confidentielle."
+    },
+    {
+      "code": "REL-069",
+      "subTheme": "Conformité et maîtrise des risques : le contrôle permanent",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Avant tout règlement, une mesure de gel des avoirs est détectée sur un bénéficiaire. Quelles actions doivent être immédiatement engagées ?",
+      "choices": [
+        { "key": "A", "label": "Effectuer le règlement puis solliciter une régularisation ultérieure auprès du DPO", "correct": false },
+        { "key": "B", "label": "Bloquer les décaissements", "correct": true },
+        { "key": "C", "label": "Annuler les paiements en attente", "correct": true },
+        { "key": "D", "label": "Informer le manager", "correct": true }
+      ],
+      "explanation": "Le gel des avoirs doit être vérifié avant tout règlement. En cas de gel détecté, il faut bloquer les décaissements, annuler les paiements en attente et informer le manager.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "CP · p. 8–17, 20–31 et 33–40 · J5 p. 9",
+      "sourceExcerpt": "Gel des avoirs : vérifier avant tout règlement ; si gel -> bloquer décaissements, annuler paiements en attente, informer manager ; alerter conformité si paiement effectué sans autorisation du Trésor."
+    },
+    {
+      "code": "REL-070",
+      "subTheme": "Conformité et maîtrise des risques : le contrôle permanent",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Si un paiement a malgré tout été effectué sur un dossier frappé de gel des avoirs sans autorisation du Trésor, qui doit être alerté ?",
+      "choices": [
+        { "key": "A", "label": "Le Médiateur de l'Assurance", "correct": false },
+        { "key": "B", "label": "La conformité", "correct": true },
+        { "key": "C", "label": "La CNIL exclusivement", "correct": false },
+        { "key": "D", "label": "L'ORIAS", "correct": false }
+      ],
+      "explanation": "Si un paiement a été effectué en violation d'une mesure de gel des avoirs sans autorisation du Trésor, il convient d'alerter la conformité.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "CP · p. 8–17, 20–31 et 33–40 · J5 p. 9",
+      "sourceExcerpt": "alerter conformité si paiement effectué sans autorisation du Trésor."
+    },
+    {
+      "code": "REL-071",
+      "subTheme": "Conformité et maîtrise des risques : le contrôle permanent",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un salarié Macif souhaite faire gérer son sinistre habitation par un collègue de sa propre agence afin de ne pas intervenir lui-même sur son dossier. Est-ce conforme à la règle interne sur les dossiers salariés ?",
+      "choices": [
+        { "key": "A", "label": "Oui, tant que le salarié n'intervient pas personnellement dans l'outil de gestion", "correct": false },
+        { "key": "B", "label": "Oui, à condition que le manager de l'agence valide l'opération dans CAP", "correct": false },
+        { "key": "C", "label": "Non : le salarié ne gère ni son dossier ni ceux de ses proches ou intérêts directs/indirects, et son agence ou service ne gère pas ses contrats et sinistres", "correct": true },
+        { "key": "D", "label": "Oui pour un sinistre matériel, l'interdiction ne visant que la souscription de nouveaux contrats", "correct": false }
+      ],
+      "explanation": "La règle interne sur les dossiers salariés interdit au salarié de gérer son dossier comme ceux de ses proches ou impliquant ses intérêts directs ou indirects, et interdit également à son agence ou son service de gérer ses contrats et sinistres.",
+      "trapNote": "Double interdiction à ne pas scinder : ni le salarié lui-même (pour lui, ses proches ou ses intérêts), ni son agence ou service pour ses contrats et sinistres.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "CP · p. 8–17, 20–31 et 33–40 · J5 p. 9",
+      "sourceExcerpt": "Règle interne dossiers salariés : le salarié ne gère ni son dossier ni ceux de ses proches / intérêts directs ou indirects ; son agence ou service ne gère pas ses contrats et sinistres."
+    },
+    {
+      "code": "REL-072",
+      "subTheme": "Insatisfaction et réclamation : traiter une réclamation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un sociétaire contacte son assureur pour obtenir un simple renseignement, une attestation ou un avis, sans exprimer de mécontentement. Comment qualifier cette demande ?",
+      "choices": [
+        { "key": "A", "label": "Une réclamation orale devant donner lieu à un accusé de réception sous 3 jours ouvrés", "correct": false },
+        { "key": "B", "label": "Une pré-réclamation ouvrant automatiquement le délai de saisine du médiateur", "correct": false },
+        { "key": "C", "label": "Une anomalie devant être déclarée dans CAP par le manager", "correct": false },
+        { "key": "D", "label": "Un acte de gestion courante, la réclamation supposant l'expression d'un mécontentement", "correct": true }
+      ],
+      "explanation": "Une réclamation est l'expression d'un mécontentement. Une simple demande de renseignement, de prestation ou d'avis relève de la gestion courante.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J5 · p. 11–23 et 30–42 · CP p. 27",
+      "sourceExcerpt": "Réclamation = expression d'un mécontentement (simple demande de renseignement/prestation/avis = gestion courante)."
+    },
+    {
+      "code": "REL-073",
+      "subTheme": "Insatisfaction et réclamation : traiter une réclamation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un prospect ayant été démarché ou un ancien client sans contrat en cours peut-il déposer une réclamation auprès de l'assureur ?",
+      "choices": [
+        { "key": "A", "label": "Oui : client particulier ou pro, ancien client, bénéficiaire, prospect sollicité ou demandeur, mandataire et ayant droit peuvent réclamer, même sans contrat", "correct": true },
+        { "key": "B", "label": "Non, seuls les sociétaires titulaires d'un contrat actif à la date de la demande peuvent réclamer", "correct": false },
+        { "key": "C", "label": "Oui pour l'ancien client, mais jamais pour un prospect qui n'a jamais souscrit de contrat", "correct": false },
+        { "key": "D", "label": "Uniquement s'ils se connectent au préalable sur leur espace personnel en ligne", "correct": false }
+      ],
+      "explanation": "Peuvent déposer une réclamation, même sans contrat : le client particulier ou professionnel, l'ancien client, le bénéficiaire, le prospect sollicité ou demandeur, le mandataire et l'ayant droit. L'information est d'ailleurs accessible sans connexion préalable sur le site et dans les lieux d'accueil.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J5 · p. 11–23 et 30–42 · CP p. 27",
+      "sourceExcerpt": "Qui peut réclamer ? Client particulier/pro, ancien client, bénéficiaire, prospect sollicité ou demandeur, mandataire, ayant droit (même sans contrat). Info accessible sans connexion préalable sur le site et lieux d'accueil."
+    },
+    {
+      "code": "REL-074",
+      "subTheme": "Insatisfaction et réclamation : traiter une réclamation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle conduite adopter lorsqu'une réclamation est formulée à l'oral ou sur un support non durable ?",
+      "choices": [
+        { "key": "A", "label": "Exiger un courrier recommandé avant d'apporter toute réponse au sociétaire", "correct": false },
+        { "key": "B", "label": "Répondre immédiatement ou dans un délai très court ; si la personne n'est pas pleinement satisfaite, lui indiquer comment déposer une réclamation écrite", "correct": true },
+        { "key": "C", "label": "Appliquer un délai de réponse maximal de 2 mois calendaires sans rien préciser d'autre", "correct": false },
+        { "key": "D", "label": "Inviter systématiquement la personne à saisir le tribunal sans passer par une réclamation écrite", "correct": false }
+      ],
+      "explanation": "Pour une réclamation orale ou sur support non durable, il faut répondre immédiatement ou dans un délai très court ; si l'interlocuteur n'est pas pleinement satisfait, le conseiller doit lui indiquer comment déposer une réclamation écrite (information accessible sans connexion préalable sur le site et dans les lieux d'accueil).",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J5 · p. 11–23 et 30–42 · CP p. 27",
+      "sourceExcerpt": "Oral/non durable : répondre immédiatement/très court ; si pas pleinement satisfait -> indiquer comment déposer réclamation écrite."
+    },
+    {
+      "code": "REL-075",
+      "subTheme": "Insatisfaction et réclamation : traiter une réclamation",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelles obligations s'imposent à l'assureur lors du traitement d'une réclamation écrite sur support durable, y compris lorsqu'un acte de gestion règle l'incident signalé ?",
+      "choices": [
+        { "key": "A", "label": "Accuser réception par écrit (sauf réponse écrite dans le délai d'accusé de réception)", "correct": true },
+        { "key": "B", "label": "Fournir une réponse propre et argumentée, même si un acte de gestion règle le problème", "correct": true },
+        { "key": "C", "label": "Indiquer les modalités de saisine du médiateur", "correct": true },
+        { "key": "D", "label": "Se limiter à l'exécution de l'acte de gestion correctif dès lors que le problème est résolu", "correct": false }
+      ],
+      "explanation": "Une réclamation écrite sur support durable exige un accusé de réception écrit (sauf réponse écrite dans le délai), une réponse propre argumentée même si l'acte de gestion résout le problème, et la mention de la saisine possible du médiateur.",
+      "trapNote": "Piège opérationnel classique : exécuter l'acte de gestion (ex. rembourser ou éditer un document) ne dispense jamais d'envoyer une réponse écrite propre et argumentée mentionnant la médiation.",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J5 · p. 11–23 et 30–42 · CP p. 27",
+      "sourceExcerpt": "Écrit support durable : accuser réception par écrit + réponse propre argumentée (même si acte de gestion règle le problème) + indiquer saisine médiateur."
+    },
+    {
+      "code": "REL-076",
+      "subTheme": "Insatisfaction et réclamation : traiter une réclamation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quel est le délai d'accusé de réception d'une réclamation écrite selon la recommandation ACPR, comparé à l'engagement Macif ?",
+      "choices": [
+        { "key": "A", "label": "ACPR : 10 jours ouvrés à partir de la réception ; Macif : 3 jours ouvrables à partir de l'envoi", "correct": false },
+        { "key": "B", "label": "ACPR : 15 jours ouvrables à partir de l'envoi ; Macif : 5 jours ouvrés à partir de la réception", "correct": false },
+        { "key": "C", "label": "ACPR : 10 jours calendaires à partir de la réception ; Macif : 3 jours ouvrés à partir de l'envoi", "correct": false },
+        { "key": "D", "label": "ACPR : 10 jours ouvrables à partir de l'envoi (sauf réponse écrite dans ce délai) ; Macif : 3 jours ouvrés à partir de la réception", "correct": true }
+      ],
+      "explanation": "Pour l'accusé de réception, la règle ACPR fixe 10 jours ouvrables à partir de l'envoi (sauf réponse écrite dans ce délai), tandis que l'engagement Macif est de 3 jours ouvrés à partir de la réception.",
+      "trapNote": "Triple vigilance sur les délais de réclamation : chiffres (10 vs 3), qualification des jours (ouvrables vs ouvrés) et point de départ (envoi vs réception).",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J5 · p. 11–23 et 30–42 · CP p. 27",
+      "sourceExcerpt": "Accusé de réception : ACPR = 10 jours ouvrables à partir de l'envoi (sauf réponse écrite dans ce délai) | Macif = 3 jours ouvrés à partir de la réception."
+    },
+    {
+      "code": "REL-077",
+      "subTheme": "Insatisfaction et réclamation : traiter une réclamation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quel est le délai de réponse écrite à une réclamation fixé par l'ACPR, comparé à l'engagement interne de la Macif ?",
+      "choices": [
+        { "key": "A", "label": "ACPR : 2 mois calendaires max à partir de l'envoi ; Macif : 15 jours ouvrés à partir de la réception", "correct": true },
+        { "key": "B", "label": "ACPR : 2 mois ouvrés à partir de la réception ; Macif : 15 jours calendaires à partir de l'envoi", "correct": false },
+        { "key": "C", "label": "ACPR : 1 mois calendaire à partir de la réception ; Macif : 10 jours ouvrables à partir de l'envoi", "correct": false },
+        { "key": "D", "label": "ACPR : 90 jours à partir de la réception ; Macif : 21 jours ouvrés à partir de l'envoi", "correct": false }
+      ],
+      "explanation": "L'ACPR fixe un plafond de 2 mois calendaires maximum à partir de l'envoi pour la réponse écrite, tandis que l'engagement Macif est de 15 jours ouvrés à partir de la réception.",
+      "trapNote": "Ne pas confondre avec le délai RGPD (1 mois) ni avec la médiation (21 jours / 90 jours), et bien distinguer envoi (ACPR) vs réception (Macif).",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J5 · p. 11–23 et 30–42 · CP p. 27",
+      "sourceExcerpt": "Réponse écrite : ACPR = 2 mois calendaires max à partir de l'envoi | Macif = 15 jours ouvrés à partir de la réception."
+    },
+    {
+      "code": "REL-078",
+      "subTheme": "Insatisfaction et réclamation : traiter une réclamation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Lorsqu'une réclamation arrive par courrier postal, quelle pièce annexe le support recommande-t-il expressément de conserver, et pour quelle raison ?",
+      "choices": [
+        { "key": "A", "label": "Le RIB du sociétaire, afin de préparer un geste commercial automatique", "correct": false },
+        { "key": "B", "label": "L'enveloppe postale, afin de conserver la preuve de la date d'envoi", "correct": true },
+        { "key": "C", "label": "La copie du DIPA initial, afin de vérifier le délai de renonciation de 14 jours", "correct": false },
+        { "key": "D", "label": "Le relevé d'information automobile, même pour une réclamation habitation", "correct": false }
+      ],
+      "explanation": "Les délais ACPR courant à partir de la date d'envoi, il est indispensable de conserver la preuve de cette date, et notamment l'enveloppe postale.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J5 · p. 11–23 et 30–42 · CP p. 27",
+      "sourceExcerpt": "Conserver preuve date d'envoi (notamment enveloppe postale)."
+    },
+    {
+      "code": "REL-079",
+      "subTheme": "Résolution du litige : de la médiation au recours",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles sont les caractéristiques et la condition préalable de la Médiation de l'Assurance ?",
+      "choices": [
+        { "key": "A", "label": "Une procédure payante accessible directement sans avoir contacté l'assureur au préalable", "correct": false },
+        { "key": "B", "label": "Une voie judiciaire gratuite qui remplace définitivement tout recours devant le tribunal", "correct": false },
+        { "key": "C", "label": "Une solution amiable et gratuite, accessible après une démarche écrite préalable auprès du professionnel", "correct": true },
+        { "key": "D", "label": "Un recours réservé aux litiges supérieurs à 15 000 € après échec d'une réclamation orale", "correct": false }
+      ],
+      "explanation": "La Médiation de l'Assurance est une solution amiable et gratuite qui suppose une démarche écrite préalable auprès du professionnel.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J5 · p. 24–29 et 43–56 · J2 p. 48–54 et 97–99",
+      "sourceExcerpt": "Médiation de l'Assurance : solution amiable, gratuite, après démarche écrite préalable auprès du professionnel."
+    },
+    {
+      "code": "REL-080",
+      "subTheme": "Résolution du litige : de la médiation au recours",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelle est la fenêtre exacte de saisine du Médiateur de l'Assurance après la première réclamation écrite ?",
+      "choices": [
+        { "key": "A", "label": "De 15 jours ouvrés à 6 mois, uniquement après réception d'une réponse négative de l'assureur", "correct": false },
+        { "key": "B", "label": "De 1 mois à 2 ans à compter de la date du sinistre litigieux", "correct": false },
+        { "key": "C", "label": "De 21 jours à 1 an à compter de l'accusé de réception de l'assureur", "correct": false },
+        { "key": "D", "label": "De 2 mois à 1 an depuis la première réclamation écrite, avec ou sans réponse de l'assureur", "correct": true }
+      ],
+      "explanation": "La fenêtre de saisine du Médiateur de l'Assurance s'étend de 2 mois à 1 an depuis la première réclamation écrite, que l'assureur ait répondu ou non.",
+      "trapNote": "Deux pièges fréquents : la saisine est possible même SANS réponse après 2 mois, et la borne haute est 1 an à compter de la PREMIÈRE réclamation écrite.",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J5 · p. 24–29 et 43–56 · J2 p. 48–54 et 97–99",
+      "sourceExcerpt": "Fenêtre de saisine : 2 mois à 1 an depuis la première réclamation écrite (avec ou sans réponse)."
+    },
+    {
+      "code": "REL-081",
+      "subTheme": "Résolution du litige : de la médiation au recours",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans quel délai le Médiateur de l'Assurance se prononce-t-il sur la recevabilité d'une demande ?",
+      "choices": [
+        { "key": "A", "label": "21 jours (3 semaines)", "correct": true },
+        { "key": "B", "label": "10 jours ouvrables", "correct": false },
+        { "key": "C", "label": "15 jours ouvrés", "correct": false },
+        { "key": "D", "label": "30 jours calendaires révolus", "correct": false }
+      ],
+      "explanation": "Le délai de vérification de la recevabilité par la Médiation de l'Assurance est de 21 jours (3 semaines).",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J5 · p. 24–29 et 43–56 · J2 p. 48–54 et 97–99",
+      "sourceExcerpt": "Recevabilité : 21 jours (3 semaines)."
+    },
+    {
+      "code": "REL-082",
+      "subTheme": "Résolution du litige : de la médiation au recours",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans quel délai et à partir de quel point de départ le Médiateur de l'Assurance rend-il son avis ?",
+      "choices": [
+        { "key": "A", "label": "Sous 90 jours à partir de la première réclamation écrite adressée à l'assureur", "correct": false },
+        { "key": "B", "label": "Sous 90 jours à partir de la réception des pièces fondant la demande", "correct": true },
+        { "key": "C", "label": "Sous 60 jours à partir de la décision de recevabilité de 21 jours", "correct": false },
+        { "key": "D", "label": "Sous 90 jours ouvrés à partir de la date d'envoi de la saisine initiale", "correct": false }
+      ],
+      "explanation": "L'avis du Médiateur de l'Assurance est rendu sous 90 jours à compter de la réception des pièces fondant la demande.",
+      "trapNote": "Attention au point de départ du délai de 90 jours : il court à partir de la réception des pièces fondant la demande (dossier complet), pas à partir de la réclamation initiale.",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J5 · p. 24–29 et 43–56 · J2 p. 48–54 et 97–99",
+      "sourceExcerpt": "Avis rendu : sous 90 jours à partir de la réception des pièces fondant la demande."
+    },
+    {
+      "code": "REL-083",
+      "subTheme": "Résolution du litige : de la médiation au recours",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans quels cas une demande adressée au Médiateur de l'Assurance est-elle déclarée irrecevable ?",
+      "choices": [
+        { "key": "A", "label": "Lorsque la demande est manifestement infondée ou abusive", "correct": true },
+        { "key": "B", "label": "Lorsque le litige est déjà examiné ou en cours devant un tribunal", "correct": true },
+        { "key": "C", "label": "Lorsque le litige est déjà examiné ou en cours devant un autre médiateur", "correct": true },
+        { "key": "D", "label": "Lorsque l'assureur n'a pas encore répondu après plus de 2 mois depuis la première réclamation écrite", "correct": false }
+      ],
+      "explanation": "La demande est irrecevable si elle est manifestement infondée ou abusive, ou si le litige est déjà examiné ou en cours devant un tribunal ou un autre médiateur. En revanche, l'absence de réponse de l'assureur après 2 mois permet bien de saisir le médiateur.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J5 · p. 24–29 et 43–56 · J2 p. 48–54 et 97–99",
+      "sourceExcerpt": "Recevabilité : irrecevable si manifestement infondée/abusive ou déjà examinée/en cours devant tribunal ou autre médiateur."
+    },
+    {
+      "code": "REL-084",
+      "subTheme": "Résolution du litige : de la médiation au recours",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle est la portée juridique de la proposition rendue par le Médiateur de l'Assurance et quel est l'effet de la médiation sur la prescription ?",
+      "choices": [
+        { "key": "A", "label": "La proposition s'impose obligatoirement aux deux parties et ferme l'accès au tribunal", "correct": false },
+        { "key": "B", "label": "La proposition est rendue exclusivement en droit et la prescription continue de courir pendant la médiation", "correct": false },
+        { "key": "C", "label": "La proposition est motivée en droit ou en équité, les parties restent libres d'accepter ou de refuser, le tribunal demeure accessible et la prescription est suspendue pendant la médiation", "correct": true },
+        { "key": "D", "label": "La proposition lie l'assureur mais pas le sociétaire, et interrompt définitivement toute prescription", "correct": false }
+      ],
+      "explanation": "À l'issue de la médiation, le Médiateur formule une proposition motivée en droit ou en équité. Les parties sont libres de l'accepter ou de la refuser, le tribunal reste accessible et la prescription est suspendue pendant la médiation.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J5 · p. 24–29 et 43–56 · J2 p. 48–54 et 97–99",
+      "sourceExcerpt": "Issue : proposition motivée en droit ou en équité ; parties libres d'accepter ou refuser ; tribunal reste accessible ; prescription suspendue pendant la médiation."
+    },
+    {
+      "code": "REL-085",
+      "subTheme": "Résolution du litige : de la médiation au recours",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels sujets sont cités dans le support comme relevant de l'action de l'ACPR sur les pratiques commerciales (Commission consultative et Direction du contrôle des pratiques commerciales) ?",
+      "choices": [
+        { "key": "A", "label": "La gestion quotidienne des demandes de droit d'accès RGPD", "correct": false },
+        { "key": "B", "label": "Les conventions de distribution en assurance vie", "correct": true },
+        { "key": "C", "label": "Les caractéristiques extra-financières", "correct": true },
+        { "key": "D", "label": "Les contrats de financement d'obsèques", "correct": true }
+      ],
+      "explanation": "En matière de pratiques commerciales, le support cite la Commission consultative et la Direction du contrôle des pratiques commerciales de l'ACPR sur trois thèmes : conventions de distribution en assurance vie, caractéristiques extra-financières et contrats de financement d'obsèques.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J5 · p. 24–29 et 43–56 · J2 p. 48–54 et 97–99",
+      "sourceExcerpt": "ACPR pratiques commerciales : Commission consultative + Direction du contrôle des pratiques commerciales (conventions distribution assurance vie, caractéristiques extra-financières, contrats financement obsèques)."
+    }
+  ]
+}

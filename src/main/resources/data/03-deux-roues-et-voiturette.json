@@ -1,0 +1,1271 @@
+{
+  "slug": "deux-roues-et-voiturette",
+  "title": "Assurance deux-roues et voiturette",
+  "subtitle": "Catégories, permis, usages, bonus, formules, franchises et gestion",
+  "pdfTitle": "Assurance deux-roues et voiturette",
+  "pageCount": 10,
+  "displayOrder": 3,
+  "defaultSessionSize": 20,
+  "questions": [
+    {
+      "code": "DR2V-001",
+      "subTheme": "Identification du véhicule et carte grise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Lors de l'identification d'une moto sur la carte grise, quelle distinction sépare une MTL d'une MTT et quel seuil de puissance sert de repère pour le permis et l'expérience ?",
+      "choices": [
+        { "key": "A", "label": "MTL jusqu'à 50 cm³, MTT au-delà de 50 cm³, avec un seuil de 15 kW (20 ch DIN)", "correct": false },
+        { "key": "B", "label": "MTL jusqu'à 125 cm³, MTT au-delà de 125 cm³, avec un seuil de 11 kW (15 ch DIN)", "correct": false },
+        { "key": "C", "label": "MTL jusqu'à 125 cm³ selon puissance, MTT au-delà de 125 cm³, avec un seuil de 35 kW (48 ch DIN)", "correct": true },
+        { "key": "D", "label": "MTL jusqu'à 450 cm³, MTT au-delà de 450 cm³, avec un seuil de 70 kW (95 ch DIN)", "correct": false }
+      ],
+      "explanation": "La catégorie moto légère (MTL) couvre les motos jusqu'à 125 cm³ selon leur puissance, tandis que le genre MTT (MTT1, MTT2 ou MTTE) s'applique au-delà de 125 cm³. Le seuil de 35 kW (48 ch DIN) sert de repère pour le permis et la reconnaissance de l'expérience.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "2R J1 · p. 11–25 et 78 · 2R J2 p. 32 et 35 · V p. 12–15 et 65",
+      "sourceExcerpt": "Moto légère / moto : L3e ou L4e / MTL, MTT1, MTT2 ou MTTE — MTL jusqu'à 125 cm³ selon puissance ; au-delà de 125 cm³, MTT. Seuil de 35 kW (48 ch DIN) pour permis et expérience."
+    },
+    {
+      "code": "DR2V-002",
+      "subTheme": "Identification du véhicule et carte grise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Pour vérifier la puissance réelle en kW d'un deux-roues ou d'une voiturette lors de l'étude du dossier, quelle case de la carte grise devez-vous relever ?",
+      "choices": [
+        { "key": "A", "label": "La case P2, la case P6 correspondant uniquement à la puissance fiscale", "correct": true },
+        { "key": "B", "label": "La case P6, la case P2 indiquant exclusivement la puissance fiscale administrative", "correct": false },
+        { "key": "C", "label": "La case P1, la case P2 étant réservée à la cylindrée exprimée en cm³", "correct": false },
+        { "key": "D", "label": "La case J1, la case P2 servant à identifier la catégorie européenne du véhicule", "correct": false }
+      ],
+      "explanation": "Sur la carte grise, la case P2 indique la puissance réelle en kW à vérifier pour la conformité du véhicule et du permis, alors que la case P6 correspond à la puissance fiscale (P1 indique la cylindrée et J1 le genre).",
+      "trapNote": "Confusion fréquente entre P2 (puissance réelle en kW) et P6 (puissance fiscale) lors de la lecture de la carte grise.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "2R J1 · p. 11–25 et 78 · 2R J2 p. 32 et 35 · V p. 12–15 et 65",
+      "sourceExcerpt": "Relever J (catégorie CE), J1 (genre), P1 (cylindrée), P2 (puissance en kW) et G (masse en ordre de charge). [...] Version et puissance : P6 = puissance fiscale, P2 = puissance réelle à vérifier."
+    },
+    {
+      "code": "DR2V-003",
+      "subTheme": "Identification du véhicule et carte grise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un prospect présente une carte grise de voiturette 4 roues L6e/QM à motorisation diesel de 480 cm³, développant 5,5 kW (case P2) pour une vitesse maximale de 45 km/h. Dans quelle catégorie se situe-t-elle ?",
+      "choices": [
+        { "key": "A", "label": "Voiturette avec permis, car toute cylindrée supérieure à 50 cm³ exclut la catégorie sans permis", "correct": false },
+        { "key": "B", "label": "Voiturette avec permis, car la puissance maximale d'une voiturette légère L6e est plafonnée à 4 kW", "correct": false },
+        { "key": "C", "label": "Véhicule hors champ voiturette, car les quadricycles légers ne peuvent pas dépasser 450 cm³ en diesel", "correct": false },
+        { "key": "D", "label": "Voiturette légère dite sans permis, car le plafond en L6e est de 45 km/h, P2 ≤ 6 kW et ≤ 500 cm³ en diesel", "correct": true }
+      ],
+      "explanation": "Une voiturette légère L6e/QM (4 roues) respecte les seuils de 45 km/h maximum, P2 ≤ 6 kW (contre ≤ 4 kW pour une L2e à 3 roues) et une cylindrée ≤ 500 cm³ en diesel (le plafond de 50 cm³ ne concerne que la motorisation essence).",
+      "trapNote": "Double piège classique : 50 cm³ s'applique à l'essence (500 cm³ en diesel) et le plafond de 4 kW concerne la 3 roues L2e (6 kW en L6e).",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "2R J1 · p. 11–25 et 78 · 2R J2 p. 32 et 35 · V p. 12–15 et 65",
+      "sourceExcerpt": "Voiturette légère dite sans permis : L6e/QM (4 roues) ou L2e/CYCL (3 roues) — 45 km/h au plus ; P2 ≤ 6 kW (L6e) ou ≤ 4 kW (L2e) ; ≤ 50 cm³ essence et ≤ 500 cm³ diesel."
+    },
+    {
+      "code": "DR2V-004",
+      "subTheme": "Identification du véhicule et carte grise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon le support Voiturette, quelles caractéristiques techniques délimitent une voiturette avec permis à 4 roues de catégorie L7e/QM ?",
+      "choices": [
+        { "key": "A", "label": "Vitesse maximale de 45 km/h, masse G ≤ 450 kg et puissance P2 ≤ 6 kW", "correct": false },
+        { "key": "B", "label": "Vitesse maximale de 90 km/h, masse G ≤ 600 kg et puissance P2 ≤ 15 kW", "correct": true },
+        { "key": "C", "label": "Vitesse maximale de 90 km/h, masse G ≤ 1 000 kg et puissance P2 ≤ 35 kW", "correct": false },
+        { "key": "D", "label": "Vitesse maximale de 90 km/h, masse G ≤ 600 kg et aucun plafond de puissance P2", "correct": false }
+      ],
+      "explanation": "La voiturette avec permis à 4 roues (L7e/QM) est plafonnée à 90 km/h au plus selon V, avec une masse en ordre de charge G ≤ 600 kg et une puissance P2 ≤ 15 kW. Les seuils de G ≤ 1 000 kg et l'absence de plafond P2 indiqué concernent la L5e/TM à 3 roues.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "2R J1 · p. 11–25 et 78 · 2R J2 p. 32 et 35 · V p. 12–15 et 65",
+      "sourceExcerpt": "Voiturette avec permis : L7e/QM (4 roues) ou L5e/TM (3 roues) — 90 km/h au plus selon V ; G ≤ 600 kg (L7e) ou 1 000 kg (L5e) ; P2 ≤ 15 kW pour L7e (pas de plafond indiqué pour L5e)."
+    },
+    {
+      "code": "DR2V-005",
+      "subTheme": "Identification du véhicule et carte grise",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels sont les deux cas de débridage prévus par le support Deux-Roues, sous réserve d'intervention professionnelle, de carte grise modifiée et de conformité du permis ?",
+      "choices": [
+        { "key": "A", "label": "Un modèle de référence également disponible en pleine puissance avec ABS", "correct": true },
+        { "key": "B", "label": "Le débridage d'un cyclomoteur L1e de 50 cm³ afin de le classer en moto légère MTL", "correct": false },
+        { "key": "C", "label": "Le passage d'une moto A2 de 35 kW à une version de moins de 70 kW accessible avec le permis A", "correct": true },
+        { "key": "D", "label": "L'augmentation de puissance d'une moto 125 cm³ au-delà de 11 kW pour un titulaire du permis A1", "correct": false }
+      ],
+      "explanation": "Tout bridage ou débridage requiert une intervention professionnelle, le contrôle de la carte grise modifiée et la conformité du permis. Les deux cas de débridage visés sont un modèle de référence aussi disponible en pleine puissance avec ABS, ou le passage d'une moto A2 de 35 kW vers une version de moins de 70 kW accessible avec le permis A.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "2R J1 · p. 11–25 et 78 · 2R J2 p. 32 et 35 · V p. 12–15 et 65",
+      "sourceExcerpt": "Bridage ou débridage : intervention professionnelle requise, contrôle carte grise modifiée et conformité permis. Deux cas de débridage : modèle de référence aussi disponible en pleine puissance avec ABS, ou passage d'une moto A2 de 35 kW à une version de moins de 70 kW accessible avec permis A."
+    },
+    {
+      "code": "DR2V-006",
+      "subTheme": "Identification du véhicule et carte grise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire déjà en portefeuille possède un cyclomoteur non immatriculé, mis en circulation en avril 2004. Quelle règle applique le support J2 ?",
+      "choices": [
+        { "key": "A", "label": "Le dossier est refusé sans dérogation, car aucun deux-roues non immatriculé ne peut être géré", "correct": false },
+        { "key": "B", "label": "Le cyclomoteur est maintenu sans immatriculation indéfiniment s'il a été mis en circulation avant 2011", "correct": false },
+        { "key": "C", "label": "Une attestation du SGD est prévue pour permettre l'immatriculation de ce cyclomoteur déjà en portefeuille", "correct": true },
+        { "key": "D", "label": "Un contrat provisoire de 30 jours est émis, puis le véhicule est garanti même sans immatriculation", "correct": false }
+      ],
+      "explanation": "Seuls les véhicules non homologués voie publique sont refusés sans dérogation. Pour un cyclomoteur déjà en portefeuille, non immatriculé et mis en circulation avant le 1er juillet 2004, J2 prévoit une attestation du SGD afin de permettre l'immatriculation ; tous les autres cas sans immatriculation sont refusés.",
+      "trapNote": "Ne pas confondre le refus absolu des véhicules non homologués voie publique avec la solution spécifique prévue pour un cyclo déjà en portefeuille mis en circulation avant le 1er juillet 2004.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "2R J1 · p. 11–25 et 78 · 2R J2 p. 32 et 35 · V p. 12–15 et 65",
+      "sourceExcerpt": "Véhicule non homologué voie publique refusé sans dérogation. Pour cyclo déjà en portefeuille, non immatriculé et mis en circulation avant le 1er juillet 2004, J2 prévoit attestation du SGD pour permettre l'immatriculation. Autres cas refusés sans immatriculation."
+    },
+    {
+      "code": "DR2V-007",
+      "subTheme": "Identification du véhicule et carte grise",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les véhicules suivants, lesquels peuvent entrer dans le champ du contrat Deux Roues (sous réserve de vérification du genre et de l'habitacle le cas échéant) ?",
+      "choices": [
+        { "key": "A", "label": "Un cyclomoteur à deux roues classé L1e / CL jusqu'à 50 cm³", "correct": true },
+        { "key": "B", "label": "Un tricycle à moteur classé L2e / CL ou L5e / TM", "correct": true },
+        { "key": "C", "label": "Un deux-roues non homologué pour la voie publique destiné à un usage privé", "correct": false },
+        { "key": "D", "label": "Un quadricycle à moteur classé L6e / QM ou L7e / QM", "correct": true }
+      ],
+      "explanation": "Le contrat Deux Roues couvre les cyclomoteurs (L1e/CL) et motos, mais vise aussi les tricycles (L2e/CL, L5e/TM) et quadricycles à moteur (L6e/QM, L7e/QM, T1-T3/TRA) après vérification du genre et de l'habitacle. Un véhicule non homologué voie publique est refusé sans dérogation.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "2R J1 · p. 11–25 et 78 · 2R J2 p. 32 et 35 · V p. 12–15 et 65",
+      "sourceExcerpt": "Cyclomoteur à deux roues : L1e / CL — Jusqu'à 50 cm³. [...] Trois ou quatre roues motorisés : L2e/CL ou L5e/TM (3 roues) ; L6e/QM ou L7e, T1, T2, T3 / QM ou TRA (4 roues). Contrat Deux Roues vise aussi tricycles et quadricycles à moteur. Vérifier genre et habitacle."
+    },
+    {
+      "code": "DR2V-008",
+      "subTheme": "Identification du véhicule et carte grise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le support Voiturette, quels sont les poids à vide de référence d'un quadricycle et à quelle donnée correspond la case G de la carte grise ?",
+      "choices": [
+        { "key": "A", "label": "Poids à vide de référence de 450 kg (personnes) ou 600 kg (marchandises) ; case G = masse en ordre de charge", "correct": true },
+        { "key": "B", "label": "Poids à vide de référence de 600 kg (personnes) ou 1 000 kg (marchandises) ; case G = poids à vide sec", "correct": false },
+        { "key": "C", "label": "Poids à vide de référence de 450 kg (marchandises) ou 600 kg (personnes) ; case G = poids total en charge", "correct": false },
+        { "key": "D", "label": "Poids à vide de référence de 350 kg (personnes) ou 500 kg (marchandises) ; case G = charge utile maximale", "correct": false }
+      ],
+      "explanation": "Le support Voiturette distingue le poids à vide de référence d'un quadricycle (450 kg pour le transport de personnes ou 600 kg pour le transport de marchandises) de la case G de la carte grise, qui correspond à la masse en ordre de charge.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "2R J1 · p. 11–25 et 78 · 2R J2 p. 32 et 35 · V p. 12–15 et 65",
+      "sourceExcerpt": "Poids à vide de référence quadricycle (V) : 450 kg personnes ou 600 kg marchandises. Case G = masse en ordre de charge."
+    },
+    {
+      "code": "DR2V-009",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un jeune de 15 ans titulaire du permis AM comportant le code 108 demande à assurer et conduire une voiturette légère L6e à 4 roues. Quelle est l'analyse exacte ?",
+      "choices": [
+        { "key": "A", "label": "Il est habilité dès 14 ans, car le permis AM ouvre sans restriction les catégories L1e, L2e et L6e", "correct": false },
+        { "key": "B", "label": "Il est habilité dès 15 ans, le code 108 ne limitant la conduite d'une L6e qu'aux jeunes de 14 ans", "correct": false },
+        { "key": "C", "label": "Il est habilité à condition de justifier d'une formation complémentaire de 7 heures en auto-école", "correct": false },
+        { "key": "D", "label": "Il n'est pas habilité : le code 108 limite la conduite aux cyclos 2 ou 3 roues jusqu'à 16 ans", "correct": true }
+      ],
+      "explanation": "Si le permis AM / BSR est accessible dès 14 ans pour les cyclomoteurs L1e/L2e et les quadricycles légers L6e, la présence du code 108 limite la conduite aux cyclomoteurs 2 ou 3 roues jusqu'à 16 ans ; le quadricycle léger L6e n'est alors permis qu'à partir de 16 ans.",
+      "trapNote": "Le piège porte sur le code 108 : même si l'âge minimal du permis AM et des L6e est de 14 ans, le code 108 repousse l'accès au quadricycle léger à 16 ans.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "AM / BSR (14 ans) : Cyclomoteur L1e ou L2e et quadricycle léger L6e. Code 108 limite aux cyclos 2 ou 3 roues jusqu'à 16 ans (quadricycle léger permis dès 16 ans)."
+    },
+    {
+      "code": "DR2V-010",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un jeune conducteur de 16 ans vient d'obtenir le permis A1. Quelles limites techniques s'appliquent à la moto qu'il souhaite assurer ?",
+      "choices": [
+        { "key": "A", "label": "Cylindrée ≤ 125 cm³, puissance ≤ 15 kW et rapport puissance/poids ≤ 0,2 kW/kg", "correct": false },
+        { "key": "B", "label": "Cylindrée ≤ 125 cm³, puissance ≤ 11 kW et rapport puissance/poids ≤ 0,1 kW/kg", "correct": true },
+        { "key": "C", "label": "Cylindrée ≤ 50 cm³, puissance ≤ 6 kW et rapport puissance/poids ≤ 0,1 kW/kg", "correct": false },
+        { "key": "D", "label": "Cylindrée ≤ 125 cm³, puissance ≤ 35 kW et rapport puissance/poids ≤ 0,2 kW/kg", "correct": false }
+      ],
+      "explanation": "Le permis A1 (dès 16 ans) autorise la conduite d'une moto de cylindrée ≤ 125 cm³, de puissance ≤ 11 kW et dont le rapport puissance/poids n'excède pas 0,1 kW/kg (ainsi qu'un tricycle L5e ≤ 15 kW).",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "A1 (16 ans) : Moto ≤ 125 cm³, ≤ 11 kW, rapport puissance/poids ≤ 0,1 kW/kg. Tricycle L5e ≤ 15 kW."
+    },
+    {
+      "code": "DR2V-011",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un motard âgé de 20 ans, titulaire du permis A2 depuis 2 ans, vient de suivre la formation de 7 h pour accéder au permis A. Peut-il assurer et conduire un tricycle à moteur L5e de 25 kW ?",
+      "choices": [
+        { "key": "A", "label": "Non, car la conduite d'un tricycle L5e de plus de 15 kW requiert un âge d'au moins 21 ans", "correct": true },
+        { "key": "B", "label": "Oui, car le permis A obtenu dès 20 ans donne immédiatement accès à tous les véhicules à 2 et 3 roues", "correct": false },
+        { "key": "C", "label": "Non, car les tricycles L5e de plus de 15 kW ne peuvent jamais être conduits avec un permis A", "correct": false },
+        { "key": "D", "label": "Oui, à condition que le rapport puissance/poids du tricycle reste inférieur ou égal à 0,2 kW/kg", "correct": false }
+      ],
+      "explanation": "Si le permis A (accessible dès 20 ans selon le tableau après 2 ans de A2 + formation de 7 h) ouvre l'accès à toutes les motos, la conduite d'un tricycle L5e d'une puissance supérieure à 15 kW impose un âge minimum d'au moins 21 ans.",
+      "trapNote": "Piège subtil d'âge : le permis A s'obtient dès 20 ans (après 2 ans de A2 + 7 h), mais le tricycle L5e > 15 kW impose 21 ans minimum.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "A (20 ans selon tableau) : A2 depuis 2 ans + formation de 7 h. Toutes les motos. Pour tricycle L5e > 15 kW, âge d'au moins 21 ans."
+    },
+    {
+      "code": "DR2V-012",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle date charnière conditionne l'accès à un quadricycle lourd L7e avec un permis A1 ou A, ainsi que l'accès à un tricycle L5e ≤ 15 kW avec un permis B1 ?",
+      "choices": [
+        { "key": "A", "label": "Un titre obtenu avant le 1er mars 1980", "correct": false },
+        { "key": "B", "label": "Un titre obtenu avant le 1er juillet 2004", "correct": false },
+        { "key": "C", "label": "Un titre obtenu avant le 19 janvier 2013", "correct": true },
+        { "key": "D", "label": "Un titre obtenu avant le 1er janvier 1988", "correct": false }
+      ],
+      "explanation": "Selon le tableau des permis, le permis A1 et le permis A n'ouvrent l'accès au quadricycle lourd L7e que si le titre a été obtenu avant le 19 janvier 2013. La même antériorité au 19 janvier 2013 s'applique au permis B1 pour un tricycle L5e ≤ 15 kW.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "A1 (16 ans) : [...] Quadricycle lourd L7e si titre avant le 19 janvier 2013. [...] A : [...] L7e si titre antérieur au 19 janvier 2013. B1 (16 ans) : Quadricycle lourd L7e. Tricycle L5e ≤ 15 kW si titre avant le 19 janvier 2013."
+    },
+    {
+      "code": "DR2V-013",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels véhicules et seuils techniques relèvent du permis A2 (accessible dès 18 ans) ?",
+      "choices": [
+        { "key": "A", "label": "Moto ≤ 11 kW, rapport puissance/poids ≤ 0,1 kW/kg et tricycle L5e ≤ 15 kW", "correct": false },
+        { "key": "B", "label": "Toutes les motos sans limite de puissance et tricycle L5e ≤ 15 kW", "correct": false },
+        { "key": "C", "label": "Moto ≤ 35 kW, rapport puissance/poids ≤ 0,2 kW/kg et quadricycle lourd L7e", "correct": false },
+        { "key": "D", "label": "Moto ≤ 35 kW, rapport puissance/poids ≤ 0,2 kW/kg et tricycle L5e ≤ 15 kW", "correct": true }
+      ],
+      "explanation": "Accessible dès 18 ans, le permis A2 autorise les motos d'une puissance ≤ 35 kW dont le rapport puissance/poids est ≤ 0,2 kW/kg, ainsi que les tricycles L5e ≤ 15 kW.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "A2 (18 ans) : Moto ≤ 35 kW, rapport puissance/poids ≤ 0,2 kW/kg. Tricycle L5e ≤ 15 kW."
+    },
+    {
+      "code": "DR2V-014",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un sociétaire détient le permis B depuis plus de 2 ans et souhaite assurer une moto 125 cm³ (MTL). Quelles situations ou justificatifs permettent de valider son habilitation ?",
+      "choices": [
+        { "key": "A", "label": "Un permis B obtenu avant le 1er mars 1980", "correct": true },
+        { "key": "B", "label": "Un relevé d'informations couvrant la conduite d'une MTL ou d'un L5e entre 2006 et 2010", "correct": true },
+        { "key": "C", "label": "Une attestation de formation de 3 h effectuée avant 2011 ou de 7 h effectuée depuis 2011", "correct": true },
+        { "key": "D", "label": "Un permis AM / BSR obtenu avant le 19 janvier 2013", "correct": false }
+      ],
+      "explanation": "Avec un permis B de plus de 2 ans, l'accès à une moto 125 cm³ est validé par l'un des cas suivants : permis B obtenu avant le 1er mars 1980, relevé d'informations attestant la conduite d'une MTL ou d'un L5e entre 2006 et 2010, formation de 3 h avant 2011 ou formation de 7 h depuis 2011.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "Permis B > 2 ans -> justificatifs/cas : B obtenu avant le 1er mars 1980, RI couvrant conduite MTL ou L5e entre 2006 et 2010, formation 3 h avant 2011 ou formation 7 h depuis 2011."
+    },
+    {
+      "code": "DR2V-015",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur âgé de 18 ans est titulaire du permis B depuis 14 mois et présente une attestation de formation de 7 heures pour assurer un scooter 125 cm³. Est-il habilité ?",
+      "choices": [
+        { "key": "A", "label": "Oui, car la formation de 7 heures dispense de la condition d'ancienneté de 2 ans de permis B", "correct": false },
+        { "key": "B", "label": "Non, car avec un permis B de moins de 2 ans le permis A1 est exigé (et le tableau indique 19 ans)", "correct": true },
+        { "key": "C", "label": "Oui, à condition que le véhicule ait une puissance inférieure ou égale à 11 kW", "correct": false },
+        { "key": "D", "label": "Non, il doit uniquement présenter un relevé d'informations auto de plus de 12 mois", "correct": false }
+      ],
+      "explanation": "Lorsque le permis B a moins de 2 ans d'ancienneté, la formation de 7 heures ne suffit pas : il faut détenir le permis A1. De plus, le tableau indique 19 ans pour accéder à une 125 cm³ sur la base du permis B.",
+      "trapNote": "Piège classique : la formation de 7 heures ne remplace jamais les 2 ans d'ancienneté du permis B pour conduire une 125 cm³.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "B (17 ans selon J1) : [...] Accès certains tricycles L5e et 125 cm³ sous conditions (tableau indique 19 ans pour une 125 cm³). Permis B et moto 125 cm³ : Permis B < 2 ans -> faut le A1."
+    },
+    {
+      "code": "DR2V-016",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une personne née en 1985, ne détenant aucun permis de conduire, souhaite assurer une voiturette légère L6e. Doit-elle fournir un permis AM / BSR ?",
+      "choices": [
+        { "key": "A", "label": "Non, l'exigence du permis AM/BSR ne concerne que les personnes nées après le 1er janvier 1988", "correct": true },
+        { "key": "B", "label": "Oui, toute personne née après le 1er mars 1980 doit détenir le permis AM ou le BSR", "correct": false },
+        { "key": "C", "label": "Oui, le permis AM est obligatoire sans condition d'année de naissance pour tout quadricycle L6e", "correct": false },
+        { "key": "D", "label": "Non, car la mention « sans permis » signifie qu'aucun conducteur n'a besoin de titre pour un L6e", "correct": false }
+      ],
+      "explanation": "La mention « sans permis » désigne une catégorie de véhicule et non une dispense générale de titre : pour une voiturette légère L2e ou L6e, le permis AM/BSR (ou équivalent européen) est exigé pour les personnes nées après le 1er janvier 1988. Une personne née en 1985 n'y est donc pas soumise.",
+      "trapNote": "Ne pas confondre la date du 1er janvier 1988 (exigence AM/BSR pour voiturette légère) avec celle du 1er mars 1980 (permis B pour 125 cm³).",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "La mention « sans permis » désigne une catégorie de véhicule. [...] Voiturette légère L2e ou L6e : 14 ans minimum ; exige AM/BSR ou équivalent européen pour personnes nées après le 1er janvier 1988, sous réserve du code 108."
+    },
+    {
+      "code": "DR2V-017",
+      "subTheme": "Habilitation du conducteur et permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon le support J1, à partir de quel âge le permis B est-il accessible et quels véhicules parmi les voiturettes et tricycles permet-il de conduire ?",
+      "choices": [
+        { "key": "A", "label": "Dès 18 ans ; uniquement les voiturettes légères L6e et les motos jusqu'à 125 cm³", "correct": false },
+        { "key": "B", "label": "Dès 16 ans ; les quadricycles lourds L7e et tous les tricycles L5e sans condition", "correct": false },
+        { "key": "C", "label": "Dès 17 ans selon J1 ; les quadricycles lourds L7e ainsi que certains tricycles L5e et les 125 cm³ sous conditions", "correct": true },
+        { "key": "D", "label": "Dès 17 ans selon J1 ; les quadricycles lourds L7e uniquement si le titre est antérieur au 19 janvier 2013", "correct": false }
+      ],
+      "explanation": "Le support J1 indique un accès au permis B dès 17 ans. Il permet de conduire un quadricycle lourd L7e, ainsi que certains tricycles L5e et des 125 cm³ sous conditions (le tableau mentionnant 19 ans pour une 125 cm³).",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "2R J1 · p. 12–16 et 30–35 · 2R J2 p. 30–31 · V p. 12–18 et 21",
+      "sourceExcerpt": "B (17 ans selon J1) : Quadricycle lourd L7e. Accès certains tricycles L5e et 125 cm³ sous conditions (tableau indique 19 ans pour une 125 cm³)."
+    },
+    {
+      "code": "DR2V-018",
+      "subTheme": "Sélection du risque, usages et niveaux de décision",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire souhaite déclarer sa fille majeure comme « conductrice occasionnelle » sur son contrat Deux Roues ou Voiturette. Quelle règle devez-vous lui rappeler ?",
+      "choices": [
+        { "key": "A", "label": "La déclaration d'un conducteur occasionnel est possible uniquement sur le contrat Voiturette", "correct": false },
+        { "key": "B", "label": "Un conducteur occasionnel peut être déclaré s'il a moins de 25 ans et un permis depuis 2 ans", "correct": false },
+        { "key": "C", "label": "Seul le conjoint ou concubin peut être inscrit en tant que conducteur occasionnel déclaré", "correct": false },
+        { "key": "D", "label": "Les deux contrats ne prévoient pas de conducteur occasionnel déclaré ; le prêt relève de clauses particulières", "correct": true }
+      ],
+      "explanation": "Seul le conducteur principal (personne conduisant régulièrement : sociétaire, conjoint/concubin ou enfant à charge) est désigné. Ni le contrat Deux Roues ni le contrat Voiturette ne prévoient de conducteur occasionnel déclaré ; la conduite par un tiers relève des clauses de prêt.",
+      "trapNote": "Différence importante avec l'assurance automobile : il n'existe pas de statut de conducteur occasionnel déclaré en Deux Roues et Voiturette.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "2R J1 · p. 29–30 et 45 · 2R J2 p. 29–32, 46–49 et 60 · V p. 18–29",
+      "sourceExcerpt": "Conducteur principal : personne conduisant régulièrement (sociétaire, conjoint/concubin ou enfant à charge). Les deux contrats ne prévoient pas de conducteur occasionnel déclaré. Le prêt relève de clauses particulières."
+    },
+    {
+      "code": "DR2V-019",
+      "subTheme": "Sélection du risque, usages et niveaux de décision",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Lors de l'étude d'un risque Deux-Roues ou Voiturette, quelles questions relatives au permis et aux antécédents d'assurance doivent être posées systématiquement ?",
+      "choices": [
+        { "key": "A", "label": "L'existence d'une invalidation, annulation ou suspension du permis au cours des 5 dernières années", "correct": true },
+        { "key": "B", "label": "L'existence d'une suspension de permis survenue uniquement dans les 24 derniers mois", "correct": false },
+        { "key": "C", "label": "L'existence d'une résiliation à l'initiative du sociétaire au cours des 3 dernières années", "correct": false },
+        { "key": "D", "label": "L'existence d'une résiliation par un assureur", "correct": true }
+      ],
+      "explanation": "Le conseiller doit systématiquement interroger le prospect sur toute invalidation, annulation ou suspension du permis au cours des 5 dernières années, ainsi que sur toute résiliation prononcée par un assureur.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "2R J1 · p. 29–30 et 45 · 2R J2 p. 29–32, 46–49 et 60 · V p. 18–29",
+      "sourceExcerpt": "Permis et assurance : Poser systématiquement questions sur invalidation, annulation ou suspension du permis dans les 5 dernières années et résiliation par un assureur."
+    },
+    {
+      "code": "DR2V-020",
+      "subTheme": "Sélection du risque, usages et niveaux de décision",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un travailleur indépendant souhaite assurer une voiturette pour ses déplacements professionnels quotidiens. Quel usage devez-vous retenir selon le support Voiturette ?",
+      "choices": [
+        { "key": "A", "label": "L'usage « privé + déplacements professionnels réguliers », commun au Deux-Roues et à la Voiturette", "correct": false },
+        { "key": "B", "label": "L'usage « Tous déplacements », réservé aux indépendants, les « déplacements pro réguliers » leur étant exclus", "correct": true },
+        { "key": "C", "label": "L'usage « privé + trajet domicile-travail + déplacements pro ponctuels », seul compatible avec un indépendant", "correct": false },
+        { "key": "D", "label": "Aucun usage n'est possible : les travailleurs indépendants sont exclus du contrat Voiturette", "correct": false }
+      ],
+      "explanation": "Si la Voiturette reprend les mêmes usages que le Deux-Roues, elle ajoute un usage spécifique « Tous déplacements » réservé aux indépendants ; à l'inverse, l'usage « déplacements professionnels réguliers » est exclu pour les indépendants selon le support V.",
+      "trapNote": "Piège sur l'intitulé d'usage : pour un indépendant en voiturette, ne pas choisir « déplacements professionnels réguliers » (exclu), mais « Tous déplacements ».",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "2R J1 · p. 29–30 et 45 · 2R J2 p. 29–32, 46–49 et 60 · V p. 18–29",
+      "sourceExcerpt": "Usage Voiturette : Même éventail, plus « Tous déplacements » réservé aux indépendants. L'usage « déplacements professionnels réguliers » est exclu pour les indépendants selon V."
+    },
+    {
+      "code": "DR2V-021",
+      "subTheme": "Sélection du risque, usages et niveaux de décision",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un prospect demande un devis pour assurer un scooter afin d'exercer une activité de livraison rapide et de messagerie. Quelle est la règle de souscription ?",
+      "choices": [
+        { "key": "A", "label": "Acceptation avec l'usage « déplacements professionnels réguliers » après accord niveau B", "correct": false },
+        { "key": "B", "label": "Acceptation uniquement en formule Protectrice pour les véhicules de plus de 50 cm³", "correct": false },
+        { "key": "C", "label": "Refus du risque, la livraison rapide, la messagerie et l'activité de coursier/livreur étant refusées en 2R et V", "correct": true },
+        { "key": "D", "label": "Acceptation en Voiturette avec l'usage « Tous déplacements », mais refus en Deux-Roues", "correct": false }
+      ],
+      "explanation": "Au titre de l'usage intensif, la livraison rapide, la messagerie et l'activité de coursier/livreur font l'objet d'un refus aussi bien en Deux-Roues qu'en Voiturette.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "2R J1 · p. 29–30 et 45 · 2R J2 p. 29–32, 46–49 et 60 · V p. 18–29",
+      "sourceExcerpt": "Usage intensif : Refus livraison rapide, messagerie, coursier/livreur (2R et V)."
+    },
+    {
+      "code": "DR2V-022",
+      "subTheme": "Sélection du risque, usages et niveaux de décision",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire demande l'ajout d'une voiturette. Lui-même n'a déclaré aucun sinistre, mais son conjoint a eu 1 sinistre responsable en automobile il y a 18 mois. Quelle est la règle de validation conseiller selon le support V ?",
+      "choices": [
+        { "key": "A", "label": "Refus, car la règle impose 0 sinistre responsable sur 24 mois en 2R ou 4R, tous conducteurs comptés", "correct": true },
+        { "key": "B", "label": "Validation possible par le conseiller, car seul l'historique du conducteur principal de la voiturette compte", "correct": false },
+        { "key": "C", "label": "Validation possible par le conseiller, car les sinistres survenus en quatre-roues ne sont pas retenus", "correct": false },
+        { "key": "D", "label": "Validation possible, le refus ne s'appliquant qu'à partir de 2 sinistres responsables sur 24 mois", "correct": false }
+      ],
+      "explanation": "Sur un ajout ou un remplacement en Voiturette, la validation par le conseiller exige 0 sinistre responsable au cours des 24 derniers mois en deux-roues ou quatre-roues ; dès 1 sinistre responsable, tous conducteurs confondus, c'est un refus.",
+      "trapNote": "Trois cumuls à ne pas manquer : seuil dès 1 sinistre responsable sur 24 mois, périmètre 2R ET 4R, et prise en compte de tous les conducteurs.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "2R J1 · p. 29–30 et 45 · 2R J2 p. 29–32, 46–49 et 60 · V p. 18–29",
+      "sourceExcerpt": "Sinistralité Voiturette (V) : Sur ajout ou remplacement, 0 sinistre responsable sur 24 mois en 2R ou 4R pour validation conseiller ; dès 1 -> refus (tous conducteurs comptés)."
+    },
+    {
+      "code": "DR2V-023",
+      "subTheme": "Sélection du risque, usages et niveaux de décision",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance Voiturette, à partir de quel nombre de sinistres bris de glace sur les 24 derniers mois la garantie bris de glace est-elle refusée pour un nouveau contrat (remplacement inclus) ?",
+      "choices": [
+        { "key": "A", "label": "À partir de 2 bris de glace sur 24 mois", "correct": false },
+        { "key": "B", "label": "À partir de 3 bris de glace sur 24 mois", "correct": false },
+        { "key": "C", "label": "À partir de 5 bris de glace sur 36 mois", "correct": false },
+        { "key": "D", "label": "À partir de 4 bris de glace sur 24 mois", "correct": true }
+      ],
+      "explanation": "Selon le support Voiturette, à partir de 4 bris de glace sur les 24 derniers mois, la garantie bris de glace est refusée pour tout nouveau contrat, y compris lors d'un remplacement de véhicule.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "2R J1 · p. 29–30 et 45 · 2R J2 p. 29–32, 46–49 et 60 · V p. 18–29",
+      "sourceExcerpt": "À partir de 4 bris de glace sur 24 mois, garantie bris de glace refusée pour nouveau contrat, remplacement inclus."
+    },
+    {
+      "code": "DR2V-024",
+      "subTheme": "Sélection du risque, usages et niveaux de décision",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur subit une suspension de son permis B pour conduite sous l'emprise de stupéfiants, sans interdiction judiciaire de conduire tout VTM. Peut-il assurer une voiturette légère L6e ou un cyclomoteur à la Macif ?",
+      "choices": [
+        { "key": "A", "label": "Oui, car en l'absence d'interdiction judiciaire de conduire tout VTM, l'assurance d'un L6e est acceptée", "correct": false },
+        { "key": "B", "label": "Non, la règle Macif impose le refus (cyclo ou voiturette) si le permis est annulé ou suspendu pour alcool ou stupéfiants", "correct": true },
+        { "key": "C", "label": "Oui en voiturette L6e uniquement, le refus Macif ne concernant que les cyclomoteurs à deux roues", "correct": false },
+        { "key": "D", "label": "Oui en formule Économique seule, sous réserve d'une validation par le manager Réseau commercial", "correct": false }
+      ],
+      "explanation": "Il faut distinguer le droit légal de conduire et la décision d'assurance Macif : même si une privation de permis peut laisser le droit de conduire un L2e ou un L6e en l'absence d'interdiction judiciaire de tout VTM, la règle Macif impose le refus (cyclomoteur ou voiturette) en cas d'annulation ou de suspension du permis pour alcool ou stupéfiants.",
+      "trapNote": "Piège classique « droit de conduire vs règle Macif » : pouvoir légalement conduire une voiturette sans permis n'entraîne pas l'acceptation du risque par la Macif en cas d'alcool ou de stupéfiants.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "2R J1 · p. 29–30 et 45 · 2R J2 p. 29–32, 46–49 et 60 · V p. 18–29",
+      "sourceExcerpt": "Pour L2e ou L6e, privation du permis peut laisser le droit de conduire sauf interdiction judiciaire de conduire tout VTM. Règle Macif distincte (cyclo ou voiturette) : refus si permis annulé ou suspendu pour alcool ou stupéfiants."
+    },
+    {
+      "code": "DR2V-025",
+      "subTheme": "Sélection du risque, usages et niveaux de décision",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'échelle des niveaux de décision J2 (A, B, C, D), quelle correspondance entre niveau et décideur est exacte ?",
+      "choices": [
+        { "key": "A", "label": "Niveau B : manager SGD Production ; Niveau C : manager Réseau commercial", "correct": false },
+        { "key": "B", "label": "Niveau A : manager Réseau commercial ; Niveau D : refus définitif sans aucune exception", "correct": false },
+        { "key": "C", "label": "Niveau A : conseiller/gestionnaire ; Niveau D : validation déléguée au manager Réseau commercial", "correct": false },
+        { "key": "D", "label": "Niveau C : manager SGD Production ; Niveau D : refus sauf exception managers SGD Production ou Assistance technique", "correct": true }
+      ],
+      "explanation": "Les niveaux J2 sont : A (alerte conseiller/gestionnaire), B (manager Réseau commercial), C (manager SGD Production) et D (refus sauf exception accordée par les managers SGD Production ou Assistance technique).",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "2R J1 · p. 29–30 et 45 · 2R J2 p. 29–32, 46–49 et 60 · V p. 18–29",
+      "sourceExcerpt": "Niveaux J2 : A (alerte conseiller/gestionnaire), B (manager Réseau commercial), C (manager SGD Production), D (refus sauf exception managers SGD Production ou Assistance technique)."
+    },
+    {
+      "code": "DR2V-026",
+      "subTheme": "Antécédents, bonus (CRM) et noviciat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel rôle distinct jouent le CRM et le noviciat dans la tarification d'un deux-roues ?",
+      "choices": [
+        { "key": "A", "label": "Le CRM intervient sur le tarif, tandis que le noviciat traduit l'expérience reconnue", "correct": true },
+        { "key": "B", "label": "Le noviciat intervient uniquement sur le tarif, tandis que le CRM mesure l'expérience en cylindrée", "correct": false },
+        { "key": "C", "label": "Le CRM s'applique uniquement aux voiturettes sans permis et le noviciat aux motos > 125 cm³", "correct": false },
+        { "key": "D", "label": "Le CRM et le noviciat sont identiques : toute reprise du CRM supprime automatiquement le noviciat", "correct": false }
+      ],
+      "explanation": "Les deux mécanismes sont distincts : le CRM intervient sur le tarif, tandis que le noviciat traduit l'expérience reconnue dans la catégorie du véhicule assuré.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "2R J1 · p. 36–40 et 78 · 2R J2 p. 46 et 58 · V p. 31–33",
+      "sourceExcerpt": "CRM intervient sur le tarif ; noviciat traduit l'expérience reconnue."
+    },
+    {
+      "code": "DR2V-027",
+      "subTheme": "Antécédents, bonus (CRM) et noviciat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un sociétaire sans antécédent deux-roues souhaite assurer sa première moto alors qu'il dispose d'un bon CRM et d'une réduction spéciale sur son contrat quatre-roues. Que prévoit le support J1 ?",
+      "choices": [
+        { "key": "A", "label": "Seul le CRM quatre-roues est repris ; la réduction spéciale n'est jamais transférée au deux-roues", "correct": false },
+        { "key": "B", "label": "La reprise du CRM et de la réduction spéciale acquis en quatre-roues est prévue pour la même personne, y compris au sein d'un couple", "correct": true },
+        { "key": "C", "label": "Le contrat deux-roues démarre obligatoirement à un CRM de 1,00 en l'absence d'antécédent deux-roues", "correct": false },
+        { "key": "D", "label": "La reprise du CRM quatre-roues est réservée aux motos de cylindrée inférieure ou égale à 125 cm³", "correct": false }
+      ],
+      "explanation": "En l'absence d'antécédent deux-roues, le support J1 prévoit la reprise du CRM ainsi que de la réduction spéciale acquis en quatre-roues, pour la même personne (y compris au sein d'un couple).",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "2R J1 · p. 36–40 et 78 · 2R J2 p. 46 et 58 · V p. 31–33",
+      "sourceExcerpt": "Reprise du coefficient : Sans antécédent deux-roues, J1 prévoit la reprise du CRM et de la réduction spéciale acquis en quatre-roues (pour la même personne, y compris au sein d'un couple)."
+    },
+    {
+      "code": "DR2V-028",
+      "subTheme": "Antécédents, bonus (CRM) et noviciat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur dispose uniquement d'une expérience personnelle (CP) en automobile (VP/FG) et n'a jamais assuré de deux-roues. Il achète une moto de 500 cm³ bridée à 35 kW. Son expérience auto est-elle reconnue dans la grille de noviciat ?",
+      "choices": [
+        { "key": "A", "label": "Oui, car la moto reste dans la limite des 35 kW du permis A2", "correct": false },
+        { "key": "B", "label": "Oui, car la reprise du CRM quatre-roues entraîne systématiquement la reconnaissance d'expérience", "correct": false },
+        { "key": "C", "label": "Oui, à condition qu'il ait au moins 2 ans d'expérience comme conducteur principal en VP/FG", "correct": false },
+        { "key": "D", "label": "Non, l'expérience Auto VP/FG n'est reconnue au titre du noviciat que pour une moto ≤ 125 cm³", "correct": true }
+      ],
+      "explanation": "Selon la grille de noviciat, l'expérience personnelle en Auto VP/FG est reconnue uniquement pour un nouveau risque Moto ≤ 125 cm³. Pour une Moto > 125 cm³ ≤ 35 kW (comme pour une > 35 kW), l'expérience Auto VP/FG n'est pas reconnue (Non).",
+      "trapNote": "Ne pas confondre reprise du CRM quatre-roues (possible sur le tarif) et reconnaissance de l'expérience Auto VP/FG au titre du noviciat (limitée aux motos ≤ 125 cm³).",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "2R J1 · p. 36–40 et 78 · 2R J2 p. 46 et 58 · V p. 31–33",
+      "sourceExcerpt": "Nouveau risque Moto ≤ 125 cm³ : reconnu si Auto VP/FG (Oui) [...] Nouveau risque Moto > 125 cm³ ≤ 35 kW : Auto VP/FG (Non), Moto ≤ 125 (Oui), Moto > 125 ≤ 35 kW (Oui), Moto > 125 > 35 kW (Oui)."
+    },
+    {
+      "code": "DR2V-029",
+      "subTheme": "Antécédents, bonus (CRM) et noviciat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une conductrice a assuré pendant 4 ans une moto de 125 cm³ en tant que conductrice principale. Elle passe le permis A et souhaite assurer une moto de 750 cm³ développant 55 kW (> 35 kW). Son expérience en 125 cm³ est-elle reconnue pour le noviciat ?",
+      "choices": [
+        { "key": "A", "label": "Oui, car toute expérience personnelle en deux-roues (CP ou COD) est reconnue quelle que soit la puissance", "correct": false },
+        { "key": "B", "label": "Oui, dès lors qu'elle a assuré sa 125 cm³ pendant plus de 2 ans sans sinistre responsable", "correct": false },
+        { "key": "C", "label": "Non, pour une moto > 125 cm³ et > 35 kW, l'expérience en moto ≤ 125 cm³ n'est pas reconnue", "correct": true },
+        { "key": "D", "label": "Non, seule une expérience antérieure sur une moto déjà supérieure à 35 kW est reconnue", "correct": false }
+      ],
+      "explanation": "Pour un nouveau risque Moto > 125 cm³ > 35 kW, la grille de noviciat refuse l'expérience Auto VP/FG (Non) et l'expérience Moto ≤ 125 cm³ (Non). En revanche, une expérience en Moto > 125 ≤ 35 kW (Oui) ou > 125 > 35 kW (Oui) est bien reconnue.",
+      "trapNote": "Double piège sur la ligne > 125 cm³ > 35 kW : la 125 cm³ ne suffit pas (Non), mais une moto > 125 ≤ 35 kW suffit bien (Oui).",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "2R J1 · p. 36–40 et 78 · 2R J2 p. 46 et 58 · V p. 31–33",
+      "sourceExcerpt": "Nouveau risque Moto > 125 cm³ > 35 kW : Auto VP/FG (Non), Moto ≤ 125 (Non), Moto > 125 ≤ 35 kW (Oui), Moto > 125 > 35 kW (Oui)."
+    },
+    {
+      "code": "DR2V-030",
+      "subTheme": "Antécédents, bonus (CRM) et noviciat",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour quels nouveaux risques moto une expérience personnelle antérieure (CP ou COD) en moto ≤ 125 cm³ est-elle reconnue dans la grille de noviciat ?",
+      "choices": [
+        { "key": "A", "label": "Nouveau risque Moto ≤ 125 cm³", "correct": true },
+        { "key": "B", "label": "Nouveau risque Moto > 125 cm³ et ≤ 35 kW", "correct": true },
+        { "key": "C", "label": "Nouveau risque Moto > 125 cm³ et > 35 kW", "correct": false },
+        { "key": "D", "label": "Nouveau risque Voiturette sans permis L6e", "correct": false }
+      ],
+      "explanation": "Dans la grille de noviciat, une expérience personnelle en moto ≤ 125 cm³ (CP ou COD) est reconnue pour assurer une moto ≤ 125 cm³ ou une moto > 125 cm³ ≤ 35 kW, mais pas pour une moto > 35 kW. Quant à la voiturette sans permis, elle ne comporte ni CRM ni noviciat.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "2R J1 · p. 36–40 et 78 · 2R J2 p. 46 et 58 · V p. 31–33",
+      "sourceExcerpt": "Nouveau risque Moto ≤ 125 cm³ : [...] Moto ≤ 125 (Oui) [...] Nouveau risque Moto > 125 cm³ ≤ 35 kW : [...] Moto ≤ 125 (Oui) [...] Nouveau risque Moto > 125 cm³ > 35 kW : [...] Moto ≤ 125 (Non)."
+    },
+    {
+      "code": "DR2V-031",
+      "subTheme": "Antécédents, bonus (CRM) et noviciat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle règle de transférabilité s'applique aux antécédents personnels pour une voiturette avec permis (ou un tricycle avec habitacle) ?",
+      "choices": [
+        { "key": "A", "label": "Les antécédents personnels acquis en 4R ou 2R sont transférables à la voiturette/tricycle avec habitacle, et réciproquement", "correct": true },
+        { "key": "B", "label": "Seuls les antécédents acquis en quatre-roues sont transférables, sans réciprocité vers le deux-roues", "correct": false },
+        { "key": "C", "label": "Les antécédents acquis en voiturette avec permis ne sont jamais transférables vers un contrat automobile", "correct": false },
+        { "key": "D", "label": "Seuls les antécédents acquis en deux-roues > 125 cm³ peuvent être repris sur une voiturette avec permis", "correct": false }
+      ],
+      "explanation": "Pour une voiturette avec permis (ou un tricycle avec habitacle), les antécédents personnels acquis en quatre-roues ou en deux-roues sont transférables, et cette transférabilité fonctionne de manière réciproque.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "2R J1 · p. 36–40 et 78 · 2R J2 p. 46 et 58 · V p. 31–33",
+      "sourceExcerpt": "Voiturette avec permis : antécédents personnels acquis en 4R ou 2R transférables à la voiturette/tricycle avec habitacle, et réciproquement."
+    },
+    {
+      "code": "DR2V-032",
+      "subTheme": "Antécédents, bonus (CRM) et noviciat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire bénéficiant d'un bonus 0,50 sur sa voiture souhaite assurer une voiturette légère dite « sans permis » (L6e) et demande la reprise de son bonus. Que lui répondez-vous ?",
+      "choices": [
+        { "key": "A", "label": "Son CRM 0,50 est repris, mais un noviciat s'applique pendant les 2 premières années", "correct": false },
+        { "key": "B", "label": "Il n'y a ni CRM ni noviciat sur une voiturette sans permis", "correct": true },
+        { "key": "C", "label": "Le CRM 0,50 et la réduction spéciale sont repris exactement comme pour une voiturette avec permis", "correct": false },
+        { "key": "D", "label": "Le contrat démarre à un CRM de 1,00 sans reprise possible du bonus quatre-roues", "correct": false }
+      ],
+      "explanation": "Contrairement à la voiturette avec permis (pour laquelle les antécédents 4R/2R sont transférables), la voiturette sans permis se caractérise par l'absence de CRM et de noviciat.",
+      "trapNote": "Ne pas confondre voiturette avec permis (transférabilité des antécédents) et voiturette sans permis (absence totale de CRM et de noviciat).",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "2R J1 · p. 36–40 et 78 · 2R J2 p. 46 et 58 · V p. 31–33",
+      "sourceExcerpt": "Voiturette sans permis : absence de CRM et de noviciat."
+    },
+    {
+      "code": "DR2V-033",
+      "subTheme": "Formules, garanties de base et ancienne offre Host",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle est la seule garantie légalement obligatoire en assurance deux-roues et voiturette, et quel périmètre précis le support rappelle-t-il pour la voiturette ?",
+      "choices": [
+        { "key": "A", "label": "La Défense-Recours, qui couvre uniquement les dommages matériels causés aux tiers", "correct": false },
+        { "key": "B", "label": "La Protection corporelle du conducteur (MPA), qui couvre le conducteur et ses passagers", "correct": false },
+        { "key": "C", "label": "La Responsabilité Civile (RC), qui couvre les dommages aux tiers, dont les passagers en voiturette", "correct": true },
+        { "key": "D", "label": "La Responsabilité Civile (RC), qui couvre les dommages aux tiers à l'exclusion des passagers en voiturette", "correct": false }
+      ],
+      "explanation": "La Responsabilité Civile (RC) est la seule garantie obligatoire ; elle couvre les dommages causés aux tiers, y compris les passagers en voiturette.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "2R J1 · p. 51–58 et 66–74 · 2R J2 p. 12–16 · V p. 37–49 et 51–52",
+      "sourceExcerpt": "Seule garantie obligatoire : RC (couvre dommages aux tiers, dont passagers en voiturette)."
+    },
+    {
+      "code": "DR2V-034",
+      "subTheme": "Formules, garanties de base et ancienne offre Host",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles garanties ou prises en charge sont incluses dès la formule Élargie en Deux-Roues (en complément de la formule Économique) ?",
+      "choices": [
+        { "key": "A", "label": "Vol, bris d'optiques de phare, incendie, explosion, attentats, tempête, grêle, CatNat et événements climatiques", "correct": true },
+        { "key": "B", "label": "Les frais de remorquage/annexes et l'insolvabilité du tiers responsable", "correct": true },
+        { "key": "C", "label": "Les dommages au véhicule y compris les actes de vandalisme", "correct": false },
+        { "key": "D", "label": "La possibilité de souscrire les options accessoires et équipement du motard en nouvelle offre", "correct": true }
+      ],
+      "explanation": "En Deux-Roues, la formule Élargie ajoute Vol, bris d'optiques de phare, incendie, explosion, attentats, tempête, grêle, CatNat et événements climatiques, les frais de remorquage/annexes et l'insolvabilité du tiers responsable, ainsi que l'accès aux options accessoires et équipement du motard en nouvelle offre. Les dommages au véhicule et le vandalisme relèvent de la formule Protectrice.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "2R J1 · p. 51–58 et 66–74 · 2R J2 p. 12–16 · V p. 37–49 et 51–52",
+      "sourceExcerpt": "Élargie : 2R (+ Vol, bris d'optiques de phare, incendie, explosion, attentats, tempête, grêle, CatNat, événements climatiques ; options accessoires et équipement du motard en nouvelle offre ; frais remorquage/annexes et insolvabilité tiers responsable dès Élargie)."
+    },
+    {
+      "code": "DR2V-035",
+      "subTheme": "Formules, garanties de base et ancienne offre Host",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire souscrit une formule Élargie pour sa voiturette et souhaite y ajouter l'option panne 0 km et l'option véhicule de prêt, comme sur son contrat deux-roues. Est-ce possible ?",
+      "choices": [
+        { "key": "A", "label": "Non, le contrat Voiturette ne comporte aucune option sur les trois formules", "correct": true },
+        { "key": "B", "label": "Oui, mais uniquement pour la panne 0 km à partir de la formule Élargie", "correct": false },
+        { "key": "C", "label": "Oui, à condition que la voiturette soit une L7e avec permis", "correct": false },
+        { "key": "D", "label": "Non en Élargie, mais ces deux options sont disponibles en formule Protectrice", "correct": false }
+      ],
+      "explanation": "Contrairement au contrat Deux-Roues (qui propose notamment les options panne 0 km et véhicule de prêt dès Économique selon éligibilité, ainsi que accessoires/équipement et rachat de franchise), le contrat Voiturette ne prévoit aucune option sur ses trois formules.",
+      "trapNote": "Piège par analogie avec le contrat Deux-Roues : aucune option n'existe sur les trois formules Voiturette.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "2R J1 · p. 51–58 et 66–74 · 2R J2 p. 12–16 · V p. 37–49 et 51–52",
+      "sourceExcerpt": "Voiturette : pas d'options sur les trois formules."
+    },
+    {
+      "code": "DR2V-036",
+      "subTheme": "Formules, garanties de base et ancienne offre Host",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles affirmations exactes caractérisent le contrat Voiturette selon la fiche des garanties de base ?",
+      "choices": [
+        { "key": "A", "label": "La protection des droits de l'assuré n'est acquise qu'à partir de la formule Élargie", "correct": false },
+        { "key": "B", "label": "La formule Élargie inclut les CatTech ainsi que le Contenu privé jusqu'à 300 €", "correct": true },
+        { "key": "C", "label": "Le repère daté Voiturette 2024 mentionne une exonération de taxes pour les véhicules 100 % électriques", "correct": true },
+        { "key": "D", "label": "La formule Protectrice ouvre le droit au rachat de franchise pour les voiturettes L7e", "correct": false }
+      ],
+      "explanation": "En Voiturette, la protection des droits de l'assuré est incluse dès la formule Économique. La formule Élargie ajoute notamment les CatTech et le Contenu privé jusqu'à 300 €. Enfin, le repère daté Voiturette 2024 mentionne l'exonération de taxes des véhicules 100 % électriques. Le rachat de franchise concerne les MTL et MTT en Deux-Roues.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "2R J1 · p. 51–58 et 66–74 · 2R J2 p. 12–16 · V p. 37–49 et 51–52",
+      "sourceExcerpt": "Élargie : [...] Voiturette (+ Vol, bris de glace, incendie, explosion, attentats/terrorisme, événements climatiques, tempête, grêle, CatNat et CatTech ; Contenu privé inclus jusqu'à 300 €). [...] Repère daté : Voiturette 2024 mentionne exonération taxes véhicules 100 % électriques."
+    },
+    {
+      "code": "DR2V-037",
+      "subTheme": "Formules, garanties de base et ancienne offre Host",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur de voiturette (personne physique) tombe en panne mécanique à 20 km de son domicile un lundi, puis subit un accident à 8 km de son domicile le vendredi suivant. Dans quel(s) cas le dépannage IMA inclus dans la formule intervient-il ?",
+      "choices": [
+        { "key": "A", "label": "Dans aucun des deux cas, car les deux événements surviennent à moins de 50 km du domicile", "correct": false },
+        { "key": "B", "label": "Uniquement pour l'accident (sans seuil de distance en V), la panne n'étant couverte qu'à plus de 50 km du domicile", "correct": true },
+        { "key": "C", "label": "Dans les deux cas, l'assistance incluse en Voiturette intervenant dès 0 km pour panne et accident", "correct": false },
+        { "key": "D", "label": "Uniquement pour la panne, l'accident n'étant pris en charge que dans le cadre de la formule Protectrice", "correct": false }
+      ],
+      "explanation": "L'assistance incluse (personne physique) prévoit le dépannage IMA après accident sans seuil de distance (support V), mais uniquement au-delà de 50 km du domicile en cas de panne (l'option panne 0 km n'étant disponible que pour les 2R éligibles).",
+      "trapNote": "Distinguer les deux seuils de l'assistance de base : 0 km (sans seuil) après accident vs plus de 50 km du domicile en cas de panne.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "2R J1 · p. 51–58 et 66–74 · 2R J2 p. 12–16 · V p. 37–49 et 51–52",
+      "sourceExcerpt": "Assistance incluse (personne physique) : dépannage IMA après accident sans seuil de distance (V), ou panne > 50 km du domicile. Option panne 0 km pour 2R éligibles."
+    },
+    {
+      "code": "DR2V-038",
+      "subTheme": "Formules, garanties de base et ancienne offre Host",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment est couverte la protection corporelle du conducteur et quels événements garantit-elle ?",
+      "choices": [
+        { "key": "A", "label": "Elle est automatiquement incluse dans la formule Protectrice pour tout accident matériel ou corporel", "correct": false },
+        { "key": "B", "label": "Elle fait l'objet d'une option payante sur les contrats Deux-Roues et Voiturette dès la formule Élargie", "correct": false },
+        { "key": "C", "label": "Elle relève d'un contrat séparé, Macif Protection Accidents (MPA), couvrant invalidité ou décès en vie privée ou trajet travail", "correct": true },
+        { "key": "D", "label": "Elle est incluse dans la garantie RC obligatoire au bénéfice du conducteur et de sa famille", "correct": false }
+      ],
+      "explanation": "La protection corporelle du conducteur fait l'objet d'un contrat séparé : Macif Protection Accidents (MPA), destiné au conducteur, à sa famille et à certains conducteurs occasionnels en cas d'accident grave (invalidité ou décès) en vie privée ou trajet travail.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "2R J1 · p. 51–58 et 66–74 · 2R J2 p. 12–16 · V p. 37–49 et 51–52",
+      "sourceExcerpt": "Protection corporelle séparée : Macif Protection Accidents (MPA) pour conducteur/famille/certains conducteurs occasionnels (accident grave : invalidité ou décès en vie privée ou trajet travail)."
+    },
+    {
+      "code": "DR2V-039",
+      "subTheme": "Formules, garanties de base et ancienne offre Host",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'ancienne offre Deux-Roues Host, quelle correspondance des codes formules est exacte et que deviennent les garanties d'un contrat migré dans Guidewire ?",
+      "choices": [
+        { "key": "A", "label": "A = Économique, ADEK = Protectrice, ADECK = Élargie ; les garanties basculent dès la migration", "correct": false },
+        { "key": "B", "label": "A = Économique, ADEK = Élargie, ADECK = Protectrice ; les garanties sont automatiquement converties en Nouvelle Offre", "correct": false },
+        { "key": "C", "label": "A = Protectrice, ADEK = Élargie, ADECK = Économique ; les anciennes garanties restent acquises jusqu'à modification", "correct": false },
+        { "key": "D", "label": "A = Économique, ADEK = Élargie (P0, PV), ADECK = Protectrice (P0, PV, A1, A2, rachat franchise) ; anciennes garanties conservées jusqu'à modification", "correct": true }
+      ],
+      "explanation": "En ancienne offre 2R Host, A correspond à Économique, ADEK à Élargie (options P0, PV) et ADECK à Protectrice (P0, PV, A1, A2, rachat de franchise). Les contrats migrés dans Guidewire conservent leurs anciennes garanties jusqu'à une modification.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "2R J1 · p. 51–58 et 66–74 · 2R J2 p. 12–16 · V p. 37–49 et 51–52",
+      "sourceExcerpt": "Ancienne offre 2R Host : A (Économique), ADEK (Élargie : P0, PV), ADECK (Protectrice : P0, PV, A1, A2, rachat franchise). Contrats migrés dans Guidewire conservent anciennes garanties jusqu'à modification."
+    },
+    {
+      "code": "DR2V-040",
+      "subTheme": "Formules, garanties de base et ancienne offre Host",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En Deux-Roues, quelle garantie principale caractérise le passage à la formule Protectrice et pour quels véhicules le rachat de franchise est-il possible ?",
+      "choices": [
+        { "key": "A", "label": "Dommages au véhicule y compris vandalisme, avec rachat de franchise possible pour les MTL et MTT", "correct": true },
+        { "key": "B", "label": "Dommages au véhicule hors vandalisme, avec rachat de franchise possible pour tous les cyclos et motos", "correct": false },
+        { "key": "C", "label": "Bris d'optiques de phare et vol, avec rachat de franchise réservé aux motos > 35 kW", "correct": false },
+        { "key": "D", "label": "Insolvabilité du tiers responsable et vandalisme, avec rachat de franchise réservé aux MTT uniquement", "correct": false }
+      ],
+      "explanation": "La formule Protectrice en Deux-Roues ajoute les dommages au véhicule y compris le vandalisme, et permet le rachat de franchise pour les MTL et les MTT.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "2R J1 · p. 51–58 et 66–74 · 2R J2 p. 12–16 · V p. 37–49 et 51–52",
+      "sourceExcerpt": "Protectrice : 2R (+ Dommages au véhicule y compris vandalisme ; rachat de franchise possible pour MTL et MTT)."
+    },
+    {
+      "code": "DR2V-041",
+      "subTheme": "Garanties, franchises et prêt de véhicule",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un motard assuré en formule Élargie subit le bris de son projecteur avant, de sa bulle de carénage et d'un rétroviseur. Comment la garantie « Bris d'optiques de phare » intervient-elle ?",
+      "choices": [
+        { "key": "A", "label": "Elle indemnise les trois éléments avec une franchise fixe de 60 €", "correct": false },
+        { "key": "B", "label": "Elle couvre uniquement le projecteur avant sans franchise ; bulles, rétroviseurs et toits amovibles relèvent des dommages au véhicule", "correct": true },
+        { "key": "C", "label": "Elle couvre le projecteur avant et la bulle sans franchise, mais exclut uniquement les rétroviseurs", "correct": false },
+        { "key": "D", "label": "Elle couvre les trois éléments sans franchise dès la formule Élargie", "correct": false }
+      ],
+      "explanation": "En Deux-Roues, la garantie optiques (franchise nulle) couvre les projecteurs avant, antibrouillards et feux diurnes. En revanche, les rétroviseurs, bulles et toits amovibles sont traités au titre de la garantie dommages au véhicule (formule Protectrice).",
+      "trapNote": "Piège très fréquent en Deux-Roues : les bulles, rétroviseurs et toits amovibles ne relèvent pas du bris d'optiques (franchise nulle), mais des dommages au véhicule.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "2R J1 · p. 51–62 · 2R J2 p. 16 et 18–21 · V p. 28, 38–42 et 65",
+      "sourceExcerpt": "Optiques / vitrages : 2R (projecteurs avant, antibrouillards, feux diurnes ; franchise nulle ; rétroviseurs, bulles et toits amovibles traités en dommages au véhicule)."
+    },
+    {
+      "code": "DR2V-042",
+      "subTheme": "Garanties, franchises et prêt de véhicule",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance Voiturette, quels montants de franchise fixe s'appliquent respectivement à la garantie Optiques / vitrages et aux garanties Incendie, Vol et Dommages ?",
+      "choices": [
+        { "key": "A", "label": "Franchise nulle pour les optiques/vitrages et 200 € pour Incendie, Vol et Dommages", "correct": false },
+        { "key": "B", "label": "80 € pour les optiques/vitrages et 300 € pour Incendie, Vol et Dommages", "correct": false },
+        { "key": "C", "label": "60 € pour les optiques/vitrages et 200 € pour Incendie, Vol et Dommages", "correct": true },
+        { "key": "D", "label": "60 € pour les optiques/vitrages, 100 € pour Incendie/Vol et 200 € pour Dommages", "correct": false }
+      ],
+      "explanation": "En Voiturette, la franchise fixe est de 60 € pour la garantie Optiques / vitrages, et de 200 € pour chacune des garanties Incendie-explosion-attentats, Vol-tentative et Dommages-vandalisme.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "2R J1 · p. 51–62 · 2R J2 p. 16 et 18–21 · V p. 28, 38–42 et 65",
+      "sourceExcerpt": "Incendie, explosion, attentats : [...] Voiturette (franchise fixe 200 €). Vol et tentative : [...] Voiturette (200 €). Dommages et vandalisme : [...] Voiturette (200 €). Optiques / vitrages : [...] Voiturette (franchise fixe 60 €)."
+    },
+    {
+      "code": "DR2V-043",
+      "subTheme": "Garanties, franchises et prêt de véhicule",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance Voiturette, quels éléments sont couverts au titre de la garantie Optiques / vitrages (franchise fixe de 60 €) ?",
+      "choices": [
+        { "key": "A", "label": "Le pare-brise et les vitres latérales", "correct": true },
+        { "key": "B", "label": "Les rétroviseurs extérieurs et les feux arrière", "correct": false },
+        { "key": "C", "label": "La lunette arrière et la lunette de toit ouvrant", "correct": true },
+        { "key": "D", "label": "Les optiques et feux diurnes avant", "correct": true }
+      ],
+      "explanation": "En Voiturette, la garantie Optiques / vitrages (franchise fixe 60 €) couvre le pare-brise, les vitres latérales, la lunette arrière, les optiques et feux diurnes avant ainsi que la lunette de toit ouvrant.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "2R J1 · p. 51–62 · 2R J2 p. 16 et 18–21 · V p. 28, 38–42 et 65",
+      "sourceExcerpt": "Optiques / vitrages : [...] Voiturette (pare-brise, vitres latérales, lunette arrière, optiques/feux diurnes avant, lunette toit ouvrant ; franchise fixe 60 €)."
+    },
+    {
+      "code": "DR2V-044",
+      "subTheme": "Garanties, franchises et prêt de véhicule",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Une voiturette assurée en formule Protectrice subit à l'arrêt des dommages électriques causés par un animal. Quelle garantie est mobilisable et avec quelle franchise ?",
+      "choices": [
+        { "key": "A", "label": "La garantie Incendie, explosion, attentats, avec une franchise fixe de 200 €", "correct": false },
+        { "key": "B", "label": "La garantie Dommages et vandalisme, avec une franchise fixe de 200 €", "correct": true },
+        { "key": "C", "label": "La garantie Vol et tentative, avec une franchise fixe de 200 €", "correct": false },
+        { "key": "D", "label": "Aucune garantie : les dommages électriques par animal à l'arrêt sont exclus en Voiturette", "correct": false }
+      ],
+      "explanation": "En Voiturette, la garantie Dommages et vandalisme (franchise fixe 200 €) couvre notamment le choc, le renversement, la chute dans l'eau, le chargement, les projections, le vandalisme et les dommages mécaniques ou électriques causés par un animal à l'arrêt.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "2R J1 · p. 51–62 · 2R J2 p. 16 et 18–21 · V p. 28, 38–42 et 65",
+      "sourceExcerpt": "Dommages et vandalisme : [...] Voiturette (choc, renversement, chute dans l'eau, chargement, projections, vandalisme, dommages mécaniques/électriques par animal à l'arrêt ; 200 €)."
+    },
+    {
+      "code": "DR2V-045",
+      "subTheme": "Garanties, franchises et prêt de véhicule",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance Voiturette, quels événements relèvent du périmètre de la garantie Vol et tentative (franchise fixe 200 €) ?",
+      "choices": [
+        { "key": "A", "label": "Le vol ou la tentative par effraction physique ou électronique et le vol d'éléments intérieurs ou extérieurs", "correct": true },
+        { "key": "B", "label": "Le remplacement des serrures après perte ou vol des clés ainsi que certains faux chèques ou chèques volés", "correct": true },
+        { "key": "C", "label": "La combustion spontanée et les dommages causés par la foudre", "correct": false },
+        { "key": "D", "label": "La chute dans l'eau et les projections sur la carrosserie", "correct": false }
+      ],
+      "explanation": "La garantie Vol et tentative en Voiturette (200 €) couvre le vol et la tentative par effraction physique ou électronique, les éléments intérieurs/extérieurs, le remplacement des serrures après perte ou vol des clés, ainsi que certains faux chèques ou chèques volés. La combustion spontanée et la foudre relèvent de l'Incendie, et la chute dans l'eau/projections des Dommages.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "2R J1 · p. 51–62 · 2R J2 p. 16 et 18–21 · V p. 28, 38–42 et 65",
+      "sourceExcerpt": "Vol et tentative : [...] Voiturette (vol/tentative, effraction physique ou électronique, éléments int/ext, remplacement serrures après perte/vol clés, certains faux chèques/chèques volés ; 200 €)."
+    },
+    {
+      "code": "DR2V-046",
+      "subTheme": "Garanties, franchises et prêt de véhicule",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance Deux-Roues, comment sont déterminées et portées à la connaissance du sociétaire les mesures de protection contre le vol ?",
+      "choices": [
+        { "key": "A", "label": "Il existe 2 niveaux de protection selon le profil et l'âge, renseignés automatiquement aux conditions particulières", "correct": true },
+        { "key": "B", "label": "Un antivol mécanique agréé unique est exigé à l'identique pour tous les deux-roues, quel que soit le profil", "correct": false },
+        { "key": "C", "label": "Il existe 4 niveaux de protection (A à D) choisis manuellement par le conseiller lors du devis", "correct": false },
+        { "key": "D", "label": "Les mesures antivol ne sont précisées qu'en cas de sinistre, dans les conditions générales", "correct": false }
+      ],
+      "explanation": "En Deux-Roues, la protection contre le vol repose sur 2 niveaux déterminés selon le profil et l'âge, et renseignés automatiquement aux conditions particulières (par exemple un antivol mécanique agréé).",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "2R J1 · p. 51–62 · 2R J2 p. 16 et 18–21 · V p. 28, 38–42 et 65",
+      "sourceExcerpt": "Vol 2R : 2 niveaux de protection selon profil et âge, renseignés automatiquement aux CP (ex. antivol mécanique agréé)."
+    },
+    {
+      "code": "DR2V-047",
+      "subTheme": "Garanties, franchises et prêt de véhicule",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire prête sa moto à un ami titulaire de son permis depuis seulement 1 an, qui provoque un accident responsable. Comment s'applique la franchise « prêt de guidon » en Deux-Roues ?",
+      "choices": [
+        { "key": "A", "label": "La garantie est automatiquement déchue dès que l'emprunteur a moins de 2 ans de permis", "correct": false },
+        { "key": "B", "label": "La franchise prêt de guidon ne s'applique que si l'emprunteur a moins de 2 ans de permis, comme en auto", "correct": false },
+        { "key": "C", "label": "Une franchise spécifique s'applique selon la cylindrée, sans appliquer la condition des 2 ans de permis utilisée en auto", "correct": true },
+        { "key": "D", "label": "Une franchise fixe unique de 200 € s'applique, quelle que soit la cylindrée du deux-roues", "correct": false }
+      ],
+      "explanation": "Pour le prêt de guidon en Deux-Roues (J2), une franchise spécifique s'applique selon la cylindrée, et la condition des 2 ans de permis utilisée en assurance automobile ne s'applique pas.",
+      "trapNote": "Piège classique « Auto vs Deux-Roues » : en prêt de guidon 2R, la condition des 2 ans de permis de l'auto ne joue pas ; la franchise dépend de la cylindrée.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "2R J1 · p. 51–62 · 2R J2 p. 16 et 18–21 · V p. 28, 38–42 et 65",
+      "sourceExcerpt": "Prêt de guidon (2R) : franchise spécifique selon cylindrée ; la condition des 2 ans de permis utilisée en auto ne s'applique pas (J2)."
+    },
+    {
+      "code": "DR2V-048",
+      "subTheme": "Garanties, franchises et prêt de véhicule",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En assurance Voiturette, un sociétaire prête son véhicule à son conjoint (non désigné comme conducteur principal), qui est responsable d'un accident. La franchise spécifique de « prêt du volant » s'applique-t-elle ?",
+      "choices": [
+        { "key": "A", "label": "Oui, elle s'applique au prorata de responsabilité à toute personne autre que le conducteur principal", "correct": false },
+        { "key": "B", "label": "Non, elle ne s'applique pas au souscripteur, au conjoint/concubin ni au salarié en déplacement pour son compte", "correct": true },
+        { "key": "C", "label": "Oui, elle s'applique en priorité sur la garantie RC puis sur la garantie dommages par accident", "correct": false },
+        { "key": "D", "label": "Non pour le conjoint marié uniquement, mais elle s'applique au concubin non désigné", "correct": false }
+      ],
+      "explanation": "La franchise spécifique de prêt du volant en Voiturette s'applique au prorata de responsabilité (en priorité sur les dommages par accident puis sur la RC) si un conducteur non désigné est responsable, mais elle ne s'applique pas au souscripteur, au conjoint/concubin, ni au salarié en déplacement pour son compte.",
+      "trapNote": "Retenir à la fois les 3 personnes exonérées (souscripteur, conjoint/concubin, salarié en déplacement pour son compte) et l'ordre d'imputation (priorité dommages accident puis RC).",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "2R J1 · p. 51–62 · 2R J2 p. 16 et 18–21 · V p. 28, 38–42 et 65",
+      "sourceExcerpt": "Prêt du volant (Voiturette) : si conducteur non désigné responsable, franchise spécifique au prorata de responsabilité (priorité dommages accident puis RC). Ne s'applique pas au souscripteur, conjoint/concubin, ni salarié en déplacement pour son compte."
+    },
+    {
+      "code": "DR2V-049",
+      "subTheme": "Indemnisation, minimums et biens transportés",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une moto neuve financée en LOA subit une perte totale 4 mois après sa première immatriculation. Quelle base d'indemnisation s'applique ?",
+      "choices": [
+        { "key": "A", "label": "Le prix d'acquisition remises déduites, puisque le sinistre survient dans les 6 premiers mois", "correct": false },
+        { "key": "B", "label": "Le prix catalogue constructeur sans déduction des remises pendant les 6 premiers mois", "correct": false },
+        { "key": "C", "label": "Uniquement le minimum forfaitaire de 800 € tant que le contrat a moins de 5 ans", "correct": false },
+        { "key": "D", "label": "La valeur de remplacement à dire d'expert dès le départ, car il s'agit d'un 2R en LOA", "correct": true }
+      ],
+      "explanation": "Si la perte totale d'un véhicule neuf intervient dans les 6 premiers mois après sa 1re immatriculation, il est en principe indemnisé au prix d'acquisition remises déduites. Toutefois, pour un deux-roues en LOA ou LLD, l'indemnisation s'effectue en valeur de remplacement dès le départ.",
+      "trapNote": "Exception majeure à la règle des 6 premiers mois : en LOA ou LLD pour un 2R, on indemnise en valeur de remplacement dès le premier jour.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "2R J1 · p. 59–62, 66–70 et 78 · 2R J2 p. 59 · V p. 45–47, 49 et 65",
+      "sourceExcerpt": "Perte totale : 6 premiers mois après 1re immatriculation à neuf -> prix d'acquisition remises déduites ; au-delà -> valeur de remplacement à dire d'expert. Pour 2R en LOA ou LLD -> valeur de remplacement dès le départ."
+    },
+    {
+      "code": "DR2V-050",
+      "subTheme": "Indemnisation, minimums et biens transportés",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Hors LOA/LLD et hors bris de glace/optiques, comment est indemnisé un véhicule acheté neuf en cas de perte totale avant puis après 6 mois suivant sa première immatriculation ?",
+      "choices": [
+        { "key": "A", "label": "Prix d'acquisition remises déduites durant les 6 premiers mois, puis valeur de remplacement à dire d'expert au-delà", "correct": true },
+        { "key": "B", "label": "Prix d'acquisition remises déduites durant les 12 premiers mois, puis valeur d'achat vétusté déduite au-delà", "correct": false },
+        { "key": "C", "label": "Valeur de remplacement dès le 1er mois, puis valeur forfaitaire minimale après 6 mois", "correct": false },
+        { "key": "D", "label": "Prix catalogue sans déduction de remises durant les 6 premiers mois, puis valeur vénale argus au-delà", "correct": false }
+      ],
+      "explanation": "En cas de perte totale (hors bris de glace/optiques et hors 2R en LOA/LLD), l'indemnisation correspond au prix d'acquisition remises déduites pendant les 6 premiers mois après la 1re immatriculation à neuf, puis à la valeur de remplacement à dire d'expert au-delà.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "2R J1 · p. 59–62, 66–70 et 78 · 2R J2 p. 59 · V p. 45–47, 49 et 65",
+      "sourceExcerpt": "Perte totale : 6 premiers mois après 1re immatriculation à neuf -> prix d'acquisition remises déduites ; au-delà -> valeur de remplacement à dire d'expert. [...] Hors bris de glace/optiques."
+    },
+    {
+      "code": "DR2V-051",
+      "subTheme": "Indemnisation, minimums et biens transportés",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire est assuré depuis 7 ans pour sa moto de 650 cm³ (> 450 cm³). En cas de perte totale de la moto et de destruction du casque, quels sont les minimums d'indemnisation applicables ?",
+      "choices": [
+        { "key": "A", "label": "800 € pour la moto et 80 € pour le casque", "correct": false },
+        { "key": "B", "label": "600 € pour la moto et 120 € pour le casque", "correct": false },
+        { "key": "C", "label": "1 200 € pour la moto et 120 € pour le casque", "correct": true },
+        { "key": "D", "label": "1 200 € pour la moto et 80 € pour le casque", "correct": false }
+      ],
+      "explanation": "Pour un deux-roues de plus de 450 cm³, le minimum d'indemnisation passe de 800 € à 1 200 € lorsque le contrat a plus de 5 ans. De même, le minimum du casque passe de 80 € à 120 € lorsque le contrat a plus de 5 ans.",
+      "trapNote": "Penser à majorer les deux minimums dès que l'ancienneté du contrat dépasse 5 ans : +50 % sur la moto (> 450 cm³ : 800 € -> 1 200 €) et sur le casque (80 € -> 120 €).",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "2R J1 · p. 59–62, 66–70 et 78 · 2R J2 p. 59 · V p. 45–47, 49 et 65",
+      "sourceExcerpt": "Minimums : [...] 2R > 450 cm³ : 800 € (1 200 € si contrat > 5 ans) [...] Casque : 80 € (120 € si contrat > 5 ans)."
+    },
+    {
+      "code": "DR2V-052",
+      "subTheme": "Indemnisation, minimums et biens transportés",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel est le minimum d'indemnisation prévu pour une voiturette ainsi que pour un deux-roues de 80 à 450 cm³ ?",
+      "choices": [
+        { "key": "A", "label": "300 €, porté à 600 € si le contrat a plus de 5 ans", "correct": false },
+        { "key": "B", "label": "400 €, porté à 600 € si le contrat a plus de 5 ans", "correct": true },
+        { "key": "C", "label": "400 €, porté à 800 € si le contrat a plus de 5 ans", "correct": false },
+        { "key": "D", "label": "600 €, porté à 1 200 € si le contrat a plus de 5 ans", "correct": false }
+      ],
+      "explanation": "Les deux-roues de 80 à 450 cm³ et les voiturettes partagent le même barème de minimum d'indemnisation : 400 €, porté à 600 € lorsque le contrat a plus de 5 ans.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "2R J1 · p. 59–62, 66–70 et 78 · 2R J2 p. 59 · V p. 45–47, 49 et 65",
+      "sourceExcerpt": "Minimums : - 2R de 80 à 450 cm³ : 400 € (600 € si contrat > 5 ans) [...] - Voiturette : 400 € (600 € si contrat > 5 ans)."
+    },
+    {
+      "code": "DR2V-053",
+      "subTheme": "Indemnisation, minimums et biens transportés",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle règle d'indemnisation s'applique au casque, aux gants homologués CE et au gilet/veste airbag agréé SRA de moins de 10 ans, par comparaison avec un side-car ou une remorque ?",
+      "choices": [
+        { "key": "A", "label": "Valeur d'achat sans vétusté pour casque, gants CE et airbag SRA < 10 ans (conducteur et passagers) ; valeur de remplacement pour side-car et remorque", "correct": true },
+        { "key": "B", "label": "Valeur de remplacement pour casque, gants et airbag ; valeur d'achat sans vétusté pour le side-car et la remorque", "correct": false },
+        { "key": "C", "label": "Valeur d'achat sans vétusté uniquement pour le conducteur (pas les passagers) ; valeur de remplacement pour la remorque", "correct": false },
+        { "key": "D", "label": "Valeur d'achat avec vétusté au-delà de 5 ans pour l'airbag SRA ; prix d'acquisition pour le side-car", "correct": false }
+      ],
+      "explanation": "Le casque, les gants homologués CE et le gilet/veste airbag agréé SRA de moins de 10 ans (pour le conducteur et les passagers) sont indemnisés en valeur d'achat sans vétusté, tandis que le side-car et la remorque sont indemnisés en valeur de remplacement.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "2R J1 · p. 59–62, 66–70 et 78 · 2R J2 p. 59 · V p. 45–47, 49 et 65",
+      "sourceExcerpt": "Casque, gants homologués CE et gilet/veste airbag agréé SRA de moins de 10 ans (conducteur et passagers) : indemnisés en valeur d'achat sans vétusté. Side-car et remorque : valeur de remplacement."
+    },
+    {
+      "code": "DR2V-054",
+      "subTheme": "Indemnisation, minimums et biens transportés",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un motard déclare le vol isolé de son casque et de ses gants (équipements de base). Quelles règles s'appliquent à la prise en charge du vol isolé en Deux-Roues ?",
+      "choices": [
+        { "key": "A", "label": "Un rangement dans des sacoches souples cadenassées au cadre suffit à déclencher la garantie", "correct": false },
+        { "key": "B", "label": "Le rangement est exigé dans un top case, un coffre ou des sacoches rigides verrouillés", "correct": true },
+        { "key": "C", "label": "Aucune franchise n'est déduite et deux interventions sont admises par année d'assurance", "correct": false },
+        { "key": "D", "label": "Une franchise de 10 % s'applique sur l'indemnité, dans la limite d'une intervention par année d'assurance", "correct": true }
+      ],
+      "explanation": "En Deux-Roues, le vol isolé exige un rangement en top case, coffre ou sacoches rigides verrouillés. Pour les équipements de base, une franchise de 10 % s'applique sur l'indemnité et le nombre d'interventions est limité à 1 maximum par année d'assurance.",
+      "trapNote": "Trois conditions cumulatives à retenir sur le vol isolé 2R : contenant rigide verrouillé (pas souple), franchise de 10 % et 1 intervention maximum par année d'assurance.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "2R J1 · p. 59–62, 66–70 et 78 · 2R J2 p. 59 · V p. 45–47, 49 et 65",
+      "sourceExcerpt": "Vol isolé en 2R : rangement exigé en top case, coffre ou sacoches rigides verrouillés. Équipements de base : franchise 10 % sur indemnité et 1 intervention max par année d'assurance."
+    },
+    {
+      "code": "DR2V-055",
+      "subTheme": "Indemnisation, minimums et biens transportés",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance Voiturette (dès la formule Élargie), à quelles conditions et dans quelles limites le vol isolé du contenu privé est-il indemnisé ?",
+      "choices": [
+        { "key": "A", "label": "Uniquement en cas de vol total du véhicule, jusqu'à 2 000 € sans limite annuelle", "correct": false },
+        { "key": "B", "label": "Avec effraction physique uniquement (hors électronique), 2 indemnisations par an jusqu'à 400 €", "correct": false },
+        { "key": "C", "label": "Même sans effraction si le véhicule était stationné sur la voie publique, 1 indemnisation par an jusqu'à 300 €", "correct": false },
+        { "key": "D", "label": "Avec effraction (y compris électronique) ou dans un coffre de toit fixé, 1 indemnisation par an jusqu'à 300 €", "correct": true }
+      ],
+      "explanation": "Dès la formule Élargie en Voiturette, le contenu privé est couvert en cas de vol isolé avec effraction (y compris électronique) ou dans un coffre de toit fixé, à raison d'une indemnisation par an jusqu'à 300 €.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "2R J1 · p. 59–62, 66–70 et 78 · 2R J2 p. 59 · V p. 45–47, 49 et 65",
+      "sourceExcerpt": "Contenu privé voiturette : dès Élargie, vol isolé avec effraction (y compris électronique) ou coffre de toit fixé -> 1 indemnisation/an jusqu'à 300 €."
+    },
+    {
+      "code": "DR2V-056",
+      "subTheme": "Indemnisation, minimums et biens transportés",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En Deux-Roues, quel montant d'équipement motard est inclus en Élargie et Protectrice, et quels sont les plafonds des options « Équipement vestimentaire spécialisé » et « Accessoires » ?",
+      "choices": [
+        { "key": "A", "label": "400 € inclus en Élargie et Protectrice ; options plafonnées à 1 200 € chacune", "correct": false },
+        { "key": "B", "label": "300 € inclus en Protectrice uniquement ; options plafonnées à 2 000 € chacune", "correct": false },
+        { "key": "C", "label": "300 € inclus dès Économique ; option équipement jusqu'à 1 000 € et option accessoires jusqu'à 2 000 €", "correct": false },
+        { "key": "D", "label": "300 € inclus en Élargie et Protectrice ; option équipement vestimentaire spécialisé jusqu'à 2 000 € et option accessoires jusqu'à 2 000 €", "correct": true }
+      ],
+      "explanation": "En Deux-Roues, 300 € sont inclus en Élargie et Protectrice pour l'équipement motard. L'option équipement vestimentaire spécialisé couvre jusqu'à 2 000 €, tout comme l'option Accessoires (éléments fixés non prévus par le constructeur, tels que poignées chauffantes ou sellerie personnalisée).",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "2R J1 · p. 59–62, 66–70 et 78 · 2R J2 p. 59 · V p. 45–47, 49 et 65",
+      "sourceExcerpt": "Équipement motard & accessoires 2R : 300 € inclus en Élargie et Protectrice pour équipement motard ; option équipement vestimentaire spécialisé jusqu'à 2 000 €. Option Accessoires (éléments fixés non prévus par constructeur : poignées chauffantes, sellerie personnalisée) jusqu'à 2 000 €."
+    },
+    {
+      "code": "DR2V-057",
+      "subTheme": "Assistance, options de mobilité et gestion temporaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire assure un cyclomoteur homologué de 50 cm³ en formule Économique et souhaite ajouter l'option panne 0 km. Peut-il en bénéficier ?",
+      "choices": [
+        { "key": "A", "label": "Non, l'option panne 0 km est réservée aux deux-roues homologués de plus de 50 cm³", "correct": true },
+        { "key": "B", "label": "Oui, car l'option panne 0 km est accessible dès la formule Économique pour tout deux-roues homologué", "correct": false },
+        { "key": "C", "label": "Oui, mais uniquement à partir de la formule Élargie pour un cyclomoteur de 50 cm³", "correct": false },
+        { "key": "D", "label": "Non en Économique, mais elle devient accessible en formule Protectrice pour les 50 cm³", "correct": false }
+      ],
+      "explanation": "L'option panne 0 km (qui couvre la panne même au domicile) est bien accessible dès la formule Économique, mais uniquement pour un deux-roues homologué de cylindrée strictement supérieure à 50 cm³.",
+      "trapNote": "Piège sur la cylindrée minimale : dès Économique oui, mais seulement pour un 2R homologué > 50 cm³ (les cyclos 50 cm³ sont exclus).",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "2R J1 · p. 71–74 et 78 · 2R J2 p. 12 et 22–26 · V p. 49",
+      "sourceExcerpt": "Option panne 0 km : dès Économique pour un 2R homologué > 50 cm³ ; couvre panne même au domicile."
+    },
+    {
+      "code": "DR2V-058",
+      "subTheme": "Assistance, options de mobilité et gestion temporaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un motard détient uniquement le permis A2 (sans permis B) et assure une moto homologuée de 650 cm³ en formule Protectrice. Peut-il souscrire l'option « véhicule de prêt » ?",
+      "choices": [
+        { "key": "A", "label": "Oui, car sa moto est homologuée et supérieure à 50 cm³", "correct": false },
+        { "key": "B", "label": "Non, car l'option véhicule de prêt en 2R exige le permis B en plus des conditions de la panne 0 km", "correct": true },
+        { "key": "C", "label": "Oui, mais Macif Assistance ne pourra lui fournir qu'un deux-roues équivalent, jamais une voiture", "correct": false },
+        { "key": "D", "label": "Non, car l'option véhicule de prêt exige obligatoirement le permis A définitif", "correct": false }
+      ],
+      "explanation": "Pour souscrire l'option véhicule de prêt en Deux-Roues, il faut remplir les mêmes conditions que l'option panne 0 km (2R homologué > 50 cm³, dès Économique) ET détenir le permis B (support J1).",
+      "trapNote": "Condition piège souvent oubliée : le permis B est exigé pour l'option véhicule de prêt en 2R, car Macif Assistance peut fournir une voiture de catégorie B si aucun 2R équivalent n'est disponible.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "2R J1 · p. 71–74 et 78 · 2R J2 p. 12 et 22–26 · V p. 49",
+      "sourceExcerpt": "Option véhicule de prêt (2R) : mêmes conditions + permis B exigé (J1). Macif Assistance fournit 2R équivalent (si dispo dans rayon 50 km) ou voiture catégorie B."
+    },
+    {
+      "code": "DR2V-059",
+      "subTheme": "Assistance, options de mobilité et gestion temporaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Avec l'option véhicule de prêt en Deux-Roues, quel véhicule Macif Assistance met-elle à disposition et pour quelles durées respectives en cas de panne, d'accident et de vol ?",
+      "choices": [
+        { "key": "A", "label": "Un 2R équivalent (dans un rayon de 100 km) ou une voiture catégorie A : 5 jours panne, 10 jours accident, 30 jours vol", "correct": false },
+        { "key": "B", "label": "Uniquement une voiture de catégorie B : 7 jours panne, 15 jours accident, 20 jours vol", "correct": false },
+        { "key": "C", "label": "Un 2R équivalent (si dispo dans un rayon de 50 km) ou une voiture catégorie B : 7 jours panne, 15 jours accident, 30 jours vol", "correct": true },
+        { "key": "D", "label": "Un 2R équivalent (si dispo dans un rayon de 50 km) ou une voiture catégorie B : 15 jours panne, 15 jours accident, 30 jours vol", "correct": false }
+      ],
+      "explanation": "Macif Assistance fournit un deux-roues équivalent (s'il est disponible dans un rayon de 50 km) ou à défaut une voiture de catégorie B, pour une durée de 7 jours en cas de panne, 15 jours en cas d'accident et 30 jours en cas de vol.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "2R J1 · p. 71–74 et 78 · 2R J2 p. 12 et 22–26 · V p. 49",
+      "sourceExcerpt": "Macif Assistance fournit 2R équivalent (si dispo dans rayon 50 km) ou voiture catégorie B. Durées : 7 jours panne, 15 jours accident, 30 jours vol."
+    },
+    {
+      "code": "DR2V-060",
+      "subTheme": "Assistance, options de mobilité et gestion temporaire",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "La moto d'un sociétaire est immobilisée chez un professionnel qui lui prête un véhicule de remplacement. Quelles règles encadrent l'« Assurance Temporaire » dans Guidewire/PC ?",
+      "choices": [
+        { "key": "A", "label": "L'ajout du véhicule temporaire est gratuit (J2), jusqu'à la formule Protectrice sans option, et le véhicule du sociétaire reste garanti", "correct": true },
+        { "key": "B", "label": "Un mémo véhicule assuré est obligatoirement délivré en plus de l'attestation d'assurance temporaire", "correct": false },
+        { "key": "C", "label": "Une attestation « Assurance Temporaire » est remise sans mémo, car le véhicule prêté est déjà assuré par son propriétaire", "correct": true },
+        { "key": "D", "label": "Si le contrat est en ancienne offre, il doit être basculé", "correct": true }
+      ],
+      "explanation": "Lorsque le véhicule du sociétaire est immobilisé chez un professionnel, l'ajout du véhicule prêté en assurance temporaire dans Guidewire/PC est gratuit (J2), jusqu'à la formule Protectrice sans option, tandis que le véhicule du sociétaire reste garanti. On délivre une attestation « Assurance Temporaire » sans mémo (le véhicule étant déjà assuré par le professionnel) et une ancienne offre doit être basculée.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "2R J1 · p. 71–74 et 78 · 2R J2 p. 12 et 22–26 · V p. 49",
+      "sourceExcerpt": "Assurance temporaire véhicule prêté par professionnel : si véhicule sociétaire immobilisé chez pro, ajouter véhicule temporaire dans Guidewire/PC ; gratuit (J2), jusqu'à Protectrice sans option ; véhicule du sociétaire reste garanti. Document : attestation « Assurance Temporaire » (pas de mémo car déjà assuré par propriétaire). Ancienne offre doit être basculée."
+    },
+    {
+      "code": "DR2V-061",
+      "subTheme": "Assistance, options de mobilité et gestion temporaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire remplace son véhicule le 10 juin et souhaite bénéficier de la garantie « essai-vente » pour revendre l'ancien. Quelle règle régit la date d'effet, la durée et l'absence de vente au terme du délai ?",
+      "choices": [
+        { "key": "A", "label": "Garantie gratuite de 30 jours à compter du jour même du remplacement, renouvelable 1 fois pour 30 jours", "correct": false },
+        { "key": "B", "label": "Garantie gratuite de 15 jours à compter du lendemain à 0 h, prolongée automatiquement jusqu'à la vente", "correct": false },
+        { "key": "C", "label": "Garantie gratuite en formule Économique seule durant 30 jours fixes, suivie d'une résiliation automatique", "correct": false },
+        { "key": "D", "label": "Anciennes garanties acquises gratuitement durant 30 jours fixes à compter du lendemain à 0 h, sans prolongation ; si non vendu, il faut une adjonction", "correct": true }
+      ],
+      "explanation": "En essai-vente lors d'un remplacement, les anciennes garanties sont acquises gratuitement jusqu'à la vente pendant 30 jours maximum à compter du lendemain à 0 h du remplacement. Ce délai de 30 jours est fixe, sans prolongation possible : si le véhicule n'est pas vendu, une adjonction est nécessaire.",
+      "trapNote": "Ne pas confondre avec la contingence du contrat provisoire (30 jours renouvelables 1 fois) : l'essai-vente est de 30 jours fixes sans prolongation, à compter du lendemain à 0 h.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "2R J1 · p. 71–74 et 78 · 2R J2 p. 12 et 22–26 · V p. 49",
+      "sourceExcerpt": "Essai-vente lors d'un remplacement : anciennes garanties acquises gratuitement jusqu'à la vente, durant 30 jours max à compter du lendemain à 0 h du remplacement (30 jours fixes, pas de prolongation ; si non vendu -> adjonction)."
+    },
+    {
+      "code": "DR2V-062",
+      "subTheme": "Assistance, options de mobilité et gestion temporaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon le support J1, quelle limite de poids s'applique à une remorque attelée à un deux-roues ?",
+      "choices": [
+        { "key": "A", "label": "Le poids à vide de la remorque doit être inférieur ou égal à 50 % du PTC du véhicule tracteur", "correct": false },
+        { "key": "B", "label": "Le PTC de la remorque doit être inférieur ou égal à 50 % du poids à vide du véhicule tracteur", "correct": true },
+        { "key": "C", "label": "Le PTC de la remorque doit être inférieur ou égal à 75 % du poids à vide du véhicule tracteur", "correct": false },
+        { "key": "D", "label": "Le PTC de la remorque ne doit pas dépasser 450 kg, quel que soit le poids du tracteur", "correct": false }
+      ],
+      "explanation": "Pour une remorque attelée à un deux-roues, le support J1 indique que son poids total en charge (PTC) doit être inférieur ou égal à 50 % du poids à vide du véhicule tracteur.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "2R J1 · p. 71–74 et 78 · 2R J2 p. 12 et 22–26 · V p. 49",
+      "sourceExcerpt": "Remorque 2R : PTC ≤ 50 % du poids à vide du tracteur (J1)."
+    },
+    {
+      "code": "DR2V-063",
+      "subTheme": "Assistance, options de mobilité et gestion temporaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels services complémentaires dédiés aux motards figurent dans le support J1 ?",
+      "choices": [
+        { "key": "A", "label": "L'assistance 24/7 avec géolocalisation et les avantages Macif Riders (Liberty Rider Premium, réductions équipements)", "correct": true },
+        { "key": "B", "label": "La prise en charge gratuite du stage de 7 heures et l'exonération de franchise prêt de guidon", "correct": false },
+        { "key": "C", "label": "Le dépannage 0 km inclus gratuitement dès la formule Économique pour tous les 50 cm³", "correct": false },
+        { "key": "D", "label": "La fourniture systématique d'un gilet airbag agréé SRA et d'un antivol mécanique", "correct": false }
+      ],
+      "explanation": "Le support J1 cite l'assistance 24/7 avec géolocalisation ainsi que les avantages Macif Riders comprenant Liberty Rider Premium et des réductions sur les équipements.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "2R J1 · p. 71–74 et 78 · 2R J2 p. 12 et 22–26 · V p. 49",
+      "sourceExcerpt": "Services J1 : Assistance 24/7 géolocalisation, avantages Macif Riders (Liberty Rider Premium, réductions équipements)."
+    },
+    {
+      "code": "DR2V-064",
+      "subTheme": "Saisie, suivi de contrat et migration Guidewire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un dossier se trouve au statut « Souscription en cours » depuis 12 jours. Quelle est la portée juridique de ce statut et après combien de jours en suspens expire-t-il ?",
+      "choices": [
+        { "key": "A", "label": "Le véhicule est déjà couvert à titre provisoire et le dossier expire après 30 jours en suspens", "correct": false },
+        { "key": "B", "label": "Le véhicule est couvert uniquement en RC obligatoire et le dossier expire après 15 jours en suspens", "correct": false },
+        { "key": "C", "label": "Aucun contrat n'existe à ce stade et le dossier expire après 15 jours en suspens", "correct": true },
+        { "key": "D", "label": "Aucun contrat n'existe à ce stade et le dossier expire après 30 jours, renouvelables 1 fois", "correct": false }
+      ],
+      "explanation": "Dans la chaîne de saisie (Devis tarifé -> Souscription en cours -> Contrat provisoire -> Contrat officialisé), le statut « Souscription en cours » n'emporte encore aucun contrat et expire après 15 jours en suspens.",
+      "trapNote": "Ne pas confondre « Souscription en cours » (aucun contrat, expiration après 15 jours) et « Contrat provisoire » (contingence de 30 jours renouvelable 1 fois).",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "2R J1 · p. 18–25 et 76–77 · 2R J2 p. 20–24, 31 et 37–47 · V p. 29 et 55–58",
+      "sourceExcerpt": "Étapes : Devis tarifé -> Souscription en cours (aucun contrat à ce stade ; expire après 15 jours en suspens) -> Contrat provisoire (contingence de 30 jours, renouvelable 1 fois pour 30 jours) -> Contrat officialisé (courrier au sociétaire)."
+    },
+    {
+      "code": "DR2V-065",
+      "subTheme": "Saisie, suivi de contrat et migration Guidewire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle est la durée de la contingence d'un « Contrat provisoire » et quelle étape clôt le parcours de souscription ?",
+      "choices": [
+        { "key": "A", "label": "15 jours renouvelables 1 fois, puis émission d'une attestation d'assurance temporaire", "correct": false },
+        { "key": "B", "label": "30 jours fixes sans renouvellement, puis passage en contrat officialisé sans courrier", "correct": false },
+        { "key": "C", "label": "30 jours renouvelables 2 fois pour 30 jours, puis envoi d'une activité au SGD Production", "correct": false },
+        { "key": "D", "label": "30 jours renouvelables 1 fois pour 30 jours, puis passage en contrat officialisé avec courrier au sociétaire", "correct": true }
+      ],
+      "explanation": "Le contrat provisoire repose sur une contingence de 30 jours, renouvelable 1 fois pour 30 jours supplémentaires, avant le passage en contrat officialisé donnant lieu à l'envoi d'un courrier au sociétaire.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "2R J1 · p. 18–25 et 76–77 · 2R J2 p. 20–24, 31 et 37–47 · V p. 29 et 55–58",
+      "sourceExcerpt": "Contrat provisoire (contingence de 30 jours, renouvelable 1 fois pour 30 jours) -> Contrat officialisé (courrier au sociétaire)."
+    },
+    {
+      "code": "DR2V-066",
+      "subTheme": "Saisie, suivi de contrat et migration Guidewire",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour quels actes de gestion d'un contrat Voiturette la signature des conditions particulières (CP) est-elle exigée ?",
+      "choices": [
+        { "key": "A", "label": "La souscription et la modification du contrat", "correct": true },
+        { "key": "B", "label": "Le remplacement de véhicule", "correct": true },
+        { "key": "C", "label": "L'émission d'un simple devis tarifé", "correct": false },
+        { "key": "D", "label": "La remise en cours avec modification", "correct": true }
+      ],
+      "explanation": "En Voiturette, les conditions particulières (CP) doivent être signées lors de quatre opérations : la souscription, la modification, le remplacement et la remise en cours avec modification.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "2R J1 · p. 18–25 et 76–77 · 2R J2 p. 20–24, 31 et 37–47 · V p. 29 et 55–58",
+      "sourceExcerpt": "Signature voiturette : CP signées à la souscription, modification, remplacement et remise en cours avec modification."
+    },
+    {
+      "code": "DR2V-067",
+      "subTheme": "Saisie, suivi de contrat et migration Guidewire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En cas d'absence de justificatifs à l'issue du délai imparti, quelle différence de traitement distingue une affaire nouvelle d'une modification (ou remise en cours avec modification) ?",
+      "choices": [
+        { "key": "A", "label": "Les deux situations entraînent systématiquement une résiliation automatique en fin de période provisoire", "correct": false },
+        { "key": "B", "label": "L'affaire nouvelle peut être résiliée automatiquement en fin de provisoire, tandis que la modification crée une activité SGD Production", "correct": true },
+        { "key": "C", "label": "L'affaire nouvelle crée une activité SGD Production, tandis que la modification est résiliée automatiquement", "correct": false },
+        { "key": "D", "label": "Les deux situations entraînent simplement une nouvelle contingence automatique de 30 jours", "correct": false }
+      ],
+      "explanation": "En l'absence de justificatifs, une affaire nouvelle non régularisée peut faire l'objet d'une résiliation automatique en fin de contrat provisoire. En revanche, une modification ou une remise en cours avec modification crée une activité SGD Production.",
+      "trapNote": "Ne pas inverser les effets : résiliation automatique en fin de provisoire pour l'affaire nouvelle vs création d'une activité SGD Production pour la modification ou remise en cours avec modification.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "2R J1 · p. 18–25 et 76–77 · 2R J2 p. 20–24, 31 et 37–47 · V p. 29 et 55–58",
+      "sourceExcerpt": "Absence de justificatifs : affaire nouvelle non régularisée peut être résiliée automatiquement en fin de provisoire ; modification / remise en cours avec modification -> crée une activité SGD Production."
+    },
+    {
+      "code": "DR2V-068",
+      "subTheme": "Saisie, suivi de contrat et migration Guidewire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Sur quels contrats Guidewire et via quel parcours dans G2A effectue-t-on le remplacement d'un véhicule ?",
+      "choices": [
+        { "key": "A", "label": "Contrat Guidewire en vigueur ou résilié depuis moins de 6 mois, via G2A « Gérer contrat » puis « Changer le véhicule »", "correct": true },
+        { "key": "B", "label": "Contrat Guidewire en vigueur uniquement, via G2A « Nouvel avenant » puis « Adjonction »", "correct": false },
+        { "key": "C", "label": "Contrat Guidewire en vigueur ou résilié depuis moins de 12 mois, via G2A « Gérer contrat » puis « Changer le véhicule »", "correct": false },
+        { "key": "D", "label": "Contrat Guidewire en vigueur ou résilié depuis moins de 3 mois, uniquement par activité SGD Production", "correct": false }
+      ],
+      "explanation": "Le remplacement d'un véhicule s'effectue sur un contrat Guidewire en vigueur ou résilié depuis moins de 6 mois, en passant dans G2A par « Gérer contrat » puis « Changer le véhicule ».",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "2R J1 · p. 18–25 et 76–77 · 2R J2 p. 20–24, 31 et 37–47 · V p. 29 et 55–58",
+      "sourceExcerpt": "Remplacer un véhicule : contrat Guidewire en vigueur ou résilié depuis < 6 mois -> G2A « Gérer contrat » puis « Changer le véhicule »."
+    },
+    {
+      "code": "DR2V-069",
+      "subTheme": "Saisie, suivi de contrat et migration Guidewire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles dates marquent respectivement le lancement de la Nouvelle offre Mobilité et la migration Host vers Guidewire, et quel effet produit une modification sur un contrat migré ?",
+      "choices": [
+        { "key": "A", "label": "8 juin 2022 pour la migration Guidewire, 28 septembre 2025 pour la Nouvelle offre Mobilité ; les anciennes garanties sont maintenues", "correct": false },
+        { "key": "B", "label": "1er juillet 2004 pour la Nouvelle offre Mobilité, 8 juin 2022 pour la migration Guidewire ; aucune signature de CP requise", "correct": false },
+        { "key": "C", "label": "8 juin 2022 pour la Nouvelle offre Mobilité, 28 septembre 2025 pour la migration Host -> Guidewire ; une modification déclenche le passage en Nouvelle Offre et la signature des CP", "correct": true },
+        { "key": "D", "label": "28 septembre 2025 pour la Nouvelle offre Mobilité, 19 janvier 2013 pour Guidewire ; une modification résilie le contrat migré", "correct": false }
+      ],
+      "explanation": "La Nouvelle offre Mobilité débute le 8 juin 2022 et la migration Host vers Guidewire s'opère depuis le 28 septembre 2025. Une modification sur un contrat migré déclenche le passage en Nouvelle Offre ainsi que la signature des conditions particulières (CP).",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "2R J1 · p. 18–25 et 76–77 · 2R J2 p. 20–24, 31 et 37–47 · V p. 29 et 55–58",
+      "sourceExcerpt": "Nouvelle offre Mobilité débute le 8 juin 2022. Migration Host -> Guidewire depuis le 28 septembre 2025. Une modification déclenche passage en Nouvelle Offre + signature CP."
+    },
+    {
+      "code": "DR2V-070",
+      "subTheme": "Saisie, suivi de contrat et migration Guidewire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans l'ancien système Host, quels codes distinguaient les voiturettes thermiques et électriques, et sous quel code apparaît la résiliation dans Host après migration vers Guidewire ?",
+      "choices": [
+        { "key": "A", "label": "AVP pour thermique, AMC pour électrique ; résiliation visible dans Host sous le code GG", "correct": false },
+        { "key": "B", "label": "AMC pour thermique, AVP pour électrique ; résiliation visible dans Host sous le code ADEK", "correct": false },
+        { "key": "C", "label": "AMC pour thermique, AVP pour électrique ; résiliation visible dans Host sous le code P0", "correct": false },
+        { "key": "D", "label": "AMC pour thermique, AVP pour électrique ; résiliation visible dans Host sous le code GG", "correct": true }
+      ],
+      "explanation": "Dans Host, les anciens codes voiturette étaient AMC pour les voiturettes thermiques et AVP pour les voiturettes électriques. Après la migration vers Guidewire, la résiliation apparaît dans Host sous le code GG.",
+      "trapNote": "Ne pas inverser AMC (thermique) et AVP (électrique), ni confondre le code de résiliation post-migration GG avec les anciens codes formules 2R Host (A, ADEK, ADECK).",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "2R J1 · p. 18–25 et 76–77 · 2R J2 p. 20–24, 31 et 37–47 · V p. 29 et 55–58",
+      "sourceExcerpt": "Anciens codes Host voiturette : AMC (thermique) et AVP (électrique). Après migration, résiliation visible dans Host sous le code GG."
+    }
+  ]
+}

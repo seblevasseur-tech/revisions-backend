@@ -1,0 +1,2561 @@
+{
+  "slug": "vie-du-societaire-contrat-comptabilite",
+  "title": "Vie du sociétaire, contrat et comptabilité",
+  "subtitle": "Droit du contrat, impayé, résiliation, événements de vie, Hamon et compta",
+  "pdfTitle": "Vie du sociétaire, contrat et comptabilité",
+  "pageCount": 11,
+  "displayOrder": 5,
+  "defaultSessionSize": 20,
+  "questions": [
+    {
+      "code": "VIE-001",
+      "subTheme": "Droit du contrat et documents",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Lors de la formation du contrat d'assurance (de l'offre à la prise d'effet), quelle règle est exacte ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Le silence du destinataire de l'offre vaut acceptation passé un délai de 10 jours",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Le silence ne vaut pas acceptation, et la prise d'effet est distincte de la souscription et de l'échéance principale",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "La prise d'effet coïncide systématiquement avec la date de remise du devis et du DIPA",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "La date de souscription se confond juridiquement avec la date d'échéance principale",
+          "correct": false
+        }
+      ],
+      "explanation": "Dans la chronologie de formation du contrat, l'information et l'offre (DIPA, devis, questionnaire) précèdent l'acceptation — où le silence ne vaut pas acceptation — puis la prise d'effet, qui reste distincte de la souscription et de l'échéance principale.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 14–27 et 60–62 · J2 p. 37",
+      "sourceExcerpt": "Information et offre (DIPA, devis, questionnaire) -> Acceptation (silence ne vaut pas acceptation) -> Prise d'effet (distincte de la souscription et de l'échéance principale)."
+    },
+    {
+      "code": "VIE-002",
+      "subTheme": "Droit du contrat et documents",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les éléments suivants, lesquels figurent parmi les 4 conditions de validité d'un contrat d'assurance ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "La capacité juridique des parties",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "La délivrance préalable d'une attestation d'assurance",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Un objet licite",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "L'existence d'un aléa",
+          "correct": true
+        }
+      ],
+      "explanation": "Les 4 conditions de validité du contrat d'assurance sont la capacité, le consentement, l'objet licite et l'aléa. L'attestation n'est pas une condition de validité mais un document qui fait présumer l'assurance pour une période.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 14–27 et 60–62 · J2 p. 37",
+      "sourceExcerpt": "4 conditions de validité : capacité, consentement, objet licite, aléa."
+    },
+    {
+      "code": "VIE-003",
+      "subTheme": "Droit du contrat et documents",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Selon le support J1, quel est le délai de prescription applicable à la nullité du contrat d'assurance ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "2 ans à compter de la date de souscription",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "3 ans à compter de l'échéance principale",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "5 ans",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "10 ans en cas de nullité absolue uniquement",
+          "correct": false
+        }
+      ],
+      "explanation": "La nullité du contrat produit un effet rétroactif et obéit à une prescription de 5 ans selon le support J1.",
+      "trapNote": "Ne pas confondre la prescription de 5 ans de la nullité (p. 2) avec la prescription biennale de 2 ans de principe pour les actions dérivant du contrat d'assurance (p. 4).",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 14–27 et 60–62 · J2 p. 37",
+      "sourceExcerpt": "Nullité : effet rétroactif ; nullité relative (protège une partie) vs nullité absolue (toute personne ayant intérêt à agir) ; prescription 5 ans (J1)."
+    },
+    {
+      "code": "VIE-004",
+      "subTheme": "Droit du contrat et documents",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle différence oppose la nullité relative à la nullité absolue d'un contrat d'assurance ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "La nullité relative protège une partie, alors que la nullité absolue peut être invoquée par toute personne ayant intérêt à agir",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "La nullité relative opère pour l'avenir uniquement, alors que seule la nullité absolue produit un effet rétroactif",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "La nullité relative est réservée à l'assureur, alors que la nullité absolue est réservée au souscripteur",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "La nullité relative suspend temporairement les garanties, alors que la nullité absolue entraîne un avenant de régularisation",
+          "correct": false
+        }
+      ],
+      "explanation": "Toute nullité produit un effet rétroactif. La nullité relative vise à protéger une partie, tandis que la nullité absolue peut être invoquée par toute personne ayant intérêt à agir.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 14–27 et 60–62 · J2 p. 37",
+      "sourceExcerpt": "Nullité : effet rétroactif ; nullité relative (protège une partie) vs nullité absolue (toute personne ayant intérêt à agir) ; prescription 5 ans (J1)."
+    },
+    {
+      "code": "VIE-005",
+      "subTheme": "Droit du contrat et documents",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un client dispose d'une note de couverture avant l'émission de sa police et pense qu'elle se prolongera automatiquement tant que les conditions particulières ne lui sont pas parvenues. Quelle règle s'applique ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Elle couvre pendant 30 jours avec reconduction tacite automatique et prime payable à terme échu",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Elle exige un formulaire légal obligatoire, avec prime au comptant et reconduction de 30 jours",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Elle reste valable 60 jours au plus, sans forme imposée et avec renouvellement automatique d'un mois",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Elle couvre pendant 30 jours au plus, sans forme imposée, avec prime au comptant et sans reconduction tacite",
+          "correct": true
+        }
+      ],
+      "explanation": "La note de couverture fournit une garantie provisoire avant la police ou l'avenant. Elle n'obéit à aucune forme imposée, implique une prime au comptant, dure 30 jours au plus et ne comporte pas de reconduction tacite.",
+      "trapNote": "Ne pas confondre la note de couverture (30 jours au plus, sans reconduction tacite) avec la contingence du contrat provisoire Guidewire (30 jours renouvelable 1 fois 30 jours).",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 14–27 et 60–62 · J2 p. 37",
+      "sourceExcerpt": "Note de couverture : garantie provisoire avant police/avenant, sans forme imposée, prime au comptant, 30 jours au plus, sans reconduction tacite."
+    },
+    {
+      "code": "VIE-006",
+      "subTheme": "Droit du contrat et documents",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un bailleur reçoit une attestation d'assurance de responsabilité locative et en déduit que le locataire a intégralement payé sa prime d'assurance. Cette déduction est-elle fondée ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Oui, car l'attestation vaut quittance de règlement de la cotisation pour toute l'année",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Non, l'attestation fait présumer l'assurance pour la période, mais ne prouve pas le paiement de la prime",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Oui, mais uniquement pour les assurances de chasse et de responsabilité locative",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Non, l'attestation ne crée même pas de présomption d'assurance sans la police jointe",
+          "correct": false
+        }
+      ],
+      "explanation": "L'attestation d'assurance (comme en chasse ou en responsabilité locative) fait présumer l'existence de l'assurance pour la période indiquée, mais elle ne constitue pas une preuve du paiement de la prime.",
+      "trapNote": "Piège classique : présomption d'assurance ne signifie pas preuve du paiement de la prime.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 14–27 et 60–62 · J2 p. 37",
+      "sourceExcerpt": "Attestation : fait présumer l'assurance pour la période ; ne prouve pas le paiement de la prime (ex. chasse, responsabilité locative)."
+    },
+    {
+      "code": "VIE-007",
+      "subTheme": "Droit du contrat et documents",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment est constituée la police d'assurance et quelle règle régit l'interprétation d'une clause obscure qui y figurerait ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Elle comprend uniquement les conditions particulières, et une clause obscure entraîne sa nullité automatique",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Elle comprend le devis et l'attestation, et une clause obscure s'interprète selon l'usage de l'assureur",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Elle comprend les CG, les CP et les conventions spéciales/annexes, et une clause obscure s'interprète en faveur de l'assuré",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Elle comprend les CG et les avenants uniquement, et une clause obscure est écartée au profit du rédacteur",
+          "correct": false
+        }
+      ],
+      "explanation": "La police réunit les conditions générales (CG), les conditions particulières (CP) et les conventions spéciales ou annexes. En cas d'ambiguïté, une clause obscure s'interprète en faveur de l'assuré.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 14–27 et 60–62 · J2 p. 37",
+      "sourceExcerpt": "Police : CG + CP + conventions spéciales/annexes. Une clause obscure s'interprète en faveur de l'assuré."
+    },
+    {
+      "code": "VIE-008",
+      "subTheme": "Droit du contrat et documents",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles caractéristiques juridiques appartiennent au contrat d'assurance selon le cours ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Il est consensuel, aléatoire et onéreux",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Il est à exécution successive et de bonne foi",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Il comporte des obligations réciproques et constitue un contrat d'adhésion",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Il est conclu à titre gratuit et à exécution instantanée",
+          "correct": false
+        }
+      ],
+      "explanation": "Le contrat d'assurance présente sept caractéristiques clés : consensuel, aléatoire, onéreux, à exécution successive, de bonne foi, à obligations réciproques et contrat d'adhésion.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1 · p. 14–27 et 60–62 · J2 p. 37",
+      "sourceExcerpt": "Caractéristiques : consensuel, aléatoire, onéreux, à exécution successive, de bonne foi, obligations réciproques, contrat d'adhésion."
+    },
+    {
+      "code": "VIE-009",
+      "subTheme": "Déclaration du risque",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un assuré constate en cours de contrat une aggravation du risque ou l'apparition d'un risque nouveau. Selon quelles modalités doit-il en informer son assureur ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Par envoi recommandé sous 15 jours à compter de la connaissance de la circonstance nouvelle",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Par tout moyen sous 5 jours ouvrés à compter de la survenance de l'événement",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Par courrier simple sous 30 jours à compter de la prochaine échéance annuelle",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Par envoi recommandé sous 10 jours à compter du lendemain de l'événement",
+          "correct": false
+        }
+      ],
+      "explanation": "L'aggravation du risque ou le risque nouveau doit être déclaré par envoi recommandé dans un délai de 15 jours à compter du moment où l'assuré en a eu connaissance.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 33–40 · J2 p. 24 et 37 · J3 p. 29",
+      "sourceExcerpt": "Aggravation ou risque nouveau : envoi recommandé sous 15 jours à compter de la connaissance."
+    },
+    {
+      "code": "VIE-010",
+      "subTheme": "Déclaration du risque",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "À la suite d'une déclaration d'aggravation du risque, quelles options s'offrent à l'assureur ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Imposer immédiatement une nouvelle prime sans délai de réflexion ou prononcer la nullité rétroactive du contrat",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Maintenir le tarif pendant 15 jours, résilier avec effet à 30 jours ou suspendre les garanties sans restitution",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Appliquer d'office la règle proportionnelle de prime ou résilier immédiatement sans remboursement au prorata",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Maintenir au même tarif, résilier (effet à 10 jours, restitution prorata) ou proposer un nouveau tarif (30 jours de réflexion)",
+          "correct": true
+        }
+      ],
+      "explanation": "Face à une aggravation déclarée, l'assureur dispose de trois choix : maintenir le contrat au même tarif, résilier (effet 10 jours après notification, restitution au prorata) ou proposer un nouveau tarif en laissant 30 jours de réflexion à l'assuré.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 33–40 · J2 p. 24 et 37 · J3 p. 29",
+      "sourceExcerpt": "Assureur peut maintenir au même tarif, résilier (effet 10 jours après notification, restitution prorata) ou proposer nouvelle prime (30 jours de réflexion)."
+    },
+    {
+      "code": "VIE-011",
+      "subTheme": "Déclaration du risque",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré estime que son risque personnel a diminué et réclame une baisse de cotisation sur son contrat d'assurance vie. Que prévoit la règle sur la diminution du risque ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "L'assureur est tenu de réduire la prime sous 10 jours à compter de la demande recommandée",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "La demande de baisse de prime pour diminution du risque ne s'applique pas en assurance vie",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "En cas de refus de l'assureur, le contrat d'assurance vie est résilié avec préavis de 15 jours",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "L'assureur peut refuser uniquement si la diminution intervient avant la première échéance annuelle",
+          "correct": false
+        }
+      ],
+      "explanation": "L'assuré peut demander une diminution de prime en cas de diminution du risque, sauf en assurance vie. Hors assurance vie, en cas de refus, l'assuré peut résilier avec un préavis de 30 jours et un remboursement au prorata.",
+      "trapNote": "Exception importante : le mécanisme de baisse de prime pour diminution du risque est expressément écarté en assurance vie.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 33–40 · J2 p. 24 et 37 · J3 p. 29",
+      "sourceExcerpt": "Diminution du risque : demande de baisse de prime, sauf en assurance vie. En cas de refus, résiliation avec préavis 30 jours et remboursement au prorata."
+    },
+    {
+      "code": "VIE-012",
+      "subTheme": "Déclaration du risque",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Hors assurance vie, si l'assureur refuse la demande de baisse de prime formulée pour diminution du risque, quel recours possède l'assuré ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Résilier avec effet immédiat à réception de sa lettre, sans restitution de prime",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Résilier avec un préavis de 10 jours et une indemnité compensatrice",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Résilier avec un préavis de 30 jours et obtenir le remboursement au prorata",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Attendre la prochaine échéance annuelle en respectant un préavis de 2 mois",
+          "correct": false
+        }
+      ],
+      "explanation": "Lorsque l'assureur refuse de diminuer la prime suite à une diminution du risque (hors vie), l'assuré a la faculté de résilier le contrat avec un préavis de 30 jours et d'obtenir le remboursement de la prime au prorata.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 33–40 · J2 p. 24 et 37 · J3 p. 29",
+      "sourceExcerpt": "Diminution du risque : demande de baisse de prime, sauf en assurance vie. En cas de refus, résiliation avec préavis 30 jours et remboursement au prorata."
+    },
+    {
+      "code": "VIE-013",
+      "subTheme": "Déclaration du risque",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré envoie une lettre recommandée demandant la modification d'un contrat en cours. L'assureur ne répond pas. Que produit ce silence ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Une acceptation tacite après 10 jours de silence, le délai démarrant à 0 h le lendemain de la présentation",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Un refus tacite, car en droit des assurances le silence ne vaut jamais acceptation",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Une acceptation tacite après 15 jours de silence à compter de la date d'envoi de la lettre",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Une acceptation tacite après 30 jours de silence à compter de la signature du recommandé",
+          "correct": false
+        }
+      ],
+      "explanation": "Pour une modification demandée sur un contrat en cours par lettre recommandée, le silence de l'assureur pendant 10 jours vaut acceptation tacite ; ce délai commence à courir à 0 h le lendemain de la présentation.",
+      "trapNote": "Piège majeur entre la formation initiale du contrat (p. 2 : le silence ne vaut pas acceptation) et la modification d'un contrat en cours par recommandé (p. 3 : acceptation tacite après 10 jours de silence).",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 33–40 · J2 p. 24 et 37 · J3 p. 29",
+      "sourceExcerpt": "Modification demandée (contrat en cours) : demande par recommandé, acceptation tacite après 10 jours de silence (délai démarre à 0 h le lendemain de la présentation)."
+    },
+    {
+      "code": "VIE-014",
+      "subTheme": "Déclaration du risque",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En cas de déclaration inexacte intentionnelle (article L. 113-8) avec mauvaise foi établie, quelles sanctions s'appliquent au contrat ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "La nullité rétroactive du contrat",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "L'application de la règle proportionnelle de prime en cas de sinistre",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "La résiliation avec restitution des primes au prorata",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "La conservation des primes par l'assureur",
+          "correct": true
+        }
+      ],
+      "explanation": "Au titre de l'article L. 113-8, lorsque la mauvaise foi est établie pour une déclaration inexacte intentionnelle, le contrat est frappé de nullité rétroactive et l'assureur conserve les primes.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 33–40 · J2 p. 24 et 37 · J3 p. 29",
+      "sourceExcerpt": "Intentionnelle (L. 113-8) : mauvaise foi établie -> nullité rétroactive + conservation des primes. Inopposable aux victimes d'accidents impliquant VTM et remorques."
+    },
+    {
+      "code": "VIE-015",
+      "subTheme": "Déclaration du risque",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur impliqué dans un accident de la circulation avec son véhicule terrestre à moteur avait commis une fausse déclaration intentionnelle (L. 113-8). L'assureur peut-il opposer la nullité du contrat aux victimes de l'accident ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Oui, car la nullité rétroactive anéantit le contrat à l'égard de tous, y compris les victimes",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Non, cette nullité est inopposable aux victimes d'accidents impliquant des VTM et remorques",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Oui, sauf si l'assuré a payé la totalité de sa cotisation annuelle avant l'accident",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Non, mais uniquement si la mauvaise foi n'a pas pu être démontrée par l'assureur",
+          "correct": false
+        }
+      ],
+      "explanation": "Même lorsque la mauvaise foi est établie et que la nullité rétroactive s'applique au titre de l'article L. 113-8, cette nullité reste inopposable aux victimes d'accidents impliquant des VTM et remorques.",
+      "trapNote": "La nullité L. 113-8 a bien un effet rétroactif envers l'assuré, mais la protection des victimes d'accidents de VTM et remorques la rend inopposable à ces dernières.",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 33–40 · J2 p. 24 et 37 · J3 p. 29",
+      "sourceExcerpt": "Intentionnelle (L. 113-8) : mauvaise foi établie -> nullité rétroactive + conservation des primes. Inopposable aux victimes d'accidents impliquant VTM et remorques."
+    },
+    {
+      "code": "VIE-016",
+      "subTheme": "Déclaration du risque",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Une déclaration inexacte non intentionnelle (article L. 113-9) est découverte. Quelles conséquences varient selon que la constatation intervient avant ou après sinistre ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Avant sinistre : nullité rétroactive ; après sinistre : résiliation 10 jours après notification",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Avant sinistre : règle proportionnelle de prime ; après sinistre : maintien obligatoire au même tarif",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Avant sinistre : suspension immédiate des garanties ; après sinistre : déchéance totale du sinistre",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Avant sinistre : maintien avec majoration ou résiliation 10 jours après notification par recommandé ; après sinistre : règle proportionnelle de prime",
+          "correct": true
+        }
+      ],
+      "explanation": "Selon l'article L. 113-9 (déclaration inexacte non intentionnelle), la découverte avant sinistre ouvre le choix entre maintien avec majoration et résiliation 10 jours après notification par recommandé ; la découverte après sinistre entraîne la règle proportionnelle de prime.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1 · p. 33–40 · J2 p. 24 et 37 · J3 p. 29",
+      "sourceExcerpt": "Non intentionnelle (L. 113-9) : avant sinistre -> maintien avec majoration ou résiliation 10 jours après notification par recommandé ; après sinistre -> règle proportionnelle de prime."
+    },
+    {
+      "code": "VIE-017",
+      "subTheme": "Sinistre, franchise et prescription",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Concernant la forme et le calcul du délai de déclaration d'un sinistre, quelle proposition est exacte ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "La lettre recommandée est obligatoire, et le délai court dès le jour de survenance, date de réception retenue",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Un écrit daté et signé est imposé, et le jour déclencheur est inclus dans le décompte",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Toute forme est admise, le délai court à partir de la connaissance du sinistre (jour déclencheur exclu) et la date d'envoi est retenue",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Toute forme est admise, mais le délai expire à la date de réception effective du dossier par l'assureur",
+          "correct": false
+        }
+      ],
+      "explanation": "La déclaration de sinistre est libre dans sa forme (toute forme admise). Le délai court à compter de la connaissance du sinistre, le jour déclencheur est exclu et c'est la date d'envoi qui fait foi.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1 · p. 50–56 et 66–71 · J2 p. 37–38",
+      "sourceExcerpt": "Déclarer : toute forme admise. Délai court à partir de la connaissance du sinistre (jour déclencheur exclu, date d'envoi retenue)."
+    },
+    {
+      "code": "VIE-018",
+      "subTheme": "Sinistre, franchise et prescription",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles conditions cumulatives doivent être réunies pour que l'assureur puisse opposer la déchéance pour déclaration tardive d'un sinistre ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Une clause expresse très apparente dans le contrat",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "L'envoi préalable d'une lettre recommandée de mise en demeure de 30 jours",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "La preuve par l'assureur d'un préjudice causé par le retard",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "La démonstration d'une fausse déclaration intentionnelle au sens de L. 113-8",
+          "correct": false
+        }
+      ],
+      "explanation": "La déchéance pour retard dans la déclaration de sinistre ne peut être opposée que si le contrat comporte une clause expresse très apparente ET si l'assureur prouve que ce retard lui a causé un préjudice.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1 · p. 50–56 et 66–71 · J2 p. 37–38",
+      "sourceExcerpt": "Déchéance pour retard : suppose clause expresse très apparente ET preuve d'un préjudice pour l'assureur."
+    },
+    {
+      "code": "VIE-019",
+      "subTheme": "Sinistre, franchise et prescription",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré encourt valablement une déchéance pour déclaration tardive sur un sinistre mettant en jeu sa responsabilité civile. Quelle est la portée de cette sanction ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Elle entraîne la résiliation du contrat et libère l'assureur envers la victime tierce",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Elle affecte uniquement le sinistre en cause et demeure inopposable aux tiers en responsabilité civile",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Elle suspend l'ensemble des garanties du contrat pendant 30 jours à compter du sinistre",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Elle entraîne la nullité rétroactive du contrat avec conservation des primes payées",
+          "correct": false
+        }
+      ],
+      "explanation": "La déchéance pour retard ne touche que le sinistre concerné (le contrat n'est ni annulé ni résilié de ce seul fait) et reste inopposable aux tiers en responsabilité civile.",
+      "trapNote": "À ne pas confondre avec la nullité (qui anéantit le contrat) ni avec la suspension de garantie : la déchéance est ciblée sur le sinistre en cause et protège les tiers en RC.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1 · p. 50–56 et 66–71 · J2 p. 37–38",
+      "sourceExcerpt": "Déchéance pour retard : suppose clause expresse très apparente ET preuve d'un préjudice pour l'assureur. Affecte uniquement le sinistre en cause ; inopposable aux tiers en RC."
+    },
+    {
+      "code": "VIE-020",
+      "subTheme": "Sinistre, franchise et prescription",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un logement subit une inondation le 4 avril, constatée par l'assuré le 6 avril. L'arrêté de catastrophe naturelle (CatNat) est publié le 18 mai. Quel délai régit la déclaration au titre de la garantie CatNat ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "30 jours à compter de la publication de l'arrêté (soit à partir du 18 mai)",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "5 jours ouvrés à compter de la connaissance des dégâts (soit à partir du 6 avril)",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "30 jours à compter de la date de survenance de l'inondation (soit à partir du 4 avril)",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "15 jours à compter de la connaissance de la publication de l'arrêté",
+          "correct": false
+        }
+      ],
+      "explanation": "Pour un sinistre relevant de la garantie CatNat, le délai de déclaration indiqué en J1 est de 30 jours à compter de la publication de l'arrêté.",
+      "trapNote": "Piège sur le point de départ : pour CatNat, le délai de 30 jours ne part pas de la survenance ni de la découverte du dommage, mais de la publication de l'arrêté.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1 · p. 50–56 et 66–71 · J2 p. 37–38",
+      "sourceExcerpt": "Délais de déclaration (J1) : délai courant ≥ 5 jours ouvrés ; vol : 48 h ; mortalité du bétail : ≥ 24 h ; CatNat : 30 jours à compter de la publication de l'arrêté."
+    },
+    {
+      "code": "VIE-021",
+      "subTheme": "Sinistre, franchise et prescription",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle série associe exactement chaque catégorie de sinistre à son délai de déclaration (support J1) ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Délai courant : ≥ 2 jours ouvrés ; vol : 24 h ; mortalité du bétail : ≥ 48 h",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Délai courant : ≥ 10 jours ouvrés ; vol : 48 h ; mortalité du bétail : ≥ 5 jours",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Délai courant : ≥ 5 jours ouvrés ; vol : 5 jours ouvrés ; mortalité du bétail : ≥ 48 h",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Délai courant : ≥ 5 jours ouvrés ; vol : 48 h ; mortalité du bétail : ≥ 24 h",
+          "correct": true
+        }
+      ],
+      "explanation": "Le support J1 fixe le délai courant à au moins 5 jours ouvrés, le vol à 48 h, la mortalité du bétail à au moins 24 h et la garantie CatNat à 30 jours à compter de la publication de l'arrêté.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1 · p. 50–56 et 66–71 · J2 p. 37–38",
+      "sourceExcerpt": "Délais de déclaration (J1) : délai courant ≥ 5 jours ouvrés ; vol : 48 h ; mortalité du bétail : ≥ 24 h ; CatNat : 30 jours à compter de la publication de l'arrêté."
+    },
+    {
+      "code": "VIE-022",
+      "subTheme": "Sinistre, franchise et prescription",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un contrat comporte une franchise de 300 €. L'assuré subit un dommage garanti de 1 200 €. Quelle indemnité perçoit-il selon que cette franchise est absolue ou relative ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "1 200 € en franchise absolue et 900 € en franchise relative",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "900 € dans les deux cas, la différence ne jouant que sous 300 €",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "900 € en franchise absolue et 1 200 € en franchise relative",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "300 € en franchise absolue et 900 € en franchise relative",
+          "correct": false
+        }
+      ],
+      "explanation": "La franchise absolue reste déduite dès lors que le dommage dépasse la franchise (1 200 € − 300 € = 900 €). La franchise relative écarte la prise en charge sous le seuil mais cesse de s'appliquer au-delà : l'indemnité est donc intégrale (1 200 €).",
+      "trapNote": "Confusion très fréquente : contrairement à l'intuition du mot « absolue », c'est bien la franchise absolue qui est toujours déduite au-delà du seuil, alors que la franchise relative s'efface au-delà du seuil.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1 · p. 50–56 et 66–71 · J2 p. 37–38",
+      "sourceExcerpt": "Franchise absolue (déduite si dommage > franchise) vs franchise relative (écarte prise en charge sous le seuil et cesse de s'appliquer au-delà)."
+    },
+    {
+      "code": "VIE-023",
+      "subTheme": "Sinistre, franchise et prescription",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon le support, sous quelles formes une franchise peut-elle être exprimée ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "En euros ou en pourcentage",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "En jours",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "En nombre de contrats détenus",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "En distance",
+          "correct": true
+        }
+      ],
+      "explanation": "Une franchise peut s'exprimer en euros, en jours, en distance ou en pourcentage.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1 · p. 50–56 et 66–71 · J2 p. 37–38",
+      "sourceExcerpt": "Exprimable en euros, jours, distance ou pourcentage."
+    },
+    {
+      "code": "VIE-024",
+      "subTheme": "Sinistre, franchise et prescription",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel est le délai de prescription de principe pour les actions dérivant du contrat d'assurance, et quel en est le point de départ ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "5 ans à compter de la date d'effet du contrat",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "2 ans à compter de l'événement qui donne naissance à l'action",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "3 ans à compter de la résiliation ou de l'échéance principale",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "1 an à compter de la déclaration du sinistre à l'assureur",
+          "correct": false
+        }
+      ],
+      "explanation": "La prescription de principe des actions dérivant du contrat d'assurance est de 2 ans à compter de l'événement qui leur donne naissance.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J1 · p. 50–56 et 66–71 · J2 p. 37–38",
+      "sourceExcerpt": "Prescription : 2 ans de principe pour les actions dérivant du contrat d'assurance, à compter de l'événement qui leur donne naissance."
+    },
+    {
+      "code": "VIE-025",
+      "subTheme": "Tarification, prime et impayé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment s'articulent les composantes tarifaires de la prime pure jusqu'à la prime totale TTC ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Prime pure (fréquence × coût moyen) + rémunération intermédiaire et frais de gestion = prime nette HT ; + taxes et contributions = prime totale TTC",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Prime pure (taxes + frais de gestion) + coût moyen = prime nette HT ; + rémunération intermédiaire = prime totale TTC",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Prime pure (fréquence × coût moyen) + taxes et contributions = prime nette HT ; + frais de gestion = prime totale TTC",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Prime nette HT (fréquence × coût moyen) + rémunération intermédiaire = prime pure ; + taxes = prime totale TTC",
+          "correct": false
+        }
+      ],
+      "explanation": "La prime pure (fréquence × coût moyen) augmentée de la rémunération de l'intermédiaire et des frais de gestion donne la prime nette HT ; l'ajout des taxes et contributions donne la prime totale TTC.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1 · p. 43–48 · J2 p. 30 · J3 p. 69–70 et 76",
+      "sourceExcerpt": "Prime pure (fréquence × coût moyen) -> Prime nette HT (+ rémunération intermédiaire + frais gestion) -> Prime totale TTC (+ taxes et contributions)."
+    },
+    {
+      "code": "VIE-026",
+      "subTheme": "Tarification, prime et impayé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles sont les deux caractéristiques de principe du paiement de la prime rappelées dans le support ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Payable à terme échu et quérable",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Payable d'avance et quérable",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Payable à terme échu et portable",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Payable d'avance et portable",
+          "correct": true
+        }
+      ],
+      "explanation": "La prime d'assurance est juridiquement payable d'avance et portable (c'est à l'assuré de la faire parvenir à l'assureur).",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1 · p. 43–48 · J2 p. 30 · J3 p. 69–70 et 76",
+      "sourceExcerpt": "Prime payable d'avance et portable."
+    },
+    {
+      "code": "VIE-027",
+      "subTheme": "Tarification, prime et impayé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En assurance non-vie (J1), une échéance du 1er avril reste impayée. L'assureur envoie la lettre recommandée de mise en demeure le 11 avril (J+10). À partir de quand les garanties sont-elles suspendues en l'absence de paiement ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "30 jours après la date d'échéance impayée du 1er avril",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "30 jours après l'envoi de la lettre recommandée de mise en demeure",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "10 jours après l'envoi de la lettre recommandée de mise en demeure",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "40 jours après l'envoi de la lettre recommandée de mise en demeure",
+          "correct": false
+        }
+      ],
+      "explanation": "En cas d'impayé non-vie, l'assureur peut envoyer la lettre recommandée de mise en demeure à J+10 après l'échéance ; la suspension de la garantie intervient ensuite 30 jours après l'envoi de cette lettre.",
+      "trapNote": "Attention au point de départ : les 30 jours de suspension (et les 40 jours de résiliation) se comptent à partir de l'ENVOI de la lettre recommandée, pas à partir de l'échéance initiale.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1 · p. 43–48 · J2 p. 30 · J3 p. 69–70 et 76",
+      "sourceExcerpt": "Impayé Assurance non-vie (J1) : Échéance impayée -> J+10 : lettre recommandée de mise en demeure -> Envoi + 30 j : garantie suspendue (contrat subsiste) -> Envoi + 40 j : résiliation au plus tôt si volonté exprimée dans la lettre."
+    },
+    {
+      "code": "VIE-028",
+      "subTheme": "Tarification, prime et impayé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En assurance non-vie, au bout de 30 jours après l'envoi d'une mise en demeure pour impayé, quel est l'état juridique du contrat ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Le contrat est automatiquement résilié et la cotisation est remboursée au prorata",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Le contrat est frappé de nullité rétroactive avec conservation des primes",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "La garantie est suspendue mais le contrat subsiste jusqu'à une éventuelle résiliation au plus tôt à Envoi + 40 jours",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "La garantie reste intégralement acquise jusqu'au 40e jour suivant l'envoi de la lettre",
+          "correct": false
+        }
+      ],
+      "explanation": "À Envoi + 30 jours, seule la garantie est suspendue tandis que le contrat subsiste. La résiliation ne peut intervenir au plus tôt qu'à Envoi + 40 jours, et uniquement si l'assureur en a exprimé la volonté dans la lettre de mise en demeure.",
+      "trapNote": "Ne pas confondre suspension de garantie (Envoi + 30 j : le contrat subsiste) et résiliation du contrat (au plus tôt Envoi + 40 j).",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1 · p. 43–48 · J2 p. 30 · J3 p. 69–70 et 76",
+      "sourceExcerpt": "Envoi + 30 j : garantie suspendue (contrat subsiste) -> Envoi + 40 j : résiliation au plus tôt si volonté exprimée dans la lettre."
+    },
+    {
+      "code": "VIE-029",
+      "subTheme": "Tarification, prime et impayé",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance non-vie, quels effets juridiques s'attachent à la mise en demeure pour impayé et à la période de suspension ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "La mise en demeure entraîne la fin immédiate du contrat dès son dépôt postal",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "La mise en demeure fait courir les intérêts légaux",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "La suspension prive systématiquement les victimes et ayants droit de toute protection",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "La mise en demeure interrompt la prescription, et les victimes et ayants droit bénéficient d'une protection lors de la suspension",
+          "correct": true
+        }
+      ],
+      "explanation": "La lettre recommandée de mise en demeure fait courir les intérêts légaux et interrompt la prescription. De plus, le support rappelle la protection des victimes et ayants droit lors de la suspension.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1 · p. 43–48 · J2 p. 30 · J3 p. 69–70 et 76",
+      "sourceExcerpt": "Mise en demeure fait courir intérêts légaux et interrompt la prescription ; protection des victimes et ayants droit lors de la suspension."
+    },
+    {
+      "code": "VIE-030",
+      "subTheme": "Tarification, prime et impayé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour que la résiliation d'un contrat non-vie pour impayé puisse intervenir au plus tôt à Envoi + 40 jours, quelle condition doit être remplie dans la lettre recommandée de mise en demeure ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "L'assureur doit y avoir exprimé sa volonté de résilier le contrat",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "L'assuré doit avoir signé un accusé d'acceptation de résiliation sous 10 jours",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "L'assureur doit y annexer un nouveau devis tarifé avec majoration",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "La lettre doit avoir été envoyée avant la date d'échéance principale",
+          "correct": false
+        }
+      ],
+      "explanation": "La résiliation pour impayé à Envoi + 40 jours au plus tôt suppose que la volonté de résilier ait été exprimée dans la lettre recommandée de mise en demeure.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1 · p. 43–48 · J2 p. 30 · J3 p. 69–70 et 76",
+      "sourceExcerpt": "Envoi + 40 j : résiliation au plus tôt si volonté exprimée dans la lettre."
+    },
+    {
+      "code": "VIE-031",
+      "subTheme": "Tarification, prime et impayé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un souscripteur cesse de régler les primes de son contrat d'assurance vie. L'assureur peut-il engager une action en poursuite de paiement comme en assurance non-vie ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Oui, dès l'expiration du délai de 30 jours suivant la mise en demeure",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Oui, uniquement si le contrat comporte une provision mathématique insuffisante",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Oui, après avis préalable au notaire ou au bénéficiaire désigné",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Non, en assurance vie les versements sont facultatifs et l'assureur n'a pas d'action en poursuite de paiement",
+          "correct": true
+        }
+      ],
+      "explanation": "Contrairement à l'assurance non-vie, les versements en assurance vie sont facultatifs : l'assureur ne peut donc pas poursuivre judiciairement le souscripteur en paiement des primes.",
+      "trapNote": "Différence fondamentale entre non-vie (prime exigible) et vie (versements facultatifs, aucune poursuite en paiement).",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1 · p. 43–48 · J2 p. 30 · J3 p. 69–70 et 76",
+      "sourceExcerpt": "Impayé Assurance vie : versements facultatifs, sans poursuite de paiement."
+    },
+    {
+      "code": "VIE-032",
+      "subTheme": "Tarification, prime et impayé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En assurance vie, après 10 jours d'impayé, envoi d'une lettre recommandée et expiration du délai de 40 jours à compter de l'envoi, quel est le sort du contrat selon la provision mathématique ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Dans tous les cas, les garanties sont simplement suspendues pendant 30 jours supplémentaires",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Sans provision suffisante : réduction du capital ; avec provision suffisante : résiliation immédiate",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Sans provision suffisante : résiliation ; avec provision suffisante : le texte parle de rachat et le schéma mentionne la réduction du capital",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Sans provision suffisante : nullité rétroactive ; avec provision suffisante : maintien au même tarif",
+          "correct": false
+        }
+      ],
+      "explanation": "À l'issue du délai de 40 jours après l'envoi de la lettre recommandée (elle-même envoyée après 10 jours d'impayé), le contrat est résilié si la provision mathématique est insuffisante ; si elle est suffisante, le texte évoque le rachat tandis que le schéma mentionne la réduction du capital.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J1 · p. 43–48 · J2 p. 30 · J3 p. 69–70 et 76",
+      "sourceExcerpt": "Après 10 jours d'impayé -> lettre recommandée -> délai 40 jours à compter de l'envoi. Sans provision mathématique suffisante : résiliation. Avec provision suffisante : texte parle de rachat, schéma mentionne réduction du capital."
+    },
+    {
+      "code": "VIE-033",
+      "subTheme": "Résiliation : cadre juridique",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le cadre de la résiliation à l'échéance annuelle (article L. 113-12), quelles règles s'appliquent au préavis et à la résiliation à l'initiative de l'assureur ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Préavis d'au moins 1 mois avant l'échéance, et dispense totale de motivation pour l'assureur",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Préavis d'au moins 2 mois avant l'échéance, et l'assureur doit motiver la résiliation d'un particulier hors activité professionnelle",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Préavis d'au moins 3 mois avant l'échéance, et motivation obligatoire uniquement pour les professionnels",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Préavis de 20 jours avant l'échéance, avec restitution d'une indemnité forfaitaire par l'assureur",
+          "correct": false
+        }
+      ],
+      "explanation": "Au titre de l'article L. 113-12, la résiliation à l'échéance annuelle impose un préavis d'au moins 2 mois avant l'échéance, et l'assureur doit motiver sa décision lorsqu'il résilie un particulier hors activité professionnelle.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–48 · J2 p. 9–24 · J3 p. 43 et 53",
+      "sourceExcerpt": "Échéance annuelle (L. 113-12) : préavis ≥ 2 mois avant échéance. Assureur motive résiliation d'un particulier hors activité pro."
+    },
+    {
+      "code": "VIE-034",
+      "subTheme": "Résiliation : cadre juridique",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Au titre de la loi Chatel (L. 113-15-1), un avis d'échéance mentionnant la faculté de résiliation est envoyé 10 jours avant la date limite de dénonciation. De quel droit dispose l'assuré ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Il dispose d'un délai de 20 jours à compter de l'envoi de l'avis pour résilier",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Il peut résilier à tout moment sans pénalité jusqu'à l'échéance suivante",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Il dispose d'un délai de 15 jours à compter de la réception de l'avis pour résilier",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Il dispose d'un délai de 1 mois à compter de la date d'échéance principale",
+          "correct": false
+        }
+      ],
+      "explanation": "Lorsque l'avis d'échéance est envoyé moins de 15 jours avant la date limite (ou après celle-ci), l'assuré bénéficie de 20 jours depuis l'envoi de l'avis pour résilier. La résiliation à tout moment sans pénalité s'applique uniquement si l'information fait défaut.",
+      "trapNote": "Ne pas confondre les deux cas Chatel : avis envoyé tardivement (< 15 jours avant date limite ou après) = 20 jours depuis l'envoi ; absence totale d'information = résiliation à tout moment sans pénalité.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–48 · J2 p. 9–24 · J3 p. 43 et 53",
+      "sourceExcerpt": "Chatel (L. 113-15-1) : avis envoyé < 15 jours avant date limite ou après -> assuré a 20 jours depuis envoi de l'avis. Si info fait défaut -> résiliation à tout moment sans pénalité."
+    },
+    {
+      "code": "VIE-035",
+      "subTheme": "Résiliation : cadre juridique",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le cadre de la loi Hamon / RIA (L. 113-15-2), quelles règles encadrent les assurances obligatoires des particuliers hors activité professionnelle (auto, moto, risque locatif) ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "L'assuré doit résilier lui-même avant de souscrire, avec effet immédiat dès réception",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Le droit n'est acquis qu'après 2 ans, avec un préavis de 2 mois avant l'échéance",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Le nouvel assureur résilie, et la résiliation prend effet 10 jours après notification",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Le nouvel assureur procède à la résiliation, droit acquis après 1 an, avec effet 1 mois après notification",
+          "correct": true
+        }
+      ],
+      "explanation": "En loi Hamon (L. 113-15-2), pour les particuliers hors pro (auto, moto, habitation, risque locatif), le droit est acquis après 1 an (J3 compte depuis la signature/engagement formel), le nouvel assureur résilie en assurance obligatoire et la résiliation prend effet 1 mois après notification.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–48 · J2 p. 9–24 · J3 p. 43 et 53",
+      "sourceExcerpt": "Hamon / RIA (L. 113-15-2) : particuliers hors pro (auto, moto, habitation, risque locatif). En assurance obligatoire, nouvel assureur résilie. Droit acquis après 1 an (J3 compte depuis signature/engagement formel). Effet 1 mois après notification."
+    },
+    {
+      "code": "VIE-036",
+      "subTheme": "Résiliation : cadre juridique",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour une résiliation fondée sur un changement de circonstances personnelles (article L. 113-16) ayant un lien justifié avec le risque, quels délais et conséquences financières s'appliquent ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Demande sous 1 mois, effet à réception, avec indemnité forfaitaire de résiliation",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Demande sous 15 jours, effet 10 jours après notification, sans restitution de prime",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Demande sous 3 mois, effet 1 mois après notification, restitution au prorata et sans indemnité",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Demande sous 2 mois, effet à l'échéance annuelle suivante, avec remboursement intégral",
+          "correct": false
+        }
+      ],
+      "explanation": "L'article L. 113-16 prévoit une demande dans les 3 mois suivant l'événement (à condition de justifier d'un lien avec le risque), un effet 1 mois après la notification, la restitution de la prime au prorata et l'absence d'indemnité.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–48 · J2 p. 9–24 · J3 p. 43 et 53",
+      "sourceExcerpt": "Circonstances personnelles (L. 113-16) : domicile, situation/régime matrimonial, profession, retraite, cessation définitive d'activité (lien avec risque justifié). Demande sous 3 mois, effet 1 mois après notification, restitution prorata, sans indemnité."
+    },
+    {
+      "code": "VIE-037",
+      "subTheme": "Résiliation : cadre juridique",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels événements peuvent ouvrir droit à une résiliation au titre de l'article L. 113-16 (sous réserve d'un lien justifié avec le risque) ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Un changement de domicile",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Un changement de situation ou de régime matrimonial",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Un changement de profession, un départ à la retraite ou une cessation définitive d'activité",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Une majoration tarifaire résultant uniquement d'un malus",
+          "correct": false
+        }
+      ],
+      "explanation": "Les circonstances personnelles visées par l'article L. 113-16 sont le domicile, la situation ou le régime matrimonial, la profession, la retraite et la cessation définitive d'activité, dès lors qu'un lien avec le risque est justifié.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–48 · J2 p. 9–24 · J3 p. 43 et 53",
+      "sourceExcerpt": "Circonstances personnelles (L. 113-16) : domicile, situation/régime matrimonial, profession, retraite, cessation définitive d'activité (lien avec risque justifié)."
+    },
+    {
+      "code": "VIE-038",
+      "subTheme": "Résiliation : cadre juridique",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "En assurance automobile, dans quelles conditions l'assureur peut-il résilier après sinistre au titre de l'article R. 113-10 ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Pour tout sinistre matériel sans clause expresse, avec notification sous 3 mois et prise d'effet 10 jours après",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Clause expresse et décision motivée (alcool, stupéfiants, suspension ≥ 1 mois ou annulation), notifiée sous 1 mois (effet à 1 mois)",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Uniquement en cas d'annulation définitive du permis, avec notification sous 15 jours et prise d'effet immédiate à réception",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Dès une suspension de permis de 15 jours avec clause expresse, notifiée sous 2 mois sans faculté de résilier les autres contrats",
+          "correct": false
+        }
+      ],
+      "explanation": "La résiliation après sinistre (R. 113-10) requiert en dommages une clause expresse et une décision motivée ; en auto, elle vise l'alcool, les stupéfiants ou une infraction suivie d'une suspension de permis d'au moins 1 mois ou d'une annulation. La notification intervient dans le mois de connaissance du sinistre, avec effet 1 mois après notification, et l'assuré peut ensuite demander la fin de ses autres contrats.",
+      "trapNote": "Double piège sur les seuils : la suspension de permis requise en auto est d'au moins 1 mois (ou annulation), et les deux délais (notification après connaissance + prise d'effet) sont chacun de 1 mois.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–48 · J2 p. 9–24 · J3 p. 43 et 53",
+      "sourceExcerpt": "Après sinistre (R. 113-10) : en dommages, clause expresse et décision motivée. En auto : alcool, stupéfiants ou infraction suivie suspension ≥ 1 mois ou annulation permis. Notification dans le mois de connaissance du sinistre, effet 1 mois après notification. Assuré peut ensuite demander fin de ses autres contrats."
+    },
+    {
+      "code": "VIE-039",
+      "subTheme": "Résiliation : cadre juridique",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quels contrats restent EXCLUS de l'extension de la loi Hamon à l'assurance dommages issue de l'engagement France Assureurs du 1er juillet 2023 ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "La complémentaire santé",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "L'assurance scolaire et l'assurance chasse",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "L'assurance habitation des particuliers hors activité professionnelle",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "La navigation de plaisance et les EDPM non motorisés",
+          "correct": true
+        }
+      ],
+      "explanation": "L'engagement France Assureurs du 1er juillet 2023 étend la résiliation infra-annuelle à l'assurance dommages, à l'exception des contrats suivants : scolaire, chasse, navigation de plaisance et EDPM non motorisés. La santé est déjà éligible à la RIA depuis décembre 2020.",
+      "trapNote": "Piège sur les 4 exclusions exactes de l'engagement France Assureurs : scolaire, chasse, navigation de plaisance et EDPM non motorisés (bien noter « non motorisés »).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–48 · J2 p. 9–24 · J3 p. 43 et 53",
+      "sourceExcerpt": "Extension Hamon : engagement France Assureurs depuis 1er juillet 2023 à l'assurance dommages (sauf scolaire, chasse, navigation de plaisance, EDPM non motorisés). Santé éligible à la RIA depuis décembre 2020."
+    },
+    {
+      "code": "VIE-040",
+      "subTheme": "Résiliation : cadre juridique",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles dates jalonnent l'éligibilité de l'assurance santé à la RIA et l'engagement France Assureurs d'extension Hamon à l'assurance dommages ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Santé éligible à la RIA depuis décembre 2020 ; engagement France Assureurs depuis le 1er juillet 2023",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Santé éligible à la RIA depuis juillet 2023 ; engagement France Assureurs depuis décembre 2020",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Santé éligible à la RIA depuis le 1er janvier 2022 ; engagement France Assureurs depuis le 1er avril 2023",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Santé éligible à la RIA depuis octobre 2021 ; engagement France Assureurs depuis janvier 2024",
+          "correct": false
+        }
+      ],
+      "explanation": "L'assurance santé est éligible à la résiliation infra-annuelle (RIA) depuis décembre 2020, et l'engagement France Assureurs étendant Hamon à l'assurance dommages s'applique depuis le 1er juillet 2023.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–48 · J2 p. 9–24 · J3 p. 43 et 53",
+      "sourceExcerpt": "Extension Hamon : engagement France Assureurs depuis 1er juillet 2023 à l'assurance dommages (sauf scolaire, chasse, navigation de plaisance, EDPM non motorisés). Santé éligible à la RIA depuis décembre 2020."
+    },
+    {
+      "code": "VIE-041",
+      "subTheme": "Traitement Macif de la résiliation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Lors du transfert d'un bien par vente, succession ou donation (hors règles spécifiques VTM), comment s'articulent les facultés de résiliation de l'acquéreur/héritier et de l'assureur ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Le contrat prend fin de plein droit le jour de la vente, sans transfert à l'acquéreur",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "L'acquéreur ou l'héritier doit respecter un préavis de 10 jours, tandis que l'assureur résilie à effet immédiat",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Le contrat est transféré de plein droit ; l'acquéreur/héritier résilie avec effet à réception, tandis que l'assureur a 3 mois avec effet 10 jours après notification",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Les deux parties disposent d'un délai commun de 1 mois avec prise d'effet 1 mois après notification",
+          "correct": false
+        }
+      ],
+      "explanation": "Sauf règles spécifiques VTM, le contrat est transféré de plein droit en cas de vente, succession ou donation. L'acquéreur ou l'héritier peut résilier avec effet à réception ; l'assureur dispose d'un délai de 3 mois avec effet 10 jours après notification.",
+      "trapNote": "Ne pas inverser les effets : effet à réception pour l'acquéreur/héritier, mais délai de 3 mois et effet à 10 jours après notification pour l'assureur.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–46 · J2 p. 21–24 · J3 p. 43–48",
+      "sourceExcerpt": "Transfert d'un bien (vente, succession, donation) : transfert de plein droit du contrat (sauf règles spécifiques VTM). Acquéreur/héritier : effet à réception. Assureur : délai 3 mois, effet 10 jours après notification."
+    },
+    {
+      "code": "VIE-042",
+      "subTheme": "Traitement Macif de la résiliation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En cas de perte totale du bien assuré, à quel moment et selon quel mécanisme le contrat prend-il fin ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Après un préavis de 10 jours suivant la déclaration de sinistre",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Un mois après la notification recommandée adressée par l'assureur",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "À l'échéance annuelle suivante, avec suspension des garanties entre-temps",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "De plein droit à la date de l'événement",
+          "correct": true
+        }
+      ],
+      "explanation": "La perte totale du bien assuré entraîne la fin de plein droit du contrat à la date de l'événement.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–46 · J2 p. 21–24 · J3 p. 43–48",
+      "sourceExcerpt": "Perte totale du bien : fin de plein droit à la date de l'événement."
+    },
+    {
+      "code": "VIE-043",
+      "subTheme": "Traitement Macif de la résiliation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré constate une hausse de sa prime automobile qui résulte exclusivement de l'application d'un malus et demande la résiliation pour majoration de prime. Cette demande est-elle recevable à ce titre ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Non, la résiliation pour majoration de prime s'applique hors malus",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Oui, dès lors que la demande est formulée dans le mois de connaissance de la hausse",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Oui, mais la prise d'effet est repoussée à 3 mois au lieu de 1 mois",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Non, car la majoration de prime n'est jamais un motif de résiliation en cours de contrat",
+          "correct": false
+        }
+      ],
+      "explanation": "L'assuré peut résilier pour majoration de prime (demande dans le mois de connaissance, effet 1 mois après la demande), mais expressément hors malus.",
+      "trapNote": "La hausse tarifaire liée au malus est expressément exclue du motif de résiliation pour majoration de prime.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–46 · J2 p. 21–24 · J3 p. 43–48",
+      "sourceExcerpt": "Majoration de prime (hors malus) : demande assuré dans le mois de connaissance, effet 1 mois après demande (même délai pour autres contrats après résiliation sinistre par assureur)."
+    },
+    {
+      "code": "VIE-044",
+      "subTheme": "Traitement Macif de la résiliation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "L'assureur a résilié le contrat habitation d'un assuré après sinistre. Dans quel délai l'assuré peut-il demander la résiliation de ses autres contrats, et quand prend-elle effet ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Demande sous 3 mois après la notification, avec effet 10 jours après la demande",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Demande dans le mois de connaissance, avec effet 1 mois après la demande",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Demande sous 20 jours à compter de l'envoi, avec effet à réception",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Demande sous 15 jours à compter du sinistre, avec effet 2 mois après la demande",
+          "correct": false
+        }
+      ],
+      "explanation": "La résiliation des autres contrats par l'assuré après résiliation pour sinistre par l'assureur obéit au même délai que la majoration de prime hors malus : demande dans le mois de connaissance et effet 1 mois après la demande.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–46 · J2 p. 21–24 · J3 p. 43–48",
+      "sourceExcerpt": "Majoration de prime (hors malus) : demande assuré dans le mois de connaissance, effet 1 mois après demande (même délai pour autres contrats après résiliation sinistre par assureur)."
+    },
+    {
+      "code": "VIE-045",
+      "subTheme": "Traitement Macif de la résiliation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En cas de retrait d'agrément de l'assureur, à quelle date les contrats cessent-ils de produire effet ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Le jour même de la décision de retrait d'agrément",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Le 30e jour suivant la notification individuelle aux assurés",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Le 40e jour suivant la publication au Journal officiel (JO)",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "À l'échéance annuelle suivante la publication au JO",
+          "correct": false
+        }
+      ],
+      "explanation": "En cas de retrait d'agrément, les contrats prennent fin le 40e jour suivant la publication de la décision au Journal officiel.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–46 · J2 p. 21–24 · J3 p. 43–48",
+      "sourceExcerpt": "Retrait d'agrément : 40e jour suivant publication au JO."
+    },
+    {
+      "code": "VIE-046",
+      "subTheme": "Traitement Macif de la résiliation",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le circuit téléphonique Macif (J3), quelles actions systématiques doit accomplir le conseiller face à toute demande de résiliation ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Créer une instance sous Host et saisir une note NDECES",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Transférer immédiatement l'appel vers ECP sans échanger sur les garanties",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Exiger une lettre recommandée préalable avant toute trace dans le dossier",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Mener une action de défense portefeuille et enregistrer une note NINFOSOC",
+          "correct": true
+        }
+      ],
+      "explanation": "Selon la procédure du circuit téléphonique Macif (J3), toute demande de résiliation donne lieu à une défense portefeuille ainsi qu'à la saisie d'une note NINFOSOC.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–46 · J2 p. 21–24 · J3 p. 43–48",
+      "sourceExcerpt": "Circuit téléphonique Macif (J3) : toute demande donne lieu à défense portefeuille + note NINFOSOC."
+    },
+    {
+      "code": "VIE-047",
+      "subTheme": "Traitement Macif de la résiliation",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Selon les règles Macif (J3), dans quelles situations le motif « déménagement » est-il ÉCARTÉ pour obtenir la résiliation du contrat ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Pour un contrat auto en cas de déménagement dans la même commune",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Pour un contrat auto en cas de changement de commune avec demande écrite justifiée",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Pour un contrat Garantie Accident (risque non modifié)",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Pour un contrat Sociétaire Non Occupant ou Navigation de Plaisance",
+          "correct": true
+        }
+      ],
+      "explanation": "Le motif de déménagement est écarté pour le contrat auto lorsque le changement d'adresse a lieu dans la même commune, ainsi que pour les contrats Garantie Accident, Sociétaire Non Occupant et Navigation de Plaisance car le risque n'est pas modifié.",
+      "trapNote": "Un déménagement n'ouvre pas systématiquement droit à résiliation : il faut une incidence sur le risque, d'où l'exclusion du déménagement intra-communal en auto et des contrats GA, SNO et Navigation de Plaisance.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J1 · p. 35–37 et 45–46 · J2 p. 21–24 · J3 p. 43–48",
+      "sourceExcerpt": "Déménagement et contrat auto (J3) : motif écarté si changement dans la même commune ; également écarté pour Garantie Accident, Sociétaire Non Occupant et Navigation de Plaisance (risque non modifié)."
+    },
+    {
+      "code": "VIE-048",
+      "subTheme": "Événements de vie et dossier sociétaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un sociétaire informe la Macif qu'il emménage dans un nouveau logement dans 10 jours. Comment mettre à jour son adresse dans le dossier ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Modifier uniquement le contrat habitation et attendre l'échéance annuelle pour l'adresse statutaire",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Mettre à jour l'habitation et l'adresse statutaire (résidence principale), et saisir une adresse future car le changement intervient à plus de 48 h",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Refuser toute saisie anticipée et inviter le sociétaire à rappeler le jour même du déménagement",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Saisir une adresse future uniquement si le déménagement intervient à plus de 30 jours",
+          "correct": false
+        }
+      ],
+      "explanation": "En cas de déménagement, il convient de mettre à jour le contrat habitation ainsi que l'adresse statutaire (qui correspond à la résidence principale), et de saisir une adresse future lorsque le changement a lieu à plus de 48 h.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J3 · p. 8–27 et 47 · J2 p. 17–23",
+      "sourceExcerpt": "Déménagement : mettre à jour habitation et adresse statutaire (= résidence principale). Saisir adresse future si changement à plus de 48 h."
+    },
+    {
+      "code": "VIE-049",
+      "subTheme": "Événements de vie et dossier sociétaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire change de commune, conteste la hausse tarifaire sur son contrat automobile et annonce son intention de résilier. Quelle conduite doit tenir le conseiller Macif ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Modifier le lieu de garage de tous les véhicules malgré la contestation, adresser le mémo véhicule assuré et résilier à J+30 après écrit justifié",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Conserver l'ancien lieu de garage pendant 30 jours en attendant la contestation tarifaire, puis résilier dès réception de l'appel téléphonique",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Modifier uniquement le lieu de garage du véhicule principal, adresser un avenant tarifaire et résilier immédiatement sur simple demande orale",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Suspendre les garanties auto dès le déménagement jusqu'à réception du justificatif de domicile, puis résilier avec effet rétroactif à J+10",
+          "correct": false
+        }
+      ],
+      "explanation": "Lors d'un changement de commune, le conseiller doit impérativement modifier le lieu de garage de TOUS les véhicules, même en cas de contestation du tarif, adresser le mémo véhicule assuré, et la résiliation ne prend effet qu'à J+30 après réception de la demande écrite justifiée.",
+      "trapNote": "Piège opérationnel Macif : la contestation tarifaire ne dispense jamais de mettre à jour le lieu de garage de tous les véhicules.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J3 · p. 8–27 et 47 · J2 p. 17–23",
+      "sourceExcerpt": "Changement de commune : modifier lieu de garage de TOUS les véhicules même si tarif contesté ; adresser mémo véhicule assuré ; résiliation à J+30 après réception demande écrite justifiée."
+    },
+    {
+      "code": "VIE-050",
+      "subTheme": "Événements de vie et dossier sociétaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un couple est en instance de divorce. Le conjoint non souscripteur, qui conserve le logement familial, appelle pour résilier le contrat habitation à la place du souscripteur. Quelle règle Macif s'applique ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Le conjoint occupant peut résilier le contrat au nom du souscripteur, ce qui entraîne la fin immédiate de sa propre couverture habitation",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Le conseiller procède directement au transfert unilatéral du contrat habitation au nom du conjoint qui demeure dans le logement familial",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Il garde sa couverture mais ne résilie pas pour le souscripteur ; pas d'acte unilatéral, proposer une assurance à son nom avant l'avenant",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "La garantie cesse de plein droit dès l'instance de divorce, et le souscripteur doit adresser une lettre recommandée avec préavis de 2 mois",
+          "correct": false
+        }
+      ],
+      "explanation": "En instance de divorce, le conjoint qui conserve le logement familial reste couvert et ne peut pas résilier pour le souscripteur. Aucune résiliation ni transfert unilatéral n'est effectué : on lui propose une assurance à son nom avant l'avenant du souscripteur.",
+      "trapNote": "Ne jamais procéder à une résiliation ou un transfert unilatéral à la demande du conjoint non souscripteur : proposer d'abord une assurance à son nom avant l'avenant du souscripteur.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J3 · p. 8–27 et 47 · J2 p. 17–23",
+      "sourceExcerpt": "Séparation / divorce : en instance de divorce, le conjoint qui conserve le logement familial conserve sa couverture ; il ne résilie pas pour le souscripteur ; pas de résiliation/transfert unilatéral. Proposer assurance à son nom avant l'avenant du souscripteur."
+    },
+    {
+      "code": "VIE-051",
+      "subTheme": "Événements de vie et dossier sociétaire",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles conditions doivent être réunies pour qu'un sociétaire partant à l'étranger puisse rester en portefeuille à la Macif ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Disposer d'une adresse postale en France métropolitaine",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Disposer d'un compte prélevé situé en zone SEPA",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Régler l'intégralité des cotisations en espèces via EFICASH",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Limiter obligatoirement son séjour à moins de 30 jours",
+          "correct": false
+        }
+      ],
+      "explanation": "Pour demeurer en portefeuille lors d'un départ à l'étranger, le sociétaire doit conserver une adresse postale en France métropolitaine et un compte prélevé en zone SEPA.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J3 · p. 8–27 et 47 · J2 p. 17–23",
+      "sourceExcerpt": "Départ à l'étranger : pour rester en portefeuille, adresse postale en France métropolitaine et compte prélevé en zone SEPA ; traitement varie autour du seuil de 3 mois de séjour."
+    },
+    {
+      "code": "VIE-052",
+      "subTheme": "Événements de vie et dossier sociétaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En cas de décès d'un sociétaire, quelles règles régissent le sort des assurances attachées aux biens, l'intervention du notaire et la résiliation après attribution définitive ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Les assurances prennent fin au jour du décès ; le notaire est systématique et les héritiers ont 1 mois pour souscrire un nouveau contrat",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Elles passent à la succession ; un notaire est exigé pour tout contrat auto et la résiliation s'effectue sous 1 mois avec effet immédiat",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Elles sont suspendues pendant 40 jours à compter du décès, puis résiliées de plein droit sauf intervention du notaire avant l'échéance",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Elles passent à la succession ; notaire si immobilier/testament/donation entre époux ; résiliation sous 3 mois après attribution définitive (préavis 10 jours)",
+          "correct": true
+        }
+      ],
+      "explanation": "Au décès, les assurances attachées aux biens sont transmises à la succession. Le notaire intervient s'il y a bien immobilier, testament ou donation entre époux. La résiliation peut être demandée sous 3 mois après l'attribution définitive des biens, avec un préavis de 10 jours.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J3 · p. 8–27 et 47 · J2 p. 17–23",
+      "sourceExcerpt": "Décès : assurances attachées aux biens passent à la succession ; notaire si immobilier/testament/donation entre époux ; résiliation possible sous 3 mois après attribution définitive des biens, préavis 10 jours."
+    },
+    {
+      "code": "VIE-053",
+      "subTheme": "Événements de vie et dossier sociétaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Lors du premier traitement d'un décès à la Macif, quelles sont les deux exceptions prévues concernant l'arrêt du prélèvement bancaire et la saisie de la note NDECES ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Le prélèvement est toujours maintenu 3 mois et la note NDECES est systématiquement obligatoire sans exception",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Le prélèvement sur le compte du défunt est arrêté sauf maintien possible sur le compte joint d'un sociétaire marié, et la note NDECES est saisie sauf transfert au conjoint",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Le prélèvement est maintenu uniquement si un notaire est saisi, et la note NDECES est remplacée par NINFOSOC en CRC",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Le RIB est supprimé sans justification préalable, et la note NDECES n'est utilisée qu'en agence",
+          "correct": false
+        }
+      ],
+      "explanation": "Au premier traitement d'un décès, on arrête le prélèvement sur le compte du défunt — sauf maintien possible sur le compte joint d'un sociétaire marié — et on ajoute la mention « succession » + une note NDECES, sauf en cas de transfert au conjoint pour cette note.",
+      "trapNote": "Double exception à retenir : maintien possible du prélèvement sur le compte joint d'un sociétaire marié, et pas de note NDECES en cas de transfert au conjoint.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J3 · p. 8–27 et 47 · J2 p. 17–23",
+      "sourceExcerpt": "Premier traitement : arrêter prélèvement sur compte du défunt (sauf maintien possible sur compte joint d'un sociétaire marié), supprimer RIB après justification, retirer courriel/téléphone du défunt, mention « succession » + note NDECES (sauf transfert au conjoint pour la note)."
+    },
+    {
+      "code": "VIE-054",
+      "subTheme": "Événements de vie et dossier sociétaire",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les actions suivantes, lesquelles appartiennent au premier traitement d'un décès à la Macif (hors cas du transfert au conjoint) ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Supprimer le RIB après justification",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Résilier immédiatement les assurances attachées aux biens dès l'appel téléphonique",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Retirer le courriel et le téléphone du défunt et apposer la mention « succession »",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "En CRC, transférer au SGD Production en permanence ou fixer un RDV agence",
+          "correct": true
+        }
+      ],
+      "explanation": "Le premier traitement d'un décès inclut l'arrêt du prélèvement (hors exception compte joint d'un marié), la suppression du RIB après justification, le retrait du courriel et du téléphone du défunt, la mention « succession » avec note NDECES, et en CRC le transfert SGD Production en permanence ou la prise de RDV agence.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J3 · p. 8–27 et 47 · J2 p. 17–23",
+      "sourceExcerpt": "Premier traitement : arrêter prélèvement sur compte du défunt (sauf maintien possible sur compte joint d'un sociétaire marié), supprimer RIB après justification, retirer courriel/téléphone du défunt, mention « succession » + note NDECES (sauf transfert au conjoint pour la note). En CRC : transfert SGD Production en permanence ou RDV agence."
+    },
+    {
+      "code": "VIE-055",
+      "subTheme": "Événements de vie et dossier sociétaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire déménage et assure son futur logement chez un concurrent. Quelle pièce la Macif exige-t-elle pour résilier le contrat habitation selon son équipement en portefeuille ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Un justificatif obligatoire dans tous les cas, même s'il détient d'autres contrats à la Macif",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Un simple appel téléphonique suivi d'une note NINFOSOC, sans écrit ni justificatif",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Un justificatif pour un sociétaire mono-contrat, mais un simple écrit dans le mois s'il conserve d'autres contrats",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Un mandat loi Hamon établi par le nouvel assureur, quel que soit le nombre de contrats détenus",
+          "correct": false
+        }
+      ],
+      "explanation": "Dans le cas d'un déménagement avec futur logement assuré ailleurs, la Macif demande un justificatif s'il s'agit d'un sociétaire mono-contrat, mais se contente d'un simple écrit dans le mois si le sociétaire conserve d'autres contrats.",
+      "trapNote": "Distinction Macif très ciblée entre sociétaire mono-contrat (justificatif exigé) et multi-contrats conservant d'autres contrats (simple écrit dans le mois).",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J3 · p. 8–27 et 47 · J2 p. 17–23",
+      "sourceExcerpt": "Cas habitation (futur logement assuré ailleurs) : justificatif pour mono-contrat ; simple écrit dans le mois si sociétaire conserve d'autres contrats."
+    },
+    {
+      "code": "VIE-056",
+      "subTheme": "Adjonction de risque et contrat provisoire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le parcours Macif allant du devis au contrat provisoire, à quelle étape le devis devient-il visible sur l'espace sociétaire en version figée et souscriptible ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Au stade « Devis généré »",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Dès le stade « Devis en ébauche »",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Au stade « Devis tarifé »",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Uniquement après passage en « Contrat provisoire »",
+          "correct": false
+        }
+      ],
+      "explanation": "Le cheminement suit l'ordre : Devis en ébauche -> Devis tarifé -> Devis généré (visible sur l'espace sociétaire, version figée, souscription possible) -> Contrat provisoire.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J3 · p. 29–39 et 50–51",
+      "sourceExcerpt": "Devis en ébauche -> Devis tarifé -> Devis généré (visible espace sociétaire, version figée, souscription possible) -> Contrat provisoire."
+    },
+    {
+      "code": "VIE-057",
+      "subTheme": "Adjonction de risque et contrat provisoire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour un contrat provisoire sous Guidewire (auto VP, deux-roues, voiturette), quelle est la durée de contingence et sa possibilité de renouvellement ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "15 jours, renouvelable 2 fois 15 jours",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "30 jours, sans aucune possibilité de renouvellement",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "60 jours d'emblée, non renouvelable",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "30 jours, renouvelable 1 fois 30 jours",
+          "correct": true
+        }
+      ],
+      "explanation": "Un contrat provisoire Guidewire (auto VP, 2R, voiturette) dispose d'une contingence de 30 jours, renouvelable 1 fois pour 30 jours supplémentaires.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J3 · p. 29–39 et 50–51",
+      "sourceExcerpt": "Provisoire Guidewire (auto VP, 2R, voiturette) : contingence 30 jours, renouvelable 1 fois 30 jours."
+    },
+    {
+      "code": "VIE-058",
+      "subTheme": "Adjonction de risque et contrat provisoire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans l'exemple du cours d'un contrat provisoire Guidewire à effet du 1er mai (1re période jusqu'au 30 mai, puis prolongation jusqu'au 29 juin), qui reçoit les relances et à quelles dates ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Le sociétaire reçoit des relances les 10, 20 et 30 mai, puis le 20 juin",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "L'initiateur reçoit les relances les 8, 15 et 25 mai en 1re période, puis le 24 juin en cas de prolongation",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Le manager reçoit une unique relance le 25 mai et une seconde le 29 juin",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "L'initiateur reçoit des relances tous les 5 jours ouvrés jusqu'au 30 juin",
+          "correct": false
+        }
+      ],
+      "explanation": "C'est l'initiateur du contrat provisoire qui reçoit les relances : dans l'exemple d'un effet au 1er mai, elles interviennent les 8, 15 et 25 mai (fin de 1re période le 30 mai), puis le 24 juin en cas de prolongation (fin le 29 juin).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J3 · p. 29–39 et 50–51",
+      "sourceExcerpt": "Initiateur reçoit relances (ex. effet 1er mai -> relances 8, 15, 25 mai -> fin 1re période 30 mai ; si prolongation -> relance 24 juin, fin 29 juin)."
+    },
+    {
+      "code": "VIE-059",
+      "subTheme": "Adjonction de risque et contrat provisoire",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour un contrat Auto FG sous Host SANS reprise de la concurrence (ni prospect), quelles conditions permettent une validation directe sans créer d'instance ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Une date d'effet inférieure à 60 jours",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Une demande de reprise loi Hamon enregistrée dans ERCA",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Un conducteur déjà connu sur le même type de risque",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Un contrat déjà actif en portefeuille",
+          "correct": true
+        }
+      ],
+      "explanation": "Sous Host en Auto FG, il faut créer une instance en cas de reprise concurrence ou de prospect. Sans reprise, la validation directe est possible si l'effet est inférieur à 60 jours, le conducteur connu sur le même type de risque et un contrat déjà actif.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J3 · p. 29–39 et 50–51",
+      "sourceExcerpt": "Auto FG sous Host : reprise concurrence ou prospect -> créer instance ; sans reprise -> validation directe si effet < 60 jours, conducteur connu sur même type de risque et contrat déjà actif."
+    },
+    {
+      "code": "VIE-060",
+      "subTheme": "Adjonction de risque et contrat provisoire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire déjà en portefeuille souhaite assurer immédiatement un véhicule qui n'était précédemment pas assuré car il restait stationné. Quelle règle Macif s'applique ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "La RC n'est pas obligatoire pour un véhicule stationné, donc prise d'effet immédiate à J+0",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Refus systématique sans aucune possibilité d'assurance à la Macif",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "La RC est obligatoire même stationné, et pour un sociétaire en portefeuille la prise d'effet est fixée à J+1",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Prise d'effet différée à J+30 le temps de la période de contingence",
+          "correct": false
+        }
+      ],
+      "explanation": "L'assurance responsabilité civile est obligatoire même pour un véhicule stationné. Lorsqu'un sociétaire en portefeuille souhaite assurer un véhicule précédemment non assuré, la prise d'effet est fixée à J+1.",
+      "trapNote": "Double piège : un véhicule stationné reste soumis à l'obligation de RC, et la prise d'effet pour un sociétaire en portefeuille est à J+1 (jamais immédiate le jour même).",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J3 · p. 29–39 et 50–51",
+      "sourceExcerpt": "Véhicule précédemment non assuré : RC obligatoire même stationné. Sociétaire en portefeuille -> prise d'effet à J+1. Prospect -> refus sauf dérogation du manager après analyse."
+    },
+    {
+      "code": "VIE-061",
+      "subTheme": "Adjonction de risque et contrat provisoire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un prospect contacte la Macif pour assurer un véhicule précédemment non assuré. Quelle réponse doit lui être apportée ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Acceptation directe avec prise d'effet à J+1 et acompte de 80 €",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Refus, sauf dérogation du manager après analyse",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Mise en contrat provisoire Guidewire pour 30 jours renouvelables",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Création d'une instance sous Host suivie d'une prise d'effet à J+37",
+          "correct": false
+        }
+      ],
+      "explanation": "Contrairement au sociétaire en portefeuille (prise d'effet à J+1), la demande d'un prospect portant sur un véhicule précédemment non assuré fait l'objet d'un refus, sauf dérogation du manager après analyse.",
+      "trapNote": "Ne pas appliquer au prospect la règle du J+1 réservée au sociétaire en portefeuille.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J3 · p. 29–39 et 50–51",
+      "sourceExcerpt": "Véhicule précédemment non assuré : RC obligatoire même stationné. Sociétaire en portefeuille -> prise d'effet à J+1. Prospect -> refus sauf dérogation du manager après analyse."
+    },
+    {
+      "code": "VIE-062",
+      "subTheme": "Loi Hamon et reprise concurrence",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un contrat concurrent a été signé le 16 octobre 2021 pour une prise d'effet le 1er janvier 2022. Selon la règle J3, à quelle date le droit à résiliation loi Hamon est-il acquis et quand la demande peut-elle être formulée ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Droit acquis le 1er janvier 2023, demande formulable uniquement à partir de cette date",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Droit acquis le 1er janvier 2023, demande formulable dans les 2 mois qui précèdent",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Droit acquis le 16 octobre 2022, demande formulable uniquement après le 16 octobre 2022",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Droit acquis le 16 octobre 2022 (1 an depuis l'engagement), demande formulable dans le mois qui précède cet anniversaire",
+          "correct": true
+        }
+      ],
+      "explanation": "L'anniversaire Hamon se compte depuis l'engagement/la signature : pour une signature le 16 octobre 2021 (effet 1er janvier 2022), le droit est acquis le 16 octobre 2022, et la demande peut être formulée dans le mois qui précède cet anniversaire.",
+      "trapNote": "Piège classique sur le point de départ d'un an en J3 : on part de la date de signature/engagement (16 octobre 2021) et non de la date d'effet (1er janvier 2022), et on peut anticiper la demande dans le mois précédent.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J2 · p. 14–15 · J3 p. 48 et 53–66",
+      "sourceExcerpt": "Anniversaire depuis l'engagement : ex. signature 16 octobre 2021, effet 1er janvier 2022 -> droit acquis 16 octobre 2022 ; demande formulable dans le mois qui précède cet anniversaire."
+    },
+    {
+      "code": "VIE-063",
+      "subTheme": "Loi Hamon et reprise concurrence",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Lors d'une reprise de contrat en loi Hamon à la Macif, quelles dates sont respectivement proposées par le système en CRC et en agence ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "J+45 en CRC et J+37 en agence (calcul manuel sinon)",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "J+37 en CRC et J+45 en agence (calcul manuel sinon)",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "J+30 en CRC et J+40 en agence",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "J+60 en CRC et J+30 en agence",
+          "correct": false
+        }
+      ],
+      "explanation": "Le système Macif propose par défaut J+45 en CRC et J+37 en agence, le calcul étant manuel dans les autres cas.",
+      "trapNote": "Piège d'inversion fréquent : c'est en CRC que le délai proposé est le plus long (J+45) et en agence qu'il est plus court (J+37).",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J2 · p. 14–15 · J3 p. 48 et 53–66",
+      "sourceExcerpt": "Date proposée par système : J+45 en CRC et J+37 en agence (calcul manuel sinon)."
+    },
+    {
+      "code": "VIE-064",
+      "subTheme": "Loi Hamon et reprise concurrence",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le cadre d'une reprise loi Hamon, le mandat signé par le sociétaire est reçu en retard, mais AVANT la date d'effet prévue. Quelle action faut-il mener ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Classer la résiliation sans suite et clôturer définitivement le devis",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Réactualiser la date de résiliation et recaler le nouveau contrat",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Maintenir la date d'effet initiale sans modifier la date de résiliation",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Transformer automatiquement le dossier en contrat provisoire Guidewire à J+1",
+          "correct": false
+        }
+      ],
+      "explanation": "Lorsque le mandat arrive en retard mais avant la date d'effet initialement prévue, il faut réactualiser la date de résiliation et recaler le nouveau contrat en conséquence.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J2 · p. 14–15 · J3 p. 48 et 53–66",
+      "sourceExcerpt": "Mandat reçu en retard : avant date d'effet -> réactualiser date résiliation et recaler nouveau contrat ; après date d'effet -> résiliation sans suite et appel au sociétaire."
+    },
+    {
+      "code": "VIE-065",
+      "subTheme": "Loi Hamon et reprise concurrence",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un mandat loi Hamon parvient à la Macif en retard, APRÈS la date d'effet initialement prévue. Quel est le traitement attendu ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Faire rétroagir la résiliation auprès du concurrent à la date prévue",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Recaler automatiquement la date d'effet dans ERCA sans contacter le sociétaire",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "La résiliation reste sans suite et le conseiller doit appeler le sociétaire",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "Envoyer directement une lettre ex-PG28 au concurrent au nom du sociétaire",
+          "correct": false
+        }
+      ],
+      "explanation": "Si le mandat est reçu en retard après la date d'effet, la résiliation demeure sans suite et un appel au sociétaire est nécessaire.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J2 · p. 14–15 · J3 p. 48 et 53–66",
+      "sourceExcerpt": "Mandat reçu en retard : avant date d'effet -> réactualiser date résiliation et recaler nouveau contrat ; après date d'effet -> résiliation sans suite et appel au sociétaire."
+    },
+    {
+      "code": "VIE-066",
+      "subTheme": "Loi Hamon et reprise concurrence",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Sous Host, un conseiller oublie de compléter le mandat Hamon dans l'outil ERCA lors de la saisie et s'en aperçoit le lendemain. Comment doit-il procéder ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Recréer l'instance, car un oubli ne peut être repris dans ERCA que le même jour",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Compléter librement le mandat dans ERCA tant que le délai de 10 jours n'est pas écoulé",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Compléter le mandat dans ERCA tant que la date d'effet J+45 n'est pas atteinte",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Demander au SGD Production de modifier rétroactivement le mandat sans recréer d'instance",
+          "correct": false
+        }
+      ],
+      "explanation": "Sous Host, ERCA permet de compléter le mandat, mais un oubli ne peut être repris dans ERCA que le même jour. Passé ce jour, il faut recréer l'instance.",
+      "trapNote": "La reprise d'un oubli dans ERCA est strictement limitée au jour même : dès le lendemain, il faut recréer l'instance.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J2 · p. 14–15 · J3 p. 48 et 53–66",
+      "sourceExcerpt": "Host : ERCA permet de compléter mandat (oubli repris le même jour dans ERCA ; après ce jour, recréer l'instance)."
+    },
+    {
+      "code": "VIE-067",
+      "subTheme": "Loi Hamon et reprise concurrence",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le cadre d'une reprise loi Hamon sous Host, quelles règles s'appliquent aux documents émis ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Il est recommandé de panacher un envoi papier et un envoi électronique le même jour",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Si l'assuré signe lui-même, le document utilisé est la lettre de résiliation (ex-PG28)",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "La lettre ex-PG28 dispense de respecter le délai d'un an depuis l'engagement",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Les documents créés le même jour doivent suivre un mode d'envoi unique (papier ou électronique)",
+          "correct": true
+        }
+      ],
+      "explanation": "Sous Host, si l'assuré signe lui-même, on utilise la lettre de résiliation (ex-PG28), et tous les documents créés le même jour doivent suivre un mode d'envoi unique, soit papier soit électronique.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J2 · p. 14–15 · J3 p. 48 et 53–66",
+      "sourceExcerpt": "Si l'assuré signe lui-même : lettre de résiliation (ex-PG28). Mode d'envoi unique (papier ou électronique) pour documents créés le même jour."
+    },
+    {
+      "code": "VIE-068",
+      "subTheme": "Comptabilité et procédures de paiement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel est le montant du droit d'adhésion Macif, à quel moment doit-il être annoncé et quand est-il appelé ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "10 €, annoncé à la signature et appelé à la première échéance annuelle",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "5 €, annoncé uniquement sur l'avis d'échéance et appelé à chaque nouveau contrat",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "5 €, à annoncer dès le devis et appelé au 1er contrat quittancé",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "50 €, à annoncer dès le devis et appelé lors de la création du devis généré",
+          "correct": false
+        }
+      ],
+      "explanation": "Le droit d'adhésion s'élève à 5 €. Il doit être annoncé dès le devis et il est appelé au 1er contrat quittancé.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J3 · p. 69–82",
+      "sourceExcerpt": "Droit d'adhésion : 5 € (à annoncer dès le devis ; appelé au 1er contrat quittancé)."
+    },
+    {
+      "code": "VIE-069",
+      "subTheme": "Comptabilité et procédures de paiement",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans quelles situations le droit d'adhésion de 5 € est-il EXIGIBLE (sans exonération) ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Lors de l'adhésion d'un enfant ou d'une 1re souscription après une filiale ou le BCT",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Pour un conjoint séparé ou divorcé qui adhère à son nom",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "En cas de retour à la Macif après une radiation de moins de 24 mois",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "En cas de retour après plus de 2 ans hors Groupe",
+          "correct": true
+        }
+      ],
+      "explanation": "Le droit d'adhésion de 5 € est exigible notamment pour l'adhésion d'un enfant, une 1re souscription après filiale ou BCT, et un retour après 2 ans hors Groupe. Les exceptions concernent le conjoint séparé/divorcé, la double adhésion privée + pro (1 seul droit) et la radiation de moins de 24 mois.",
+      "trapNote": "Bien distinguer les cas exigibles (enfant, 1re souscription après filiale/BCT, retour > 2 ans) des exceptions (conjoint séparé/divorcé, double adhésion privée + pro, radiation < 24 mois).",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J3 · p. 69–82",
+      "sourceExcerpt": "Exemples exigibles : adhésion enfant, 1re souscription après filiale ou BCT, retour après 2 ans hors Groupe. Exceptions : conjoint séparé/divorcé, double adhésion privée + pro (1 seul droit), radiation < 24 mois."
+    },
+    {
+      "code": "VIE-070",
+      "subTheme": "Comptabilité et procédures de paiement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un nouveau sociétaire adhère à la Macif en souscrivant simultanément un contrat habitation et un contrat IRD (sans contrat auto). Quel acompte par carte bancaire doit lui être demandé à l'adhésion ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "50 €, car aucun contrat automobile n'est inclus dans la souscription",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "80 €, car il s'agit de plusieurs souscriptions",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "100 €, soit deux acomptes cumulés de 50 €",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "5 €, correspondant uniquement au droit d'adhésion",
+          "correct": false
+        }
+      ],
+      "explanation": "L'acompte CB à l'adhésion est de 80 € pour un contrat auto OU pour plusieurs souscriptions ; il n'est de 50 € que pour une souscription unique habitation ou IRD.",
+      "trapNote": "Piège sur la règle des acomptes : même sans contrat auto, la présence de plusieurs souscriptions déclenche l'acompte de 80 € et non 50 €.",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J3 · p. 69–82",
+      "sourceExcerpt": "Acompte à l'adhésion (CB) : 80 € pour auto ou plusieurs souscriptions ; 50 € pour souscription unique habitation ou IRD."
+    },
+    {
+      "code": "VIE-071",
+      "subTheme": "Comptabilité et procédures de paiement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour une cotisation annuelle de référence de 500 € (FRAC 1, 0 %), quels montants annuels globaux le sociétaire règle-t-il respectivement en fractionnement semestriel (FRAC 2) et en fractionnement mensuel (FRAC M) ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "505 € en semestriel (+1 %) et 510 € en mensuel (+2 %)",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "511 € en semestriel (+2,2 %) et 505,50 € en mensuel (+1,1 %)",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "500 € en semestriel (0 %) et 505,50 € en mensuel (+1,1 %)",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "505,50 € en semestriel (+1,1 %) et 511 € en mensuel (+2,2 %)",
+          "correct": true
+        }
+      ],
+      "explanation": "Les frais de fractionnement sont de 0 % en annuel (FRAC 1), +1,1 % en semestriel (FRAC 2) et +2,2 % en mensuel (FRAC M). Sur 500 €, cela donne 500 € en annuel, 505,50 € en semestriel et 511 € en mensuel.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J3 · p. 69–82",
+      "sourceExcerpt": "Fractionnement : Mensuel (FRAC M, +2,2 %, 12 prélèvements avril à mars après appel 1er avril) ; Annuel (FRAC 1, 0 %, 1er avril) ; Semestriel (FRAC 2, +1,1 %, 1er avril puis 1er octobre). Exemple 500 € -> 500 € annuel, 505,50 € semestriel, 511 € mensuel."
+    },
+    {
+      "code": "VIE-072",
+      "subTheme": "Comptabilité et procédures de paiement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment fonctionnent les dates d'appel et le prélèvement SEPA selon le fractionnement choisi à la Macif ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Appel au 1er avril (annuel), 1er avril et 1er octobre (semestriel), 12 prélèvements avril-mars (mensuel) ; SEPA auto en mensuel (jours 5, 10 ou 20)",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "label": "Appel au 1er janvier (annuel), 1er janvier et 1er juillet (semestriel), 10 prélèvements (mensuel) ; SEPA réservé au mensuel (jours 1, 15 ou 30)",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Appel au 1er avril (annuel), 1er avril et 1er septembre (semestriel), 12 prélèvements (mensuel) ; SEPA obligatoire pour tous les fractionnements (jours 5, 15 ou 25)",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Appel au 1er octobre (annuel), 1er octobre et 1er avril (semestriel), 12 prélèvements octobre-septembre ; SEPA uniquement aux jours 10 ou 20",
+          "correct": false
+        }
+      ],
+      "explanation": "L'appel intervient au 1er avril en annuel, aux 1er avril et 1er octobre en semestriel, et sur 12 prélèvements d'avril à mars après appel au 1er avril en mensuel. Le prélèvement SEPA est automatique en mensuel, possible en annuel et semestriel, aux jours proposés 5, 10 ou 20.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J3 · p. 69–82",
+      "sourceExcerpt": "Mensuel (FRAC M, +2,2 %, 12 prélèvements avril à mars après appel 1er avril) ; Annuel (FRAC 1, 0 %, 1er avril) ; Semestriel (FRAC 2, +1,1 %, 1er avril puis 1er octobre). Prélèvement SEPA : automatique en mensuel (possible annuel/semestriel), jours proposés : 5, 10 ou 20."
+    },
+    {
+      "code": "VIE-073",
+      "subTheme": "Comptabilité et procédures de paiement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire dont le contrat est en mise en demeure souhaite solder immédiatement son impayé avec une carte American Express. Quelle réponse est exacte selon les règles CB Macif ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Le règlement est refusé car la carte bancaire n'est jamais acceptée en mise en demeure, suspension ou résiliation",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Le règlement est accepté sans restriction avec American Express, mais la mise à jour comptable prend 48 h",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Le paiement par CB est bien admis pour les soldes même en mise en demeure, suspension ou résiliation (mise à jour immédiate), mais American Express est exclue",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "label": "American Express est acceptée uniquement pour les acomptes d'adhésion de 50 € ou 80 €",
+          "correct": false
+        }
+      ],
+      "explanation": "La carte bancaire permet de régler acomptes, proratas et soldes, y compris en situation de mise en demeure, suspension ou résiliation, avec une mise à jour immédiate — mais les cartes American Express sont exclues.",
+      "trapNote": "Double nuance sur la CB : champ d'acceptation très large (même en mise en demeure/suspension/résiliation, mise à jour immédiate), mais exclusion expresse d'American Express.",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J3 · p. 69–82",
+      "sourceExcerpt": "CB : acomptes, proratas, soldes même en mise en demeure/suspension/résiliation ; mise à jour immédiate ; contentieux clos rouvert via ECP ; exclut American Express."
+    },
+    {
+      "code": "VIE-074",
+      "subTheme": "Comptabilité et procédures de paiement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Lorsqu'un paiement par carte bancaire intervient sur un dossier dont le contentieux est clos, par quel biais ce contentieux est-il rouvert ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Via ERCA",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Via ECP",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "label": "Via EFICASH",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Via une note NINFOSOC",
+          "correct": false
+        }
+      ],
+      "explanation": "En cas de règlement par CB sur un dossier au contentieux clos, la réouverture s'effectue via ECP.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J3 · p. 69–82",
+      "sourceExcerpt": "CB : acomptes, proratas, soldes même en mise en demeure/suspension/résiliation ; mise à jour immédiate ; contentieux clos rouvert via ECP ; exclut American Express."
+    },
+    {
+      "code": "VIE-075",
+      "subTheme": "Comptabilité et procédures de paiement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les autres moyens de paiement cités dans les procédures Macif (hors CB et prélèvement SEPA), quelle règle est exacte ?",
+      "choices": [
+        {
+          "key": "A",
+          "label": "Les espèces sont encaissées directement en agence sans intermédiaire et privilégiées pour les petits montants",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "label": "Le virement est interdit en comptabilité Macif et remplacé exclusivement par le chèque",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "label": "Le TIP SEPA n'est utilisable qu'en fractionnement mensuel FRAC M",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "label": "Outre le TIP SEPA et le chèque, le virement est possible sans moyen classique et EFICASH permet le paiement en espèces tout en privilégiant les autres moyens",
+          "correct": true
+        }
+      ],
+      "explanation": "Les autres moyens de paiement mentionnés sont le TIP SEPA, le chèque, le virement (en l'absence de moyen classique) et EFICASH pour les espèces, en privilégiant les autres moyens.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J3 · p. 69–82",
+      "sourceExcerpt": "Autres : TIP SEPA, chèque, virement (sans moyen classique), EFICASH pour espèces (privilégier autres moyens)."
+    }
+  ]
+}

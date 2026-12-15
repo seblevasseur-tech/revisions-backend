@@ -1,0 +1,1721 @@
+{
+  "slug": "assurance-automobile",
+  "title": "Assurance automobile",
+  "subtitle": "RC, dommages, CRM, noviciat, reprise, permis, offres, outils et FVA",
+  "pdfTitle": "Assurance automobile",
+  "pageCount": 13,
+  "displayOrder": 4,
+  "defaultSessionSize": 20,
+  "questions": [
+    {
+      "code": "AUTO-001",
+      "subTheme": "Principes directeurs CRM et noviciat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans la tarification automobile Macif, quelle distinction relie le CRM déclaré, le CRM retenu et le noviciat ?",
+      "choices": [
+        { "key": "A", "label": "Le CRM déclaré tarife le contrat, le CRM retenu sert à l'acceptation et le noviciat suit le CRM", "correct": false },
+        { "key": "B", "label": "Le CRM déclaré sert à l'acceptation, le CRM retenu tarife le contrat et le noviciat suit l'expérience réelle", "correct": true },
+        { "key": "C", "label": "Le CRM déclaré et le CRM retenu sont toujours identiques, seul le noviciat intégrant un avantage Macif", "correct": false },
+        { "key": "D", "label": "Le CRM retenu sert uniquement au contrôle du RI, le CRM déclaré intégrant l'avantage Macif justifié", "correct": false }
+      ],
+      "explanation": "Le CRM déclaré (vérifié ou reconstitué) sert à l'acceptation du risque, le CRM retenu sert à tarifer le contrat (en pouvant intégrer un avantage Macif justifié) et le noviciat suit l'expérience réelle du conducteur.",
+      "trapNote": "Ne pas inverser le rôle du CRM déclaré (acceptation du risque) et du CRM retenu (tarification pouvant intégrer alignement ou parité).",
+      "sourcePdfPage": 1,
+      "sourceOriginRef": "Synthèse des six supports stagiaires Macif (Auto J1 à J6, 700 diapositives)",
+      "sourceExcerpt": "Le CRM déclaré (vérifié ou reconstitué) sert à l'acceptation du risque. Le CRM retenu sert à tarifer le contrat et peut intégrer un avantage Macif justifié. Le noviciat suit l'expérience réelle du conducteur."
+    },
+    {
+      "code": "AUTO-002",
+      "subTheme": "Cadre juridique et RC",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels plafonds de garantie sont indiqués dans le support J1 au titre de la Responsabilité Civile automobile obligatoire ?",
+      "choices": [
+        { "key": "A", "label": "1 300 000 € pour les dommages matériels et immatériels, et couverture corporelle illimitée", "correct": true },
+        { "key": "B", "label": "1 300 000 € pour les dommages corporels, et couverture matérielle plafonnée à 500 000 €", "correct": false },
+        { "key": "C", "label": "Couverture illimitée pour tous les dommages matériels, immatériels et corporels sans distinction", "correct": false },
+        { "key": "D", "label": "1 600 000 € pour les dommages matériels et immatériels, et 1 300 000 € par victime corporelle", "correct": false }
+      ],
+      "explanation": "La RC obligatoire protège les tiers (y compris les passagers victimes pour les dommages corporels, cadre loi Badinter de 1985) avec un plafond J1 de 1 300 000 € pour les dommages matériels et immatériels et une couverture corporelle illimitée.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 14–25, 27, 35–47 et 81–86. J2, 11–13 et 42–43. J6, 17.",
+      "sourceExcerpt": "Dommages aux tiers : RC obligatoire. Passagers victimes couverts pour dommages corporels. Loi Badinter de 1985 (J6). J1 indique 1 300 000 € pour dommages matériels et immatériels et couverture corporelle illimitée."
+    },
+    {
+      "code": "AUTO-003",
+      "subTheme": "Obligation d'assurance (L211-1)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire laisse sa voiture en panne stationnée dans sa cour privée, ainsi qu'une remorque dételée dans son garage. Que prévoit l'article L211-1 ?",
+      "choices": [
+        { "key": "A", "label": "Seule la voiture circulant sur la voie publique relève de l'article L211-1, pas la remorque dételée", "correct": false },
+        { "key": "B", "label": "Aucun des deux véhicules n'est soumis à l'obligation tant qu'ils restent sur un terrain privé", "correct": false },
+        { "key": "C", "label": "Les deux relèvent de L211-1 : un VTM stationné en lieu privé et une remorque même dételée sont concernés", "correct": true },
+        { "key": "D", "label": "Seule la remorque reste assurée en lieu privé, le véhicule à l'arrêt étant dispensé de RC obligatoire", "correct": false }
+      ],
+      "explanation": "L'article L211-1 s'applique aux VTM et aux remorques, même dételées, et un véhicule à l'arrêt ou stationné dans un lieu privé peut être considéré en circulation.",
+      "trapNote": "Piège classique : le stationnement en lieu privé ou le fait qu'une remorque soit dételée ne fait pas disparaître l'obligation d'assurance L211-1.",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 14–25, 27, 35–47 et 81–86. J2, 11–13 et 42–43. J6, 17.",
+      "sourceExcerpt": "Article L211-1 : VTM et remorques, même dételées. Véhicule à l'arrêt ou stationné en lieu privé peut être considéré en circulation."
+    },
+    {
+      "code": "AUTO-004",
+      "subTheme": "Obligation d'assurance (L211-1)",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels véhicules ou engins font l'objet d'une exception à l'article L211-1 ou en sont distingués dans le support ?",
+      "choices": [
+        { "key": "A", "label": "Les véhicules appartenant à l'État", "correct": true },
+        { "key": "B", "label": "Les remorques dételées stationnées en lieu privé", "correct": false },
+        { "key": "C", "label": "Les fauteuils roulants automoteurs", "correct": true },
+        { "key": "D", "label": "Les vélos à assistance électrique (VAE), distingués des VTM", "correct": true }
+      ],
+      "explanation": "L'article L211-1 prévoit des exceptions pour l'État et les fauteuils roulants automoteurs, et le support distingue les VAE des VTM. Les remorques, même dételées, restent soumises à l'obligation.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 14–25, 27, 35–47 et 81–86. J2, 11–13 et 42–43. J6, 17.",
+      "sourceExcerpt": "Exceptions : État, fauteuils roulants automoteurs ; VAE distingué des VTM."
+    },
+    {
+      "code": "AUTO-005",
+      "subTheme": "Refus d'assurance et BCT",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "À la suite d'un refus d'assurance automobile obligatoire, quel recours est ouvert au demandeur selon le support ?",
+      "choices": [
+        { "key": "A", "label": "La saisine du FVA qui attribue d'office un contrat provisoire de 30 jours", "correct": false },
+        { "key": "B", "label": "L'obligation pour l'assureur sollicité d'accepter au tarif de base sans majoration", "correct": false },
+        { "key": "C", "label": "La saisine du médiateur afin d'imposer une formule tous risques à l'assureur", "correct": false },
+        { "key": "D", "label": "La saisine du Bureau central de tarification (BCT) qui fixe la prime et impose la couverture", "correct": true }
+      ],
+      "explanation": "En cas de refus d'assurance, le demandeur peut saisir le Bureau central de tarification (BCT), qui fixe le montant de la prime et impose la couverture à l'assureur.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 14–25, 27, 35–47 et 81–86. J2, 11–13 et 42–43. J6, 17.",
+      "sourceExcerpt": "Après refus d'assurance : saisine du Bureau central de tarification (BCT) qui fixe la prime et impose la couverture."
+    },
+    {
+      "code": "AUTO-006",
+      "subTheme": "Personnes couvertes et inopposabilité en RC",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur non autorisé blesse un piéton avec le véhicule assuré et une déchéance ou franchise contractuelle est encourue. Comment intervient l'assureur RC ?",
+      "choices": [
+        { "key": "A", "label": "Il refuse toute indemnisation au piéton car le conducteur n'avait pas l'autorisation de conduire", "correct": false },
+        { "key": "B", "label": "Il indemnise la victime puis réclame le remboursement au responsable si la clause est inopposable", "correct": true },
+        { "key": "C", "label": "Il déduit directement la franchise de l'indemnité versée au piéton avant tout recours", "correct": false },
+        { "key": "D", "label": "Il limite l'indemnisation du piéton aux seuls dommages matériels dans la limite de 1 300 000 €", "correct": false }
+      ],
+      "explanation": "La RC couvre le conducteur même non autorisé. Certaines exclusions, franchises et déchéances sont inopposables à la victime : l'assureur paie d'abord la victime puis réclame le remboursement au responsable.",
+      "trapNote": "Ne pas confondre les rapports assureur/victime (inopposabilité) et assureur/responsable (recours en remboursement après paiement).",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 14–25, 27, 35–47 et 81–86. J2, 11–13 et 42–43. J6, 17.",
+      "sourceExcerpt": "RC couvre souscripteur, propriétaire/gardien, conducteur même non autorisé, passagers quand leur responsabilité est engagée. [...] Certaines exclusions/franchises/déchéances sont inopposables à la victime (l'assureur paie puis réclame remboursement au responsable)."
+    },
+    {
+      "code": "AUTO-007",
+      "subTheme": "Exclusions de la RC obligatoire",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels dommages figurent parmi les exclusions de la garantie Responsabilité Civile automobile ?",
+      "choices": [
+        { "key": "A", "label": "Les dommages corporels subis par les passagers victimes", "correct": false },
+        { "key": "B", "label": "Les dommages propres au conducteur", "correct": true },
+        { "key": "C", "label": "Les marchandises transportées", "correct": true },
+        { "key": "D", "label": "Les dommages intentionnels", "correct": true }
+      ],
+      "explanation": "Sont exclus de la RC : les dommages propres au conducteur, les marchandises transportées et les dommages intentionnels. En revanche, les passagers victimes sont couverts pour leurs dommages corporels.",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 14–25, 27, 35–47 et 81–86. J2, 11–13 et 42–43. J6, 17.",
+      "sourceExcerpt": "Passagers victimes couverts pour dommages corporels. [...] Exclusions : dommages propres au conducteur, marchandises transportées, dommages intentionnels."
+    },
+    {
+      "code": "AUTO-008",
+      "subTheme": "Déclaration de sinistre",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quels sont, dans l'ordre, les délais de déclaration de sinistre indiqués dans le support J2 pour un accident courant, un vol et une catastrophe naturelle ?",
+      "choices": [
+        { "key": "A", "label": "5 jours ouvrés, 2 jours ouvrés et 30 jours", "correct": true },
+        { "key": "B", "label": "5 jours ouvrés, 48 heures calendaires et 10 jours ouvrés", "correct": false },
+        { "key": "C", "label": "2 jours ouvrés, 5 jours ouvrés et 30 jours", "correct": false },
+        { "key": "D", "label": "7 jours ouvrés, 2 jours ouvrés et 30 jours", "correct": false }
+      ],
+      "explanation": "Les délais de déclaration de sinistre mentionnés en J2 sont de 5 jours ouvrés (cas général), 2 jours ouvrés (vol) et 30 jours (CatNat). La résiliation après sinistre doit être motivée pour les particuliers.",
+      "trapNote": "Attention à ne pas inverser 5 jours ouvrés (général) et 2 jours ouvrés (vol), ni confondre avec les délais d'ajout de garanties (24 h / 7 jours).",
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 14–25, 27, 35–47 et 81–86. J2, 11–13 et 42–43. J6, 17.",
+      "sourceExcerpt": "Délais déclaration sinistre (J2) : 5 jours ouvrés (général), 2 jours ouvrés (vol), 30 jours (CatNat). Résiliation après sinistre motivée pour les particuliers."
+    },
+    {
+      "code": "AUTO-009",
+      "subTheme": "Protection conducteur, défense-recours et PJ",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment le support distingue-t-il la protection conducteur, la défense-recours et la protection juridique ?",
+      "choices": [
+        { "key": "A", "label": "La protection conducteur est obligatoire et la défense-recours couvre les litiges de vente", "correct": false },
+        { "key": "B", "label": "La protection juridique agit par subrogation alors que la défense-recours gère les litiges réparation", "correct": false },
+        { "key": "C", "label": "La protection conducteur est facultative, la défense-recours relève de la subrogation et la PJ est distincte", "correct": true },
+        { "key": "D", "label": "La protection conducteur n'intervient qu'en présence d'un tiers responsable identifié", "correct": false }
+      ],
+      "explanation": "La protection conducteur est facultative (indemnisation directe sans tiers responsable, avance sur recours si tiers responsable). La défense-recours repose sur la subrogation, tandis que la protection juridique est distincte (litiges vente/réparation).",
+      "trapNote": null,
+      "sourcePdfPage": 2,
+      "sourceOriginRef": "J1, diapos 14–25, 27, 35–47 et 81–86. J2, 11–13 et 42–43. J6, 17.",
+      "sourceExcerpt": "Blessures du conducteur : protection conducteur facultative (indemnisation directe sans tiers responsable, avance sur recours si tiers responsable). [...] Défense-recours (subrogation) et protection juridique distincte (litiges vente/réparation)."
+    },
+    {
+      "code": "AUTO-010",
+      "subTheme": "Garantie dommages / vandalisme (Code C)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Que prévoit la garantie Dommages / vandalisme (Code C) en matière d'événements couverts et d'exclusions ?",
+      "choices": [
+        { "key": "A", "label": "Elle couvre les dommages aux seuls pneus mais exclut les accidents sur un parking privé", "correct": false },
+        { "key": "B", "label": "Elle couvre la malveillance sans dépôt de plainte et tous les dégâts intérieurs causés par des animaux", "correct": false },
+        { "key": "C", "label": "Elle couvre les chocs et renversements mais exclut la malveillance même avec dépôt de plainte", "correct": false },
+        { "key": "D", "label": "Elle couvre choc, renversement, parking et malveillance (plainte) mais exclut pneus seuls, alcool/stupéfiants et certains dégâts d'animaux", "correct": true }
+      ],
+      "explanation": "Le Code C garantit choc, renversement, accident parking et malveillance (avec dépôt de plainte), tout en excluant les dommages aux seuls pneus, certains dommages intérieurs par animaux ainsi que l'alcool et les stupéfiants.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 50–77 et 80–84. J6, 10–16 et 19–31.",
+      "sourceExcerpt": "Dommages / vandalisme (Code C) : choc, renversement, accident parking, malveillance (dépôt de plainte). Exclusions : dommages aux seuls pneus, certains dommages intérieurs par animaux, alcool/stupéfiants."
+    },
+    {
+      "code": "AUTO-011",
+      "subTheme": "Incendie, explosion et attentats (Code D)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Au titre de la garantie Incendie, explosion et attentats (Code D), quel couple événement couvert / limite est exactement conforme au support ?",
+      "choices": [
+        { "key": "A", "label": "Brûlures sans flamme couvertes / foudre et combustion spontanée exclues", "correct": false },
+        { "key": "B", "label": "Court-circuit accidentel et attentats en France couverts / brûlures sans flamme en limite", "correct": true },
+        { "key": "C", "label": "Émeutes et terrorisme dans le monde entier couverts / explosion accidentelle en limite", "correct": false },
+        { "key": "D", "label": "Tous dommages électriques couverts sans restriction / combustion spontanée en limite", "correct": false }
+      ],
+      "explanation": "Le Code D couvre incendie, combustion spontanée, explosion, foudre, court-circuit accidentel, émeutes et terrorisme (attentats en France), avec pour limites les brûlures sans flamme et certains dommages électriques.",
+      "trapNote": "Attention à ne pas confondre le court-circuit accidentel (garanti) avec les brûlures sans flamme et certains dommages électriques (limites).",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 50–77 et 80–84. J6, 10–16 et 19–31.",
+      "sourceExcerpt": "Incendie, explosion, attentats (Code D) : incendie, combustion spontanée, explosion, foudre, court-circuit accidentel, émeutes, terrorisme (attentats en France). Limites : brûlures sans flamme, certains dommages électriques."
+    },
+    {
+      "code": "AUTO-012",
+      "subTheme": "Garantie vol et tentative (Code E)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Concernant la garantie Vol / tentative (Code E), comment s'articulent les règles de J6 (faux chèque de banque, clés) et les exclusions générales de J1 ?",
+      "choices": [
+        { "key": "A", "label": "J6 couvre faux chèque de banque et clés volées/perdues jusqu'à 800 € (1 fois/an) ; J1 exclut abus de confiance et escroquerie", "correct": true },
+        { "key": "B", "label": "J6 couvre l'abus de confiance jusqu'à 800 € (1 fois/an) ; J1 exclut l'effraction électronique et le vol de clés", "correct": false },
+        { "key": "C", "label": "J6 limite l'indemnisation du faux chèque de banque à 800 € ; J1 couvre l'escroquerie dès lors qu'il y a plainte", "correct": false },
+        { "key": "D", "label": "J6 exclut le vol de clés par effraction ; J1 couvre les clés perdues jusqu'à 1 000 € sans limite annuelle", "correct": false }
+      ],
+      "explanation": "Le Code E requiert plainte + preuve (effraction y compris électronique, menace, violence, vol de clés par effraction). J6 ajoute le faux chèque de banque et les clés volées/perdues jusqu'à 800 € (1 fois/an), tandis que J1 pose les exclusions générales d'abus de confiance et d'escroquerie.",
+      "trapNote": "Nuance importante entre les exclusions générales posées en J1 (abus de confiance, escroquerie) et les extensions précisées en J6 (faux chèque de banque, clés jusqu'à 800 € 1 fois/an).",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 50–77 et 80–84. J6, 10–16 et 19–31.",
+      "sourceExcerpt": "Vol / tentative (Code E) : plainte + preuve (effraction y compris électronique, menace, violence, vol de clés par effraction). J6 : faux chèque de banque, clés volées/perdues jusqu'à 800 €, 1 fois/an. Exclusions générales J1 : abus de confiance, escroquerie."
+    },
+    {
+      "code": "AUTO-013",
+      "subTheme": "Garantie bris de glace (Code K)",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels éléments sont couverts au titre de la garantie Bris de glace (Code K) selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Les projecteurs et feux diurnes avant", "correct": true },
+        { "key": "B", "label": "Les toits panoramiques", "correct": false },
+        { "key": "C", "label": "La lunette de toit ouvrant", "correct": true },
+        { "key": "D", "label": "Les éléments vitrés souples", "correct": false }
+      ],
+      "explanation": "Le Code K couvre pare-brise, glaces latérales, lunette arrière, projecteurs et feux diurnes avant, ainsi que la lunette de toit ouvrant. Les toits panoramiques et éléments souples sont exclus, et la déclaration doit intervenir AVANT réparation ou remplacement.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 50–77 et 80–84. J6, 10–16 et 19–31.",
+      "sourceExcerpt": "Bris de glace (Code K) : pare-brise, latérales, lunette arrière, projecteurs et feux diurnes avant, lunette de toit ouvrant. Toits panoramiques et éléments souples exclus. Déclaration AVANT réparation ou remplacement."
+    },
+    {
+      "code": "AUTO-014",
+      "subTheme": "Événements climatiques et CatNat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment est déterminée la franchise en Catastrophe Naturelle (CatNat) pour un particulier et pour un professionnel ?",
+      "choices": [
+        { "key": "A", "label": "380 € pour le particulier et absence de franchise pour le professionnel", "correct": false },
+        { "key": "B", "label": "Franchise contractuelle uniquement pour le particulier et 380 € fixe pour le professionnel", "correct": false },
+        { "key": "C", "label": "Franchise légale de 380 € pour le particulier ; le plus élevé entre légale et contractuelle pour le professionnel", "correct": true },
+        { "key": "D", "label": "Franchise légale de 762 € pour le particulier ; le plus bas entre légale et contractuelle pour le professionnel", "correct": false }
+      ],
+      "explanation": "La garantie CatNat suppose un arrêté au JO et une garantie dommages. La franchise légale est de 380 € pour un particulier (J1) ; pour un professionnel, on applique le montant le plus élevé entre la franchise légale et la franchise contractuelle.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 50–77 et 80–84. J6, 10–16 et 19–31.",
+      "sourceExcerpt": "CatNat : arrêté au JO + garantie dommages. Franchise légale 380 € particulier (J1) ; pour professionnel, le plus élevé entre franchise légale et contractuelle."
+    },
+    {
+      "code": "AUTO-015",
+      "subTheme": "Catastrophe technologique (CatTech)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un événement industriel est officiellement reconnu CatTech. Quelles conditions et modalités d'indemnisation s'appliquent à un véhicule assuré ?",
+      "choices": [
+        { "key": "A", "label": "Personne physique ou morale, garantie RC seule, seuil 500 logements et franchise légale de 380 €", "correct": false },
+        { "key": "B", "label": "Personne physique, garantie dommages, seuil 100 logements inhabitables et franchise contractuelle", "correct": false },
+        { "key": "C", "label": "Personne physique, garantie RC seule, reconnaissance préfectorale et franchise de 380 €", "correct": false },
+        { "key": "D", "label": "Personne physique, garantie dommages, seuil 500 logements inhabitables, avance sur recours et absence de franchise", "correct": true }
+      ],
+      "explanation": "La garantie CatTech concerne les personnes physiques disposant d'une garantie dommages, après reconnaissance officielle (seuil de 500 logements inhabitables), avec avance sur recours et sans aucune franchise.",
+      "trapNote": "Double piège par rapport à la CatNat : CatTech est réservée aux personnes physiques et s'applique sans franchise (contrairement aux 380 € de la CatNat).",
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 50–77 et 80–84. J6, 10–16 et 19–31.",
+      "sourceExcerpt": "CatTech : personne physique, garantie dommages, reconnaissance officielle. Seuil 500 logements inhabitables, avance sur recours, absence de franchise."
+    },
+    {
+      "code": "AUTO-016",
+      "subTheme": "Indemnisation d'un véhicule volé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un véhicule volé est retrouvé après le versement de l'indemnité par l'assureur (au-delà de 30 jours). De quel délai dispose le sociétaire pour choisir de le reprendre ou de le laisser à l'assureur ?",
+      "choices": [
+        { "key": "A", "label": "2 jours ouvrés", "correct": false },
+        { "key": "B", "label": "8 jours", "correct": true },
+        { "key": "C", "label": "15 jours", "correct": false },
+        { "key": "D", "label": "30 jours", "correct": false }
+      ],
+      "explanation": "Si le véhicule est retrouvé dans les 30 jours, l'assuré le récupère (frais garantis). Au-delà de 30 jours, il est indemnisé à la valeur expertisée au jour du vol ; si le véhicule est retrouvé après paiement, il dispose de 8 jours pour décider de le reprendre ou de le laisser à l'assureur.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 50–77 et 80–84. J6, 10–16 et 19–31.",
+      "sourceExcerpt": "Véhicule volé : retrouvé dans les 30 jours -> récupération et frais garantis ; au-delà -> indemnisation valeur expertisée au jour du vol ; retrouvé après paiement -> 8 jours pour décider de le reprendre ou le laisser à l'assureur."
+    },
+    {
+      "code": "AUTO-017",
+      "subTheme": "Perte totale Auto Macif",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Sans option Indemnisation Plus, quelle base d'indemnisation s'applique en perte totale Auto Macif (J6) pour un véhicule de 4 ans assuré par un contrat ouvert depuis 6 ans ?",
+      "choices": [
+        { "key": "A", "label": "La VRADE avec un minimum garanti de 1 600 €", "correct": true },
+        { "key": "B", "label": "La VRADE avec un minimum garanti de 1 000 €", "correct": false },
+        { "key": "C", "label": "Le prix d'acquisition remises déduites sans plafond", "correct": false },
+        { "key": "D", "label": "La VRADE majorée automatiquement de 30 %", "correct": false }
+      ],
+      "explanation": "En perte totale Auto Macif (J6), le véhicule est indemnisé au prix d'acquisition (remises déduites) pendant les 6 mois suivant la 1re immatriculation, puis à la VRADE avec un minimum de 1 000 €, porté à 1 600 € si le contrat a plus de 5 ans.",
+      "trapNote": null,
+      "sourcePdfPage": 3,
+      "sourceOriginRef": "J1, diapos 50–77 et 80–84. J6, 10–16 et 19–31.",
+      "sourceExcerpt": "Perte totale Auto Macif (J6) : prix d'acquisition (remises déduites) pendant 6 mois après 1re immatriculation ; ensuite VRADE avec minimum 1 000 € ou 1 600 € si contrat > 5 ans."
+    },
+    {
+      "code": "AUTO-018",
+      "subTheme": "Conducteur principal (CP)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle règle gouverne le statut de conducteur principal (CP) vis-à-vis du noviciat et d'un éventuel refus d'acceptation ?",
+      "choices": [
+        { "key": "A", "label": "Le CP et le COD relèvent tous deux du noviciat, et un CP refusé peut être inscrit en COD", "correct": false },
+        { "key": "B", "label": "Seul le COD relève du noviciat, le CP étant uniquement soumis au calcul du CRM", "correct": false },
+        { "key": "C", "label": "Seul le CP relève du noviciat, et un CP refusé ne peut pas être déclaré COD", "correct": true },
+        { "key": "D", "label": "Un CP refusé peut être déclaré COD sous réserve d'appliquer la franchise prêt de volant de 762 €", "correct": false }
+      ],
+      "explanation": "Le conducteur principal est l'utilisateur habituel désigné : seul le CP relève du noviciat, et un conducteur refusé comme CP ne peut pas être contourné en étant déclaré COD.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2, diapos 11–23, 29–30, 76–96 et 109–133. J3, 11–29. J4, 110–111. J6, 67.",
+      "sourceExcerpt": "Principal (CP) : utilisateur habituel désigné. Seul le CP relève du noviciat. Un CP refusé ne peut être déclaré COD."
+    },
+    {
+      "code": "AUTO-019",
+      "subTheme": "Conducteur occasionnel déclaré (COD)",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles affirmations sont exactes au sujet du conducteur occasionnel déclaré (COD) ?",
+      "choices": [
+        { "key": "A", "label": "Il doit être un proche éligible aux CP (conjoint, enfants, petits-enfants, fratrie, aidant social ou sociétaire)", "correct": true },
+        { "key": "B", "label": "Il acquiert des antécédents d'assurance", "correct": true },
+        { "key": "C", "label": "Il se voit appliquer le barème de surprime novice sur la cotisation", "correct": false },
+        { "key": "D", "label": "Il est exempté de la franchise prêt de volant", "correct": true }
+      ],
+      "explanation": "Le COD est un proche éligible aux CP (conjoint, enfants, petits-enfants, fratrie, aidant social ou sociétaire) qui acquiert des antécédents et bénéficie de l'exemption de franchise prêt de volant. Seul le CP relève du noviciat.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2, diapos 11–23, 29–30, 76–96 et 109–133. J3, 11–29. J4, 110–111. J6, 67.",
+      "sourceExcerpt": "Occasionnel déclaré (COD) : proche éligible aux CP (conjoint, enfants, petits-enfants, fratrie, aidant social ou sociétaire). Acquiert des antécédents et exempté de franchise prêt de volant."
+    },
+    {
+      "code": "AUTO-020",
+      "subTheme": "Conducteur autorisé et prêt de volant",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur autorisé (prêt exceptionnel), non désigné au contrat et titulaire du permis depuis 18 mois, provoque un accident responsable à 50 %. Quelle franchise supplémentaire s'applique ?",
+      "choices": [
+        { "key": "A", "label": "Une franchise forfaitaire de 762 € en dommages uniquement, non réductible en cas de tort partagé", "correct": false },
+        { "key": "B", "label": "Aucune franchise car le prêt a été effectué avec l'accord du sociétaire", "correct": false },
+        { "key": "C", "label": "Une franchise de 380 € en RC seule, puisque la responsabilité n'est que partielle", "correct": false },
+        { "key": "D", "label": "Une franchise supplémentaire de 762 € en RC et dommages, appliquée au prorata de la responsabilité", "correct": true }
+      ],
+      "explanation": "Lorsqu'un conducteur non désigné titulaire du permis depuis moins de 2 ans a un accident responsable, une franchise supplémentaire de 762 € s'applique en RC et dommages, au prorata de la responsabilité.",
+      "trapNote": "Double piège : la franchise de 762 € joue à la fois en RC et en dommages (malgré l'accord du propriétaire), mais elle est proratisée selon la part de responsabilité.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2, diapos 11–23, 29–30, 76–96 et 109–133. J3, 11–29. J4, 110–111. J6, 67.",
+      "sourceExcerpt": "Autorisé : prêt exceptionnel avec accord. Franchise supplémentaire de 762 € en RC et dommages si conducteur non désigné, permis < 2 ans et accident responsable, au prorata de la responsabilité."
+    },
+    {
+      "code": "AUTO-021",
+      "subTheme": "Contrôle d'acceptation du COD",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un enfant du foyer, titulaire du permis depuis 3 ans, avec 1 sinistre responsable sur 24 mois et un CRM de 1,06, demande à être COD sur une voiture sport 2/3 qui est le 2e véhicule du foyer. Est-il éligible ?",
+      "choices": [
+        { "key": "A", "label": "Oui, car son CRM est inférieur à 1,18 et il ne dépasse pas 1 sinistre responsable sur 24 mois", "correct": false },
+        { "key": "B", "label": "Non, car avec un permis < 4 ans une restriction sport 2/3 s'applique dès lors que ce n'est pas le seul véhicule du foyer", "correct": true },
+        { "key": "C", "label": "Non, car un COD titulaire du permis depuis moins de 4 ans ne peut avoir aucun sinistre responsable", "correct": false },
+        { "key": "D", "label": "Oui, car la restriction sport 2/3 ne concerne que les conducteurs titulaires du permis depuis moins de 2 ans", "correct": false }
+      ],
+      "explanation": "Pour un COD ayant un permis < 4 ans, les critères sont ≤ 1 sinistre responsable sur 24 mois, CRM < 1,18 si antécédents, ET restriction sur les véhicules sport 2/3 sauf s'il s'agit du seul véhicule du foyer.",
+      "trapNote": "Même lorsque le nombre de sinistres (≤ 1) et le CRM (< 1,18) sont conformes, ne pas oublier la restriction sport 2/3 pour un permis < 4 ans quand le foyer détient plusieurs véhicules.",
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2, diapos 11–23, 29–30, 76–96 et 109–133. J3, 11–29. J4, 110–111. J6, 67.",
+      "sourceExcerpt": "Contrôler le COD : Permis < 4 ans : ≤ 1 sinistre responsable sur 24 mois, CRM < 1,18 si antécédents, restriction sport 2/3 sauf seul véhicule du foyer."
+    },
+    {
+      "code": "AUTO-022",
+      "subTheme": "Contrôle d'acceptation du COD",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels critères d'acceptation sont exigés pour déclarer un COD titulaire du permis depuis 4 ans ou plus (J2) ?",
+      "choices": [
+        { "key": "A", "label": "Au maximum 2 sinistres et un CRM strictement inférieur à 1,18", "correct": true },
+        { "key": "B", "label": "Au maximum 1 sinistre sur 24 mois et un CRM inférieur ou égal à 0,85", "correct": false },
+        { "key": "C", "label": "Aucun sinistre responsable sur 24 mois et un CRM inférieur ou égal à 1,00", "correct": false },
+        { "key": "D", "label": "Au maximum 3 sinistres sur 36 mois et un CRM strictement inférieur à 1,25", "correct": false }
+      ],
+      "explanation": "Pour un COD titulaire du permis depuis 4 ans ou plus (J2), le contrôle porte sur ≤ 2 sinistres et un CRM strictement inférieur à 1,18.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2, diapos 11–23, 29–30, 76–96 et 109–133. J3, 11–29. J4, 110–111. J6, 67.",
+      "sourceExcerpt": "Permis ≥ 4 ans (J2) : ≤ 2 sinistres et CRM < 1,18."
+    },
+    {
+      "code": "AUTO-023",
+      "subTheme": "Usage privé et Avantage kilomètre",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles caractéristiques définissent l'Avantage kilomètre en usage privé ?",
+      "choices": [
+        { "key": "A", "label": "Moins de 5 000 km/an, non-novice, CRM ≤ 0,85 et ≤ 1 sinistre RC/DV responsable sur 24 mois pour 5 % de réduction sur RC, DV et bris de glace", "correct": true },
+        { "key": "B", "label": "Accessible à toute affaire nouvelle depuis juillet 2025 avec une réduction de 10 % sur toutes les garanties", "correct": false },
+        { "key": "C", "label": "Application d'une franchise de 762 € en cas de dépassement kilométrique lors d'un sinistre responsable", "correct": true },
+        { "key": "D", "label": "Réservé depuis juillet 2025 à la défense portefeuille ou au remplacement s'il était déjà présent", "correct": true }
+      ],
+      "explanation": "L'Avantage kilomètre accorde 5 % sur RC, DV et bris de glace (< 5 000 km/an, non-novice, CRM ≤ 0,85, ≤ 1 sinistre RC/DV responsable sur 24 mois), sanctionne le dépassement lors d'un sinistre responsable par une franchise de 762 €, et est réservé depuis juillet 2025 à la défense portefeuille ou au remplacement si déjà présent.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2, diapos 11–23, 29–30, 76–96 et 109–133. J3, 11–29. J4, 110–111. J6, 67.",
+      "sourceExcerpt": "Privé : Avantage kilomètre (< 5 000 km/an, non-novice, CRM ≤ 0,85, ≤ 1 sinistre RC/DV responsable sur 24 mois -> réduction 5 % sur RC, DV, bris de glace ; franchise 762 € si dépassement lors d'un sinistre responsable ; depuis juillet 2025 réservé à défense portefeuille ou remplacement si déjà présent)."
+    },
+    {
+      "code": "AUTO-024",
+      "subTheme": "Usages professionnels, collection et changement d'usage",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle proposition décrit exactement les règles d'usage Collection, Trajet/ponctuel indépendant et changement d'usage ?",
+      "choices": [
+        { "key": "A", "label": "L'usage Collection inclut le CRM mais écarte la surprime novice, et le changement d'usage passe par avenant", "correct": false },
+        { "key": "B", "label": "Un indépendant en trajet/ponctuel relève de l'offre particulier et l'usage Collection impose la surprime novice", "correct": false },
+        { "key": "C", "label": "L'indépendant hors collection en trajet/ponctuel relève de l'offre pro, Collection est sans CRM ni surprime novice, et changer d'usage crée un nouveau contrat", "correct": true },
+        { "key": "D", "label": "Tout véhicule collection peut être utilisé en trajet professionnel régulier sans nouveau contrat", "correct": false }
+      ],
+      "explanation": "L'indépendant (hors collection) réalisant un usage trajet/ponctuel relève de l'offre pro ; l'usage Collection est limité à la vie privée sans CRM ni surprime novice ; et un changement d'usage implique un nouveau contrat.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2, diapos 11–23, 29–30, 76–96 et 109–133. J3, 11–29. J4, 110–111. J6, 67.",
+      "sourceExcerpt": "Trajet / ponctuel : offre pro pour indépendant hors collection réalisant cet usage. Pro régulier / collection : Collection = vie privée limitée, sans CRM ni surprime novice. Changement d'usage = nouveau contrat."
+    },
+    {
+      "code": "AUTO-025",
+      "subTheme": "Fiscalité des véhicules électriques",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel avantage fiscal est mentionné dans le support pour les véhicules 100 % électriques ?",
+      "choices": [
+        { "key": "A", "label": "Une suppression définitive de la cotisation CatNat pour tout véhicule hybride ou électrique", "correct": false },
+        { "key": "B", "label": "Une exonération temporaire de TSCA pour les véhicules 100 % électriques immatriculés en France selon conditions", "correct": true },
+        { "key": "C", "label": "Un abattement permanent de 5 % sur la RC identique à l'Avantage kilomètre", "correct": false },
+        { "key": "D", "label": "Une exonération automatique de surprime novice quel que soit le pays d'immatriculation", "correct": false }
+      ],
+      "explanation": "Le support indique que les véhicules 100 % électriques immatriculés en France bénéficient d'une exonération temporaire de TSCA selon conditions.",
+      "trapNote": null,
+      "sourcePdfPage": 4,
+      "sourceOriginRef": "J2, diapos 11–23, 29–30, 76–96 et 109–133. J3, 11–29. J4, 110–111. J6, 67.",
+      "sourceExcerpt": "Véhicule électrique : exonération temporaire de TSCA pour véhicules 100 % électriques immatriculés en France selon conditions."
+    },
+    {
+      "code": "AUTO-026",
+      "subTheme": "Multiplicateurs du CRM",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Pour un véhicule en usage régulier ou de plus de 3,5 t, quels sont les multiplicateurs CRM respectivement sans sinistre, avec sinistre 100 % responsable et avec sinistre partiellement responsable ?",
+      "choices": [
+        { "key": "A", "label": "× 0,95 ; × 1,25 ; × 1,125", "correct": false },
+        { "key": "B", "label": "× 0,95 ; × 1,20 ; × 1,10", "correct": false },
+        { "key": "C", "label": "× 0,93 ; × 1,25 ; × 1,125", "correct": false },
+        { "key": "D", "label": "× 0,93 ; × 1,20 ; × 1,10", "correct": true }
+      ],
+      "explanation": "En usage régulier ou pour un véhicule > 3,5 t, les multiplicateurs sont × 0,93 sans sinistre responsable, × 1,20 pour un sinistre totalement responsable et × 1,10 pour un sinistre partiellement responsable (contre × 0,95 / × 1,25 / × 1,125 en privé/trajet ≤ 3,5 t).",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2, diapos 26–40. J3, 32–53 et 65–78. J4, 13 et 33. J6, 77.",
+      "sourceExcerpt": "Sans sinistre responsable : × 0,95 (Privé/trajet ≤ 3,5 t) | × 0,93 (Régulier / > 3,5 t) ; Sinistre totalement responsable : × 1,25 | × 1,20 ; Sinistre partiellement responsable : × 1,125 | × 1,10."
+    },
+    {
+      "code": "AUTO-027",
+      "subTheme": "Champ d'application et bornes du CRM",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles affirmations sont exactes concernant les bornes, exclusions et assiettes du CRM ?",
+      "choices": [
+        { "key": "A", "label": "Le CRM débute à 1,00 avec un plancher à 0,40 et un plafond à 3,00", "correct": false },
+        { "key": "B", "label": "Les engins spéciaux, véhicules de collection et 2/3/4 roues ≤ 80 cm³ sont exclus du CRM", "correct": true },
+        { "key": "C", "label": "La surprime novice est incluse dans la prime de référence, tandis que les majorations pour circonstances aggravantes en sont exclues", "correct": true },
+        { "key": "D", "label": "Le CRM est appliqué à l'option Indemnisation Plus", "correct": true }
+      ],
+      "explanation": "Le CRM évolue entre 0,50 (min) et 3,50 (max), avec un départ à 1,00. Sont exclus les engins spéciaux, la collection et les 2/3/4 roues ≤ 80 cm³. La surprime novice entre dans la prime de référence (contrairement aux majorations pour circonstances aggravantes) et le CRM s'applique à Indemnisation Plus.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2, diapos 26–40. J3, 32–53 et 65–78. J4, 13 et 33. J6, 77.",
+      "sourceExcerpt": "Initial 1,00 ; min 0,50 ; max 3,50. Exclusions CRM : engins spéciaux, collection, 2/3/4 roues ≤ 80 cm³. Surprime novice incluse dans prime de référence ; majorations circonstances aggravantes exclues. CRM appliqué à Indemnisation Plus."
+    },
+    {
+      "code": "AUTO-028",
+      "subTheme": "Période de référence CRM",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelle est la période de référence prise en compte pour le calcul du CRM selon la règle générale et selon la règle Macif ?",
+      "choices": [
+        { "key": "A", "label": "Règle générale : 12 mois s'achevant 2 mois avant l'échéance ; Macif : année civile (1er janv – 31 déc) pour le 1er avril suivant", "correct": true },
+        { "key": "B", "label": "Règle générale : année civile pour le 1er janvier suivant ; Macif : 12 mois s'achevant 3 mois avant l'échéance", "correct": false },
+        { "key": "C", "label": "Règle générale : 12 mois s'achevant 1 mois avant l'échéance ; Macif : du 1er avril au 31 mars de chaque année", "correct": false },
+        { "key": "D", "label": "Règle générale et règle Macif sont identiques : 12 mois glissants s'achevant la veille de l'échéance annuelle", "correct": false }
+      ],
+      "explanation": "La règle générale retient une période de 12 mois s'achevant 2 mois avant l'échéance, tandis que la Macif retient l'année civile (1er janvier – 31 décembre) pour l'échéance du 1er avril suivant.",
+      "trapNote": "Attention à ne pas confondre la règle générale (échéance moins 2 mois) avec la pratique Macif (année civile pour une échéance au 1er avril, soit 3 mois d'écart).",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2, diapos 26–40. J3, 32–53 et 65–78. J4, 13 et 33. J6, 77.",
+      "sourceExcerpt": "Période : règle générale = 12 mois s'achevant 2 mois avant échéance ; Macif = année civile (1er janv – 31 déc) pour échéance du 1er avril suivant."
+    },
+    {
+      "code": "AUTO-029",
+      "subTheme": "Gel Macif et sinistres sans majoration",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire Macif est totalement responsable d'un accrochage dont le coût total s'élève à 145 €. Quel effet ce sinistre a-t-il sur son CRM à l'échéance suivante ?",
+      "choices": [
+        { "key": "A", "label": "Application du malus complet de × 1,25 car la responsabilité est totale", "correct": false },
+        { "key": "B", "label": "Application d'un demi-malus de × 1,125 en raison du faible coût du sinistre", "correct": false },
+        { "key": "C", "label": "Gel du CRM sans malus, conformément à la règle Macif pour tout sinistre responsable ≤ 153 €", "correct": true },
+        { "key": "D", "label": "Évolution favorable normale de × 0,95 comme pour un bris de glace sans responsabilité", "correct": false }
+      ],
+      "explanation": "Contrairement au vol ou au bris de glace sans responsabilité (qui ne majorent pas), un sinistre responsable d'un coût inférieur ou égal à 153 € entraîne un gel du CRM à la Macif (ni malus, ni descente).",
+      "trapNote": "Le seuil Macif de 153 € entraîne un gel du CRM, et non une poursuite de la descente de bonus.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2, diapos 26–40. J3, 32–53 et 65–78. J4, 13 et 33. J6, 77.",
+      "sourceExcerpt": "Vol ou bris de glace sans responsabilité ne majore pas. Gel Macif pour sinistre responsable de coût ≤ 153 €."
+    },
+    {
+      "code": "AUTO-030",
+      "subTheme": "Calcul pratique du CRM",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon les exemples du support, quel devient le CRM d'un conducteur en VP trajet parti de 0,95 s'il subit 1 sinistre partiellement responsable, puis celui d'un conducteur à 0,95 avec 1 sinistre 100 % responsable ?",
+      "choices": [
+        { "key": "A", "label": "1,07 puis 1,19", "correct": false },
+        { "key": "B", "label": "1,06 puis 1,18", "correct": true },
+        { "key": "C", "label": "1,05 puis 1,20", "correct": false },
+        { "key": "D", "label": "1,04 puis 1,14", "correct": false }
+      ],
+      "explanation": "En VP trajet à partir de 0,95 : sans sinistre -> 0,90 ; avec 1 sinistre partiellement responsable (× 1,125) -> 1,06 ; avec 1 sinistre 100 % responsable (× 1,25) -> 1,18 (règle de troncature à la 2e décimale).",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2, diapos 26–40. J3, 32–53 et 65–78. J4, 13 et 33. J6, 77.",
+      "sourceExcerpt": "Exemples : VP trajet 0,95 -> 0,90 sans sinistre ; 1,18 avec 1 sinistre 100 % resp. ; 1,06 avec 1 sinistre partiel. 0,80 -> 1,00 avec 1 sinistre 100 % resp."
+    },
+    {
+      "code": "AUTO-031",
+      "subTheme": "Descente rapide en cas de malus",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un conducteur malussé à 1,56 reste assuré 2 années consécutives sans aucun sinistre responsable. Que prévoit la règle de descente rapide ?",
+      "choices": [
+        { "key": "A", "label": "Son CRM descend uniquement de 5 % par an, soit 1,40 au bout de 2 ans", "correct": false },
+        { "key": "B", "label": "Son CRM revient directement à son meilleur bonus historique antérieur", "correct": false },
+        { "key": "C", "label": "Son CRM revient à 1,00 dès la fin de la première année sans sinistre responsable", "correct": false },
+        { "key": "D", "label": "Son CRM redescend directement à 1,00 après 2 ans assurés sans sinistre responsable", "correct": true }
+      ],
+      "explanation": "En cas de malus, la règle de descente rapide ramène automatiquement le CRM à 1,00 après 2 ans assurés sans sinistre responsable.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2, diapos 26–40. J3, 32–53 et 65–78. J4, 13 et 33. J6, 77.",
+      "sourceExcerpt": "Descente rapide à 1,00 après 2 ans assurés sans sinistre responsable en cas de malus."
+    },
+    {
+      "code": "AUTO-032",
+      "subTheme": "Reprise du CRM et compteur 270 jours",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un prospect venant de la concurrence présente un CRM à 0,80, une échéance au 1er janvier et aucun sinistre. Quelle règle appliquer lors d'une reprise au 1er juillet par rapport à une reprise au 1er novembre ?",
+      "choices": [
+        { "key": "A", "label": "Au 1er juillet : garder 0,80 et ajuster le compteur si cumul ≥ 270 j ; au 1er novembre : appliquer 0,76 et conserver le compteur proposé", "correct": true },
+        { "key": "B", "label": "Au 1er juillet : appliquer 0,76 immédiatement ; au 1er novembre : garder 0,80 jusqu'au 1er avril suivant", "correct": false },
+        { "key": "C", "label": "Dans les deux cas, appliquer 0,76 dès la souscription à condition de remettre un RI de moins de 2 mois", "correct": false },
+        { "key": "D", "label": "Dans les deux cas, garder 0,80 et réinitialiser le compteur de jours à zéro lors du changement d'assureur", "correct": false }
+      ],
+      "explanation": "Avec un CRM à 0,80 et une échéance concurrence au 1er janvier sans sinistre : lors d'une reprise au 1er juillet, on garde 0,80 et on ajuste le compteur si le cumul atteint ≥ 270 jours ; lors d'une reprise au 1er novembre, on applique 0,76 et on conserve le compteur proposé.",
+      "trapNote": "Cas pratique clé du cours : le seuil de 270 jours assurés commande l'évolution favorable et l'ajustement du compteur selon la date d'entrée à la Macif.",
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2, diapos 26–40. J3, 32–53 et 65–78. J4, 13 et 33. J6, 77.",
+      "sourceExcerpt": "Seuil 270 jours assurés : repère Macif pour évolution favorable. [...] Exemple compteur de jours (CRM 0,80, échéance concurrence 1er janvier, sans sinistre) : reprise au 1er juillet -> garder 0,80 et ajuster compteur si cumul ≥ 270 j ; reprise au 1er novembre -> appliquer 0,76 et conserver compteur proposé."
+    },
+    {
+      "code": "AUTO-033",
+      "subTheme": "Relevé d'informations (RI)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles sont les conditions de fraîcheur et d'historique exigées pour un relevé d'informations (RI) ?",
+      "choices": [
+        { "key": "A", "label": "Moins de 3 mois portant sur les 36 derniers mois", "correct": false },
+        { "key": "B", "label": "Moins de 1 mois portant sur les 12 derniers mois", "correct": false },
+        { "key": "C", "label": "Moins de 2 mois portant sur les 24 derniers mois", "correct": true },
+        { "key": "D", "label": "Moins de 2 mois portant sur les 60 derniers mois", "correct": false }
+      ],
+      "explanation": "Le relevé d'informations doit avoir été édité depuis moins de 2 mois et couvrir les 24 derniers mois.",
+      "trapNote": null,
+      "sourcePdfPage": 5,
+      "sourceOriginRef": "J2, diapos 26–40. J3, 32–53 et 65–78. J4, 13 et 33. J6, 77.",
+      "sourceExcerpt": "RI : moins de 2 mois portant sur 24 derniers mois."
+    },
+    {
+      "code": "AUTO-034",
+      "subTheme": "Barème du noviciat Macif",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quelles majorations s'appliquent au conducteur ayant obtenu un permis classique dans le barème du noviciat Macif (J2), par opposition au barème général ?",
+      "choices": [
+        { "key": "A", "label": "Macif : +100 % en Novice 0, +50 % en Novice 1, +25 % en Novice 2", "correct": false },
+        { "key": "B", "label": "Macif : +50 % en Novice 0, +25 % en Novice 1, 0 % en Novice 2 (barème général jusqu'à +100 % puis +50 %)", "correct": true },
+        { "key": "C", "label": "Macif : +50 % en Novice 0, 0 % dès Novice 1 (barème général : +50 % puis +25 %)", "correct": false },
+        { "key": "D", "label": "Macif : +75 % en Novice 0, +50 % en Novice 1, +25 % en Novice 2", "correct": false }
+      ],
+      "explanation": "En permis classique, le barème Macif prévoit Novice 0 (+50 %), Novice 1 (+25 %) et Novice 2 (0 %). Le barème général est distinct : jusqu'à +100 % la 1re année (+50 % en AAC), +50 % la 2e année (+25 % en AAC), puis suppression.",
+      "trapNote": "Ne pas confondre le barème légal/général (jusqu'à +100 % / +50 %) avec le barème Macif (+50 % / +25 % / 0 %).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "Permis classique (J2) : Novice 0 (+50 %), Novice 1 (+25 %), Novice 2 (0 %). [...] (Barème général distinct : 1re année jusqu'à +100 % classique / +50 % AAC, 2e année +50 % / +25 %, puis suppression.)"
+    },
+    {
+      "code": "AUTO-035",
+      "subTheme": "Noviciat et conduite accompagnée / encadrée",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un jeune conducteur issu de la conduite accompagnée ou encadrée souscrit son premier contrat Auto en tant que CP à la Macif. Quelle majoration novice lui est appliquée ?",
+      "choices": [
+        { "key": "A", "label": "+50 % la 1re année puis +25 % la 2e année", "correct": false },
+        { "key": "B", "label": "+25 % la 1re année puis 0 % dès la 2e année", "correct": false },
+        { "key": "C", "label": "+50 % la 1re année puis suppression immédiate la 2e année", "correct": false },
+        { "key": "D", "label": "Aucune majoration novice dans le barème Macif", "correct": true }
+      ],
+      "explanation": "Dans le barème Macif, la conduite accompagnée ou encadrée ne comporte aucune majoration novice, alors que le barème général prévoit +50 % la 1re année et +25 % la 2e année.",
+      "trapNote": "Piège fréquent : les taux +50 % / +25 % en AAC appartiennent au barème général, pas au barème Macif (qui applique 0 % de majoration novice en AAC/encadrée).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "Conduite accompagnée ou encadrée : pas de majoration novice dans le barème Macif. (Barème général distinct : 1re année jusqu'à +100 % classique / +50 % AAC, 2e année +50 % / +25 %, puis suppression.)"
+    },
+    {
+      "code": "AUTO-036",
+      "subTheme": "Conditions et évolution du noviciat Macif",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel critère déclenche le statut de novice à la Macif et à quelle date ce niveau évolue-t-il ?",
+      "choices": [
+        { "key": "A", "label": "Moins de 3 ans d'assurance sur les 3 dernières années ; évolution à date anniversaire après 12 mois sans sinistre responsable", "correct": true },
+        { "key": "B", "label": "Moins de 2 ans de permis B ; évolution au 1er avril suivant dès 270 jours d'assurance cumulés", "correct": false },
+        { "key": "C", "label": "Moins de 3 ans de permis B ; évolution à l'échéance annuelle même en cas de sinistre responsable ≤ 153 €", "correct": false },
+        { "key": "D", "label": "Moins de 5 ans d'assurance sur les 5 dernières années ; évolution semestrielle en l'absence de sinistre", "correct": false }
+      ],
+      "explanation": "Le noviciat Macif concerne tout conducteur ayant moins de 3 ans d'assurance sur les 3 dernières années. Il évolue à date anniversaire après 12 mois sans sinistre responsable et est gelé en cas de sinistre responsable.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "Noviciat Macif : < 3 ans d'assurance sur les 3 dernières années. [...] Évolution à date anniversaire après 12 mois sans sinistre responsable ; gel en cas de sinistre responsable."
+    },
+    {
+      "code": "AUTO-037",
+      "subTheme": "Nombre d'années de bonus à 0,50 (NAB)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment fonctionne le compteur NAB (nombre d'années de bonus à 0,50) et que produit l'atteinte du NAB 3 lors d'un 1er sinistre responsable ?",
+      "choices": [
+        { "key": "A", "label": "1re année à 0,50 = NAB 1 ; à NAB 3, le 1er sinistre est franchisé et le compteur reste à 3", "correct": false },
+        { "key": "B", "label": "1re année à 0,50 = NAB 0 ; à NAB 2, le 1er sinistre est franchisé et le compteur revient à 1", "correct": false },
+        { "key": "C", "label": "1re année à 0,50 = NAB 0 ; après 3 années acquises (NAB 3), le 1er sinistre responsable est franchisé sur CRM puis le compteur revient à 0", "correct": true },
+        { "key": "D", "label": "1re année à 0,50 = NAB 0 ; une période incomplète remet automatiquement le compteur NAB à 0", "correct": false }
+      ],
+      "explanation": "La 1re année à 0,50 correspond à NAB 0. Après 3 années acquises (NAB 3), le 1er sinistre responsable est franchisé sur le CRM, puis le compteur revient à 0. Une période incomplète gèle le compteur sans le remettre à 0.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "NAB : 1re année à 0,50 = NAB 0. Après 3 années acquises = NAB 3 -> 1er sinistre responsable franchisé sur CRM puis compteur revient à 0. Période incomplète = gel du compteur."
+    },
+    {
+      "code": "AUTO-038",
+      "subTheme": "Paliers de la Réduction Spéciale (RS)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels sont les paliers de la Réduction Spéciale (RS) au-delà de 0,50 pour les VP/voiturettes GW/camping-cars/2R d'une part, et les fourgons/transformés lourds d'autre part ?",
+      "choices": [
+        { "key": "A", "label": "De 0,95 à 0,80 par 5 points pour les VP ; de 0,98 à 0,90 par 2 points pour les fourgons", "correct": false },
+        { "key": "B", "label": "De 0,98 à 0,90 par 2 points pour VP/GW/camping-car/2R ; de 0,95 à 0,80 par 5 points pour fourgons/transformés lourds", "correct": true },
+        { "key": "C", "label": "De 0,98 à 0,88 par 2 points pour toutes les catégories de véhicules sans distinction", "correct": false },
+        { "key": "D", "label": "De 0,96 à 0,84 par 4 points pour les VP ; de 0,95 à 0,85 par 5 points pour les fourgons", "correct": false }
+      ],
+      "explanation": "Au-delà du bonus 0,50, la RS progresse de 0,98 à 0,90 par paliers de 2 points pour VP, voiturette GW, camping-car et 2R, et de 0,95 à 0,80 par paliers de 5 points pour les fourgons et transformés lourds.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "Réduction spéciale (RS) : au-delà de 0,50. Paliers 0,98 -> 0,90 par 2 points (VP, voiturette GW, camping-car, 2R) ; 0,95 -> 0,80 par 5 points (fourgons, transformés lourds)."
+    },
+    {
+      "code": "AUTO-039",
+      "subTheme": "Gel de la Réduction Spéciale (RS)",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels événements entraînent le gel de la Réduction Spéciale (RS) ?",
+      "choices": [
+        { "key": "A", "label": "Une période d'assurance incomplète", "correct": true },
+        { "key": "B", "label": "Un sinistre contractuel ou un sinistre RC de coût ≤ 153 €", "correct": true },
+        { "key": "C", "label": "Un 1er sinistre responsable franchisé par le NAB", "correct": true },
+        { "key": "D", "label": "La souscription d'un contrat Pann'Auto distinct sur Macif.fr", "correct": false }
+      ],
+      "explanation": "La RS est gelée dans quatre cas cités : période incomplète, sinistre contractuel, sinistre RC ≤ 153 € ou 1er sinistre franchisé par le NAB.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "Gelée si période incomplète, sinistre contractuel, sinistre RC ≤ 153 € ou 1er sinistre franchisé par NAB."
+    },
+    {
+      "code": "AUTO-040",
+      "subTheme": "Atténuation du malus par la RS",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire à 0,50 avec une RS de 0,94 déclare un 2e sinistre RC 100 % responsable (le malus joue). Quel est l'impact exact sur son CRM et que se passerait-il avec une RS de 0,90 ou 0,92 ?",
+      "choices": [
+        { "key": "A", "label": "CRM passe à 0,62 sans atténuation ; avec RS 0,90/0,92, le CRM reste à 0,50", "correct": false },
+        { "key": "B", "label": "CRM passe à 0,58 via 0,50 × RS × coeff malus ; avec RS 0,90/0,92, l'atténuation descend le CRM à 0,56", "correct": false },
+        { "key": "C", "label": "La RS 0,94 est simplement remise à 1,00 sans changement du CRM à 0,50", "correct": false },
+        { "key": "D", "label": "CRM passe à 0,58 (au lieu de 0,62) via 0,50 × RS × coeff malus ; avec RS 0,90 ou 0,92, la RS est remise à 1,00", "correct": true }
+      ],
+      "explanation": "Lorsque le malus joue, les RS 0,94 / 0,96 / 0,98 atténuent le malus par la formule 0,50 × RS × coeff malus (ex. 2e sinistre RC avec 0,50 et RS 0,94 -> CRM 0,58 au lieu de 0,62), tandis que les RS 0,90 et 0,92 entraînent une remise de la RS à 1,00.",
+      "trapNote": "Bien distinguer les deux tranches de RS en cas de malus : 0,94/0,96/0,98 = atténuation du malus ; 0,90/0,92 = remise de la RS à 1,00.",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "Si malus joue : atténuation avec RS 0,94/0,96/0,98 via 0,50 × RS × coeff malus (ex : 2e sinistre RC avec 0,50 et RS 0,94 -> CRM 0,58 au lieu de 0,62), et remise RS à 1,00 avec 0,90/0,92."
+    },
+    {
+      "code": "AUTO-041",
+      "subTheme": "Reprise de la Réduction Spéciale (RS)",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles conditions cumulatives permettent la reprise de la Réduction Spéciale (concurrence ou véhicule supplémentaire) ?",
+      "choices": [
+        { "key": "A", "label": "Aucun sinistre responsable dans les 12 derniers mois", "correct": true },
+        { "key": "B", "label": "Aucun sinistre contractuel dans les 36 derniers mois", "correct": false },
+        { "key": "C", "label": "Maintien au bonus 0,50 depuis au moins 3 années civiles complètes", "correct": false },
+        { "key": "D", "label": "Maintien au bonus 0,50 depuis au moins 270 jours", "correct": true }
+      ],
+      "explanation": "La reprise de la RS (concurrence ou véhicule supplémentaire) exige deux conditions : aucun sinistre responsable dans les 12 derniers mois et un maintien à 0,50 depuis au moins 270 jours.",
+      "trapNote": null,
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "Reprise RS (concurrence / véhicule supplémentaire) : aucun sinistre resp. dans 12 derniers mois et maintien à 0,50 depuis ≥ 270 j."
+    },
+    {
+      "code": "AUTO-042",
+      "subTheme": "Interruption d'assurance",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur Novice 0 interrompt son assurance pendant 2 mois avant de souscrire à la Macif, tandis qu'un conducteur Novice 1 interrompt son assurance pendant 24 mois. Quel traitement Macif (J5) s'applique à chacun ?",
+      "choices": [
+        { "key": "A", "label": "Novice 0 : CRM 1,00 et Novice 0 (aucune interruption tolérée) ; Novice 1 : conserve bonus, RS et noviciat (< 36 mois)", "correct": true },
+        { "key": "B", "label": "Les deux conservent leurs acquis puisque les interruptions sont inférieures à 36 mois", "correct": false },
+        { "key": "C", "label": "Novice 0 conserve ses acquis (< 3 mois) ; Novice 1 repart à 1,00 Novice 0 (> 12 mois)", "correct": false },
+        { "key": "D", "label": "Les deux repartent à 1,00 ou 0,95 (selon 270 j) et Novice 0 dès qu'il y a interruption", "correct": false }
+      ],
+      "explanation": "Dans l'application Macif (J5), les non-novices et novices 1/2 conservent bonus, RS et noviciat pour une interruption < 36 mois (au-delà : 1,00 ou 0,95 selon 270 j et Novice 0). En revanche, pour un Novice 0, aucune interruption n'est tolérée (CRM 1,00 et Novice 0).",
+      "trapNote": "Double piège : ne pas confondre la règle générale (nouvelle réduction si interruption ≤ 3 mois), la tolérance Macif (< 36 mois pour non-novices et novices 1/2) et l'exception stricte du Novice 0 (aucune interruption tolérée).",
+      "sourcePdfPage": 6,
+      "sourceOriginRef": "J2, diapos 30 et 86–96. J3, 75–78 et 85–104. J5, 18–22 et 117–124.",
+      "sourceExcerpt": "Application Macif J5 : non-novices et novices 1/2 : interruption < 36 mois conserve bonus, RS et noviciat ; au-delà : 1,00 ou 0,95 (selon 270 j) et Novice 0. Pour Novice 0 : aucune interruption tolérée (CRM 1,00 et Novice 0)."
+    },
+    {
+      "code": "AUTO-043",
+      "subTheme": "Reprise des antécédents — 2e véhicule",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Un sociétaire Macif acquiert un 2e véhicule dont il est également CP. Comment sont déterminés le CRM déclaré, le CRM retenu, la RS et le NAB ?",
+      "choices": [
+        { "key": "A", "label": "Déclaré = 1,00 ; retenu = CRM du 1er véhicule sans reprise de RS ni de NAB", "correct": false },
+        { "key": "B", "label": "Déclaré = CRM du 1er véhicule avec RS intégrée ; retenu = alignement sur 0,50 d'office", "correct": false },
+        { "key": "C", "label": "Déclaré = CRM du 1er véhicule actualisé ; retenu = maintien du déclaré + reprise RS du 1er véhicule, NAB selon expérience réelle", "correct": true },
+        { "key": "D", "label": "Déclaré = moyenne entre 1,00 et le CRM du 1er véhicule ; retenu = maintien du déclaré sans RS", "correct": false }
+      ],
+      "explanation": "Pour un 2e véhicule nouvellement acquis avec le même CP : le CRM déclaré est celui du 1er véhicule actualisé, le CRM retenu maintient ce déclaré avec reprise de la RS du 1er véhicule, et le NAB suit l'expérience réelle.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J3, diapos 49–53 et 67–78. J4, 12–91. J5, 64. J6, 74–77.",
+      "sourceExcerpt": "2e véhicule nouvellement acquis, même CP : déclaré = CRM du 1er véhicule actualisé ; retenu = maintien du déclaré + reprise RS du 1er véhicule, NAB selon expérience réelle."
+    },
+    {
+      "code": "AUTO-044",
+      "subTheme": "Reprise des antécédents — 3e véhicule et alignement",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un même CP assure déjà deux véhicules à 0,54 et 0,50 puis acquiert un 3e véhicule. Quels sont le CRM déclaré et le CRM retenu s'il est éligible à l'alignement (et s'il est inéligible) ?",
+      "choices": [
+        { "key": "A", "label": "Déclaré 0,50 dans tous les cas ; retenu 0,50 si éligible ou 0,54 si inéligible", "correct": false },
+        { "key": "B", "label": "Déclaré 0,52 (moyenne hors RS) ; retenu 0,50 si éligible (sinon maintien 0,52 + RS la moins favorable)", "correct": true },
+        { "key": "C", "label": "Déclaré 0,52 (moyenne avec RS) ; retenu 0,50 si éligible (sinon maintien 0,52 + RS la plus favorable)", "correct": false },
+        { "key": "D", "label": "Déclaré 0,54 (le moins favorable) ; retenu 0,52 si éligible (sinon maintien 0,54 sans RS)", "correct": false }
+      ],
+      "explanation": "Pour un 3e véhicule ou plus avec le même CP, le CRM déclaré est la moyenne des CRM déjà assurés hors RS (ici 0,52). S'il est éligible à l'alignement, le retenu passe aux CRM/NAB/RS les plus favorables (0,50) ; sinon, maintien du déclaré et de la RS la moins favorable.",
+      "trapNote": "Double subtilité : la moyenne déclarée se calcule hors RS, et en cas d'inéligibilité à l'alignement, c'est la RS la moins favorable qui est retenue.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J3, diapos 49–53 et 67–78. J4, 12–91. J5, 64. J6, 74–77.",
+      "sourceExcerpt": "3e véhicule ou plus, même CP : déclaré = moyenne des CRM déjà assurés hors RS ; retenu = alignement possible sur CRM/NAB/RS les plus favorables (si inéligible : maintien du déclaré + RS la moins favorable). [...] Exemple : 2 véhicules à 0,54 et 0,50 -> 3e déclaré à 0,52 -> si alignement éligible, retenu 0,50."
+    },
+    {
+      "code": "AUTO-045",
+      "subTheme": "Mise à parité dans le couple",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans le cadre d'une mise à parité entre conjoints, concubins ou partenaires de PACS, quels éléments sont alignés et lesquels restent personnels au conducteur ?",
+      "choices": [
+        { "key": "A", "label": "CRM, RS, NAB et noviciat sont tous mis à parité sur tous les véhicules du foyer, y compris les deux-roues", "correct": false },
+        { "key": "B", "label": "Seul le CRM est mis à parité sur les 4 roues ; la RS, le NAB et le noviciat restent personnels", "correct": false },
+        { "key": "C", "label": "CRM et NAB sont mis à parité sur les 4 roues ; la RS et le noviciat restent propres au conducteur", "correct": false },
+        { "key": "D", "label": "CRM et RS les plus favorables sont mis à parité sur les 4 roues du couple ; NAB et noviciat restent propres au conducteur", "correct": true }
+      ],
+      "explanation": "La mise à parité concerne les 4 roues du couple pour le CRM et la RS les plus favorables. Le NAB demeure propre au conducteur et le noviciat suit son expérience réelle.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J3, diapos 49–53 et 67–78. J4, 12–91. J5, 64. J6, 74–77.",
+      "sourceExcerpt": "Conjoint/concubin/PACS : mise à parité sur les 4 roues du couple (CRM et RS les plus favorables ; NAB propre au conducteur et noviciat selon son expérience)."
+    },
+    {
+      "code": "AUTO-046",
+      "subTheme": "Parité après séparation ou divorce",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Après une séparation ou un divorce, dans quel délai et selon quelles modalités la parité peut-elle être accordée ?",
+      "choices": [
+        { "key": "A", "label": "Sous 36 mois, sur 4 roues, pour acquisition ou reprise d'un véhicule dont l'ex-conjoint était seul CP (CRM et RS à la date de séparation)", "correct": true },
+        { "key": "B", "label": "Sous 24 mois, sur 2 et 4 roues, avec reprise du CRM, de la RS et du NAB à la date du nouveau contrat", "correct": false },
+        { "key": "C", "label": "Sous 12 mois, uniquement en cas de divorce judiciaire, avec reprise du CRM seul à la date du jugement", "correct": false },
+        { "key": "D", "label": "Sans limite de délai, dès lors que le demandeur était déclaré COD avant la séparation", "correct": false }
+      ],
+      "explanation": "En cas de séparation ou de divorce, la parité est possible sous 36 mois sur un véhicule 4 roues pour l'acquisition ou la reprise d'un véhicule dont l'ex-conjoint était seul CP, avec reprise du CRM et de la RS à la date de séparation.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J3, diapos 49–53 et 67–78. J4, 12–91. J5, 64. J6, 74–77.",
+      "sourceExcerpt": "Séparation/divorce : parité possible sous 36 mois sur 4 roues pour acquisition ou reprise d'un véhicule dont l'ex-conjoint était seul CP (reprise CRM et RS à la date de séparation)."
+    },
+    {
+      "code": "AUTO-047",
+      "subTheme": "COD qui devient CP",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un enfant déclaré COD (hors conjoint) a eu un sinistre responsable avant de devenir CP. Comment ce sinistre est-il traité selon qu'il était assuré chez Macif ou à la concurrence, et d'où part son noviciat ?",
+      "choices": [
+        { "key": "A", "label": "Malus chez Macif comme à la concurrence ; noviciat à compter de la date d'obtention du permis B", "correct": false },
+        { "key": "B", "label": "Gel de l'évolution chez Macif comme à la concurrence ; noviciat à compter de la date du nouveau contrat CP", "correct": false },
+        { "key": "C", "label": "Gel de l'évolution chez Macif mais malus à la concurrence ; noviciat à compter de la date d'enregistrement du COD", "correct": true },
+        { "key": "D", "label": "Aucun impact sur le CRM dans les deux cas ; noviciat à compter de la date de naissance du contrat initial", "correct": false }
+      ],
+      "explanation": "Pour un COD (hors conjoint) qui devient CP, un sinistre responsable entraîne un gel de l'évolution chez Macif, mais un malus lorsqu'il provient de la concurrence. Le noviciat part de la date d'enregistrement du COD.",
+      "trapNote": "Double piège : traitement asymétrique du sinistre responsable (gel chez Macif vs malus à la concurrence) et point de départ du noviciat à la date d'enregistrement du COD (et non du permis B).",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J3, diapos 49–53 et 67–78. J4, 12–91. J5, 64. J6, 74–77.",
+      "sourceExcerpt": "COD qui devient CP : hors conjoint, sinistre responsable -> gel de l'évolution chez Macif, malus à la concurrence. Noviciat part de la date d'enregistrement du COD."
+    },
+    {
+      "code": "AUTO-048",
+      "subTheme": "Conditions communes alignement et parité",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles conditions sont communes à l'alignement et à la mise à parité ?",
+      "choices": [
+        { "key": "A", "label": "Une ancienneté minimale de 3 ans comme sociétaire Macif", "correct": false },
+        { "key": "B", "label": "Aucun sinistre responsable sur les 24 derniers mois", "correct": true },
+        { "key": "C", "label": "Une application rétroactive possible sur les 12 derniers mois", "correct": false },
+        { "key": "D", "label": "Aucune dérogation de niveau D, et une application sans rétroactivité", "correct": true }
+      ],
+      "explanation": "L'alignement et la parité exigent cumulativement l'absence de sinistre responsable sur 24 mois et l'absence de dérogation niveau D, et s'appliquent sans rétroactivité.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J3, diapos 49–53 et 67–78. J4, 12–91. J5, 64. J6, 74–77.",
+      "sourceExcerpt": "Conditions communes alignement & parité : aucun sinistre responsable sur 24 mois ni dérogation niveau D. Sans rétroactivité."
+    },
+    {
+      "code": "AUTO-049",
+      "subTheme": "Justificatifs de vie commune",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Dans quels cas un justificatif de vie commune (ou un justificatif spécifique) est-il exigé pour une mise à parité au sein d'un couple ?",
+      "choices": [
+        { "key": "A", "label": "Un justificatif est exigé pour tous les couples, y compris mariés et pacsés", "correct": false },
+        { "key": "B", "label": "Preuve de vie commune si les deux concubins ont ≥ 23 ans (si l'un est plus jeune : enfant ou achat immobilier commun) ; aucun justificatif pour mariage/PACS", "correct": true },
+        { "key": "C", "label": "Preuve de vie commune uniquement si les deux concubins ont moins de 23 ans ; aucun justificatif au-delà de 23 ans", "correct": false },
+        { "key": "D", "label": "Justificatif exigé pour le PACS et le concubinage ; seul le mariage en est dispensé", "correct": false }
+      ],
+      "explanation": "Une preuve de vie commune est demandée si les deux concubins ont 23 ans ou plus ; si l'un est plus jeune, il faut un enfant ou un achat immobilier commun. En cas de mariage ou de PACS, aucun justificatif n'est demandé.",
+      "trapNote": "Attention au seuil d'âge des concubins (23 ans) et à l'absence de justificatif demandé tant pour le mariage que pour le PACS.",
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J3, diapos 49–53 et 67–78. J4, 12–91. J5, 64. J6, 74–77.",
+      "sourceExcerpt": "Preuve de vie commune demandée si les deux concubins ont 23 ans ou plus (si l'un est plus jeune : enfant ou achat immobilier commun). Mariage/PACS : aucun justificatif demandé."
+    },
+    {
+      "code": "AUTO-050",
+      "subTheme": "Reconstitution des antécédents et changement de CP",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment s'opèrent la reconstitution des antécédents d'un conjoint et le changement de conducteur principal ?",
+      "choices": [
+        { "key": "A", "label": "Conjoint Macif et conjoint COD concurrence partent tous deux du permis B, avec sinistres sur 24 mois", "correct": false },
+        { "key": "B", "label": "En cas de changement de CP sans antécédent, le nouveau CP reprend automatiquement le CRM de l'ancien CP", "correct": false },
+        { "key": "C", "label": "Le conjoint Macif part de la date du RI et les sinistres responsables sont intégrés sur 3 ans", "correct": false },
+        { "key": "D", "label": "Conjoint Macif part du permis B, conjoint COD concurrence part de la date de déclaration au RI (sinistres sur 5 ans) ; changement de CP = antécédents personnels ou 1,00 Novice 0", "correct": true }
+      ],
+      "explanation": "La reconstitution du conjoint Macif part du permis B, celle du conjoint COD concurrence part de la date de déclaration au RI, avec intégration des sinistres responsables sur 5 ans. En cas de changement de CP, on reprend ses antécédents personnels ou 1,00 Novice 0 sans antécédent.",
+      "trapNote": null,
+      "sourcePdfPage": 7,
+      "sourceOriginRef": "J3, diapos 49–53 et 67–78. J4, 12–91. J5, 64. J6, 74–77.",
+      "sourceExcerpt": "Changement de CP : antécédents personnels du nouveau CP ou 1,00 Novice 0 sans antécédent. [...] Reconstitution & justificatifs : conjoint Macif part du permis B ; conjoint COD concurrence part de la date de déclaration au RI ; sinistres responsables intégrés sur 5 ans."
+    },
+    {
+      "code": "AUTO-051",
+      "subTheme": "Conduite accompagnée (AAC)",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles conditions caractérisent la conduite accompagnée (AAC) à la Macif ?",
+      "choices": [
+        { "key": "A", "label": "Accessible dès 15 ans sur un véhicule de PTAC ≤ 3,5 t", "correct": true },
+        { "key": "B", "label": "Accompagnateur âgé d'au moins 21 ans avec 3 ans de permis et surcoût tarifaire spécifique", "correct": false },
+        { "key": "C", "label": "Accompagnateur apparenté âgé d'au moins 23 ans, titulaire du permis ≥ 5 ans et CP Macif", "correct": true },
+        { "key": "D", "label": "CRM ≤ 0,85, au plus 1 sinistre RC sur 3 ans, sans surcoût ni franchise spécifique", "correct": true }
+      ],
+      "explanation": "L'AAC à la Macif s'ouvre dès 15 ans sur véhicule ≤ 3,5 t avec un accompagnateur apparenté ≥ 23 ans, permis ≥ 5 ans, CP Macif, CRM ≤ 0,85 et ≤ 1 sinistre RC sur 3 ans, sans surcoût ni franchise spécifique.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4, diapos 98–137. Voir aussi J2, 131, et J3, 11–13.",
+      "sourceExcerpt": "Conduite accompagnée (AAC) : dès 15 ans, véhicule ≤ 3,5 t, accompagnateur apparenté ≥ 23 ans, permis ≥ 5 ans, CP Macif, CRM ≤ 0,85, ≤ 1 sinistre RC sur 3 ans. Pas de surcoût ni franchise spécifique."
+    },
+    {
+      "code": "AUTO-052",
+      "subTheme": "Conduite encadrée vs supervisée",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un élève majeur obtient son permis après une conduite supervisée, tandis qu'un jeune de 16 ans en formation métiers de la route suit une conduite encadrée. Comment sont-ils traités pour le noviciat ?",
+      "choices": [
+        { "key": "A", "label": "La conduite encadrée est traitée comme l'AAC, alors que la conduite supervisée est traitée comme un permis normal pour le noviciat", "correct": true },
+        { "key": "B", "label": "Les deux dispositifs sont traités exactement comme l'AAC sans majoration novice", "correct": false },
+        { "key": "C", "label": "La conduite supervisée est traitée comme l'AAC, tandis que la conduite encadrée est traitée comme un permis normal", "correct": false },
+        { "key": "D", "label": "Les deux dispositifs entraînent systématiquement le barème Novice 0 à +50 %", "correct": false }
+      ],
+      "explanation": "La conduite encadrée (dès 16 ans, formation aux métiers de la route) est assimilée à l'AAC, alors que la conduite supervisée (élève majeur) est traitée comme un permis normal en matière de noviciat.",
+      "trapNote": "Attention : si la conduite supervisée figure bien parmi les exceptions au prêt de volant, elle est traitée comme un permis normal pour le noviciat (à la différence de l'encadrée).",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4, diapos 98–137. Voir aussi J2, 131, et J3, 11–13.",
+      "sourceExcerpt": "Encadrée / supervisée : Encadrée dès 16 ans (formation métiers route, traitée comme AAC). Supervisée (élève majeur, traitée comme permis normal pour noviciat)."
+    },
+    {
+      "code": "AUTO-053",
+      "subTheme": "Permis B dès 17 ans",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Depuis 2024, le permis B peut être obtenu dès 17 ans. Quelles règles spécifiques la Macif applique-t-elle aux conducteurs âgés de 17 ans ?",
+      "choices": [
+        { "key": "A", "label": "Ils peuvent être désignés COD uniquement, toute désignation CP étant impossible avant 18 ans", "correct": false },
+        { "key": "B", "label": "Ils peuvent assurer librement une voiture ou un fourgon dès lors que leurs parents sont sociétaires", "correct": false },
+        { "key": "C", "label": "La désignation en CP ou COD est réservée aux enfants de sociétaires, et le fourgon est exclu avant 18 ans", "correct": true },
+        { "key": "D", "label": "Toute personne de 17 ans titulaire du permis B peut être désignée CP sans lien avec un sociétaire", "correct": false }
+      ],
+      "explanation": "Pour les titulaires du permis B âgés de 17 ans (possible depuis 2024), la désignation comme CP ou COD est réservée aux enfants de sociétaires, et l'assurance d'un fourgon est exclue avant 18 ans.",
+      "trapNote": "Deux restrictions cumulatives à ne pas oublier pour les 17 ans : enfants de sociétaires uniquement (CP/COD) et exclusion du fourgon avant 18 ans.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4, diapos 98–137. Voir aussi J2, 131, et J3, 11–13.",
+      "sourceExcerpt": "Permis B dès 17 ans depuis 2024. [...] Pour les 17 ans, désignation CP/COD réservée aux enfants de sociétaires et fourgon exclu avant 18 ans."
+    },
+    {
+      "code": "AUTO-054",
+      "subTheme": "Permis européen et permis hors Europe",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle différence oppose la validité en France d'un permis européen à celle d'un permis hors Europe (hors statuts particuliers) ?",
+      "choices": [
+        { "key": "A", "label": "Le permis européen doit être échangé sous 1 an, tandis que le permis hors Europe n'a aucune obligation d'échange", "correct": false },
+        { "key": "B", "label": "L'échange du permis européen est possible sans obligation, alors qu'un délai d'un an depuis le 1er titre de séjour s'applique hors Europe", "correct": true },
+        { "key": "C", "label": "Les deux permis doivent obligatoirement être échangés dans un délai de 6 mois après l'installation", "correct": false },
+        { "key": "D", "label": "Le permis hors Europe est valable 3 ans à compter du 1er titre de séjour avant échange obligatoire", "correct": false }
+      ],
+      "explanation": "L'échange d'un permis européen est possible sans obligation. Pour un permis hors Europe, la règle est un délai d'un an depuis le 1er titre de séjour (hors régimes spécifiques).",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4, diapos 98–137. Voir aussi J2, 131, et J3, 11–13.",
+      "sourceExcerpt": "Permis européen : échange possible sans obligation. Permis hors Europe : délai d'un an depuis 1er titre de séjour."
+    },
+    {
+      "code": "AUTO-055",
+      "subTheme": "Lecture du titre de permis",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Lors du contrôle d'un titre de permis, que devez-vous vérifier au sujet du NEPH, de la colonne 11 et du code 105 ?",
+      "choices": [
+        { "key": "A", "label": "Le NEPH change après chaque annulation, la colonne 11 donne la date d'obtention et le code 105 indique l'AAC", "correct": false },
+        { "key": "B", "label": "Le NEPH est attribué depuis 2024, la colonne 11 donne la catégorie et le code 105 indique le permis B96", "correct": false },
+        { "key": "C", "label": "Le NEPH identifie le véhicule, la colonne 11 indique le pays d'émission et le code 105 signale la conduite supervisée", "correct": false },
+        { "key": "D", "label": "Le NEPH est conservé depuis 2010 même après annulation, la colonne 11 donne la date de fin et le code 105 signale invalidation ou annulation", "correct": true }
+      ],
+      "explanation": "Depuis 2010, le NEPH est conservé même après annulation. La date de fin figure en colonne 11, et le code 105 signale une invalidation ou annulation (codes à examiner : 69, 78, 105, 108, 109).",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4, diapos 98–137. Voir aussi J2, 131, et J3, 11–13.",
+      "sourceExcerpt": "Lecture du titre : NEPH conservé depuis 2010 même après annulation. Date de fin en colonne 11. Code 105 signale invalidation ou annulation (examiner codes 69/78/105/108/109)."
+    },
+    {
+      "code": "AUTO-056",
+      "subTheme": "Traitement d'un risque aggravé en portefeuille",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Vous constatez un risque aggravé sur un véhicule déjà assuré en portefeuille. Quelle conduite devez-vous tenir immédiatement ?",
+      "choices": [
+        { "key": "A", "label": "Établir un avenant de majoration circonstances aggravantes et le faire signer par code SMS", "correct": false },
+        { "key": "B", "label": "Prévenir l'encadrement et laisser le service Production Après-Vente traiter la situation sans établir d'avenant", "correct": true },
+        { "key": "C", "label": "Résilier immédiatement le contrat en « Sans effet » et créer une affaire nouvelle avec dérogation", "correct": false },
+        { "key": "D", "label": "Effectuer un changement de véhicule (résiliation G1) pour réinitialiser l'acceptation du risque", "correct": false }
+      ],
+      "explanation": "Face à un risque aggravé sur un véhicule déjà en portefeuille, le conseiller doit prévenir l'encadrement et laisser le service Production Après-Vente traiter le dossier, sans établir d'avenant.",
+      "trapNote": "Piège opérationnel majeur : il ne faut surtout pas établir d'avenant soi-même sur un risque aggravé déjà en portefeuille.",
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4, diapos 98–137. Voir aussi J2, 131, et J3, 11–13.",
+      "sourceExcerpt": "Risque aggravé : pour un véhicule déjà en portefeuille, prévenir l'encadrement et laisser le service Production Après-Vente traiter la situation sans établir d'avenant."
+    },
+    {
+      "code": "AUTO-057",
+      "subTheme": "Exceptions au prêt de volant",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels conducteurs figurent parmi les exceptions à la franchise prêt de volant listées en page 8 ?",
+      "choices": [
+        { "key": "A", "label": "Le CP, son conjoint assimilé et le COD", "correct": true },
+        { "key": "B", "label": "Un jeune permis déjà CP à la Macif", "correct": true },
+        { "key": "C", "label": "Un conducteur en apprentissage ou ayant obtenu son permis via AAC, conduite encadrée ou conduite supervisée", "correct": true },
+        { "key": "D", "label": "Tout ami titulaire d'un permis classique de moins de 2 ans empruntant exceptionnellement le véhicule", "correct": false }
+      ],
+      "explanation": "Les exceptions au prêt de volant couvrent : CP et conjoint assimilé, COD, jeune permis déjà CP Macif, conducteur en apprentissage ou ayant obtenu son permis via AAC / conduite encadrée / supervisée, ainsi que certains salariés en déplacement pour leur employeur.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4, diapos 98–137. Voir aussi J2, 131, et J3, 11–13.",
+      "sourceExcerpt": "Exceptions au prêt de volant : CP et conjoint assimilé, COD, jeune permis déjà CP Macif, conducteur en apprentissage ou ayant obtenu permis via AAC/conduite encadrée/supervisée, certains salariés en déplacement pour employeur."
+    },
+    {
+      "code": "AUTO-058",
+      "subTheme": "Cas particuliers des permis hors Europe",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles règles particulières le support précise-t-il pour les permis britanniques, les étudiants et les réfugiés ou demandeurs d'asile ?",
+      "choices": [
+        { "key": "A", "label": "Permis britanniques distingués selon le 1er janvier 2021 ; étudiants sur la durée des études ; réfugiés/demandeurs d'asile sur titre provisoire", "correct": true },
+        { "key": "B", "label": "Permis britanniques assimilés sans date limite aux permis UE ; étudiants limités à 1 an ; réfugiés exclus jusqu'au titre définitif", "correct": false },
+        { "key": "C", "label": "Permis britanniques distingués selon le 1er avril 2024 ; étudiants et réfugiés soumis au délai strict d'un an", "correct": false },
+        { "key": "D", "label": "Échange immédiat obligatoire pour tous les permis britanniques, étudiants et demandeurs d'asile dès l'entrée en France", "correct": false }
+      ],
+      "explanation": "Parmi les permis hors Europe, les permis britanniques sont distingués selon la date du 1er janvier 2021, les étudiants peuvent conduire sur la durée de leurs études et les réfugiés/demandeurs d'asile sur leur titre provisoire.",
+      "trapNote": null,
+      "sourcePdfPage": 8,
+      "sourceOriginRef": "J4, diapos 98–137. Voir aussi J2, 131, et J3, 11–13.",
+      "sourceExcerpt": "permis britanniques distingués selon date du 1er janvier 2021 ; étudiants sur durée études ; réfugiés/demandeurs d'asile sur titre provisoire."
+    },
+    {
+      "code": "AUTO-059",
+      "subTheme": "Objet VP et carte grise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Sur la carte grise, quelle association entre rubriques et informations est exacte pour identifier un véhicule ?",
+      "choices": [
+        { "key": "A", "label": "J1 = carrosserie, J3 = genre, F2 = numéro d'ordre, D2 = PTAC", "correct": false },
+        { "key": "B", "label": "J1 = PTAC, J3 = type/variante/version, F2 = genre, D2 = carrosserie", "correct": false },
+        { "key": "C", "label": "J1 = genre, J3 = carrosserie, F2 = PTAC, D2 = type/variante/version", "correct": true },
+        { "key": "D", "label": "J1 = type/variante/version, J3 = PTAC, F2 = carrosserie, D2 = genre", "correct": false }
+      ],
+      "explanation": "Sur la carte grise : J1 correspond au genre, J3 à la carrosserie, F2 au PTAC et D2 au type/variante/version (le numéro d'ordre donnant tarif et acceptation ; l'objet VP couvre le genre VP ≤ 9 places assises + certains utilitaires issus de VP classés CTTE/VASP).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2, diapos 58–67 et 120–126. J3, 53–63, 96–104. J4, 14 et 89. J5, 28–69.",
+      "sourceExcerpt": "Objet VP : genre VP ≤ 9 places assises (+ certains utilitaires issus de VP classés CTTE/VASP). Carte grise : J1 genre, J3 carrosserie, F2 PTAC, D2 type/variante/version. Numéro d'ordre donne tarif et acceptation."
+    },
+    {
+      "code": "AUTO-060",
+      "subTheme": "Incohérence d'immatriculation en cours de contrat",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Une incohérence de plaque d'immatriculation est détectée. Quelle action correspond exactement à un contrat « provisoire/planifié » versus un contrat « en vigueur » ?",
+      "choices": [
+        { "key": "A", "label": "Provisoire/planifié : changement de véhicule (résiliation G1) ; en vigueur : résilier « Sans effet » et refaire à date initiale", "correct": false },
+        { "key": "B", "label": "Dans les deux cas, corriger directement la plaque par simple avenant sans résiliation", "correct": false },
+        { "key": "C", "label": "Provisoire/planifié : repartir du contrat résilié ; en vigueur : ouvrir un incident FVA", "correct": false },
+        { "key": "D", "label": "Provisoire/planifié : résilier « Sans effet » et refaire à date initiale ; en vigueur : refaire devis et changement de véhicule (résiliation G1)", "correct": true }
+      ],
+      "explanation": "Pour une incohérence de plaque : contrat en vigueur -> refaire devis et changement de véhicule (résiliation G1) ; contrat provisoire/planifié -> résilier « Sans effet » et refaire à date initiale ; remise en cours -> repartir du contrat résilié et changement de véhicule.",
+      "trapNote": "Ne pas confondre la procédure selon le statut du contrat : « Sans effet » pour un provisoire/planifié, résiliation G1 (changement de véhicule) pour un contrat en vigueur.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2, diapos 58–67 et 120–126. J3, 53–63, 96–104. J4, 14 et 89. J5, 28–69.",
+      "sourceExcerpt": "Incohérence plaque en cours de contrat : contrat en vigueur -> refaire devis et changement de véhicule (résiliation G1) ; contrat provisoire/planifié -> résilier « Sans effet » et refaire à date initiale ; remise en cours -> repartir du contrat résilié et changement de véhicule."
+    },
+    {
+      "code": "AUTO-061",
+      "subTheme": "Systèmes G2A, Guidewire (PE/PC) et Host",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles attributions d'outils informatiques sont conformes au support ?",
+      "choices": [
+        { "key": "A", "label": "G2A centralise les informations", "correct": true },
+        { "key": "B", "label": "Guidewire PE vend et modifie auto et 2R, tandis que PC gère contrats, voiturettes et rejets/dérogations", "correct": true },
+        { "key": "C", "label": "Guidewire PE gère le quittancement ainsi que les camping-cars et les remorques", "correct": false },
+        { "key": "D", "label": "Host gère fourgons, remorques, camping-cars, engins spéciaux, transformés lourds et quittancement", "correct": true }
+      ],
+      "explanation": "G2A centralise ; Guidewire PE vend/modifie auto et 2R ; Guidewire PC gère les contrats, voiturettes et rejets/dérogations ; Host gère fourgons, remorques, camping-cars, engins spéciaux, transformés lourds et le quittancement.",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2, diapos 58–67 et 120–126. J3, 53–63, 96–104. J4, 14 et 89. J5, 28–69.",
+      "sourceExcerpt": "Systèmes : G2A (centralise) ; Guidewire (PE vend/modifie auto et 2R ; PC gère contrats, voiturettes, rejets/dérogations) ; Host (fourgons, remorques, camping-cars, engins spéciaux, transformés lourds, quittancement)."
+    },
+    {
+      "code": "AUTO-062",
+      "subTheme": "Fourgon (FG) et transactions Host",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment est défini l'objet Fourgon (FG) et quelles sont ses transactions Host (nomenclature, devis, contrat) ?",
+      "choices": [
+        { "key": "A", "label": "2,2 à 3,5 t non issus de berline/break/combispace ; Host : CCFG (nomenclature), EDAFG (devis), EAFG (contrat)", "correct": true },
+        { "key": "B", "label": "1,5 à 3,5 t y compris dérivés de berline/break ; Host : TATL (nomenclature), EAFG (devis), EDAFG (contrat)", "correct": false },
+        { "key": "C", "label": "Supérieur à 3,5 t uniquement ; Host : CCES (nomenclature), EDAFG (devis), TARM (contrat)", "correct": false },
+        { "key": "D", "label": "2,2 à 4,25 t non issus de berline ; Host : CCFG (devis), EDAFG (contrat), EAFG (nomenclature)", "correct": false }
+      ],
+      "explanation": "Le Fourgon (FG) correspond aux véhicules de 2,2 à 3,5 t non issus de berline/break/combispace. Sur Host, ses transactions sont CCFG (nomenclature), EDAFG (devis) et EAFG (contrat).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2, diapos 58–67 et 120–126. J3, 53–63, 96–104. J4, 14 et 89. J5, 28–69.",
+      "sourceExcerpt": "Fourgon (FG) : 2,2 à 3,5 t non issus berline/break/combispace. Host : CCFG (nomenclature), EDAFG (devis), EAFG (contrat)."
+    },
+    {
+      "code": "AUTO-063",
+      "subTheme": "Codes novices Fourgon sur Host",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Sur Host, pour un contrat Fourgon (FG), quels codes novices distinguent un conducteur issu de l'AAC des autres conducteurs novices ?",
+      "choices": [
+        { "key": "A", "label": "Code Q pour l'AAC et code W pour les autres novices", "correct": false },
+        { "key": "B", "label": "Code W pour l'AAC et code Q pour les autres novices", "correct": true },
+        { "key": "C", "label": "Code O pour l'AAC et code G1 pour les autres novices", "correct": false },
+        { "key": "D", "label": "Code C pour l'AAC et code E pour les autres novices", "correct": false }
+      ],
+      "explanation": "Pour les fourgons sur Host, le code novice W désigne la conduite accompagnée (AAC) et le code Q désigne les autres conducteurs novices.",
+      "trapNote": "Ne pas inverser W (AAC) et Q (autres novices), ni les confondre avec la clause O des anciens COD migrés.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2, diapos 58–67 et 120–126. J3, 53–63, 96–104. J4, 14 et 89. J5, 28–69.",
+      "sourceExcerpt": "Codes novices : W (AAC) et Q (autres)."
+    },
+    {
+      "code": "AUTO-064",
+      "subTheme": "Contrats migrés (28 septembre 2025)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un contrat a été migré le 28 septembre 2025 (« Ancienne Offre », intercalaire A00x). Que provoquent respectivement une modification et un remplacement de véhicule ?",
+      "choices": [
+        { "key": "A", "label": "Une modification conserve l'Ancienne Offre A00x sans signature ; seul le remplacement bascule en Nouvelle Offre", "correct": false },
+        { "key": "B", "label": "Les deux opérations conservent l'intercalaire A00x et l'historique bascule entièrement dans Guidewire PE", "correct": false },
+        { "key": "C", "label": "Une modification déclenche la Nouvelle Offre avec signature des CP, et un remplacement passe au format A5xx", "correct": true },
+        { "key": "D", "label": "Une modification passe au format A5xx sans signature des CP, et les anciens documents sont supprimés de GED-Arpège", "correct": false }
+      ],
+      "explanation": "Sur un contrat migré le 28 septembre 2025 (« Ancienne Offre », intercalaire A00x), toute modification déclenche le passage en Nouvelle Offre avec signature des CP, et un remplacement de véhicule fait passer au format A5xx (historique Host/ENOTM sur Host, documents dans GED-Arpège).",
+      "trapNote": "Même une simple modification sur un contrat migré A00x entraîne le basculement en Nouvelle Offre et une signature des CP.",
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2, diapos 58–67 et 120–126. J3, 53–63, 96–104. J4, 14 et 89. J5, 28–69.",
+      "sourceExcerpt": "Contrat migré (28 septembre 2025) : « Ancienne Offre », intercalaire A00x ; modification déclenche Nouvelle Offre + signature CP ; remplacement véhicule passe au format A5xx. Historique Host/ENOTM sur Host, documents GED-Arpège."
+    },
+    {
+      "code": "AUTO-065",
+      "subTheme": "Ancien COD sur contrat migré",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "En consultant un contrat migré, vous voyez une date de fin sur un ancien COD dans l'écran CCOND, accompagnée de la clause O et d'une note NEXCHA. Que devez-vous en conclure ?",
+      "choices": [
+        { "key": "A", "label": "Le COD a été résilié à la date affichée dans CCOND et ne bénéficie plus de l'exemption prêt de volant", "correct": false },
+        { "key": "B", "label": "Le COD est automatiquement devenu conducteur principal à la date de migration", "correct": false },
+        { "key": "C", "label": "Il faut résilier le contrat « Sans effet » afin de recréer le COD dans Guidewire", "correct": false },
+        { "key": "D", "label": "La clause O maintient l'ancien COD actif même si CCOND affiche une date de fin", "correct": true }
+      ],
+      "explanation": "Pour un ancien COD sur contrat migré, la clause O maintient le COD actif malgré la date de fin affichée dans CCOND (avec note NEXCHA).",
+      "trapNote": null,
+      "sourcePdfPage": 9,
+      "sourceOriginRef": "J2, diapos 58–67 et 120–126. J3, 53–63, 96–104. J4, 14 et 89. J5, 28–69.",
+      "sourceExcerpt": "Ancien COD : clause O maintient COD actif même si CCOND affiche une date de fin (+ note NEXCHA)."
+    },
+    {
+      "code": "AUTO-066",
+      "subTheme": "Camping-car (ACC) et aménagements",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire aménage un utilitaire avec une literie amovible sans installation de gaz. Dans quelle catégorie doit-il être assuré, et quelles spécificités distinguent un véritable camping-car (ACC) ?",
+      "choices": [
+        { "key": "A", "label": "L'aménagement provisoire sans gaz relève du fourgon ; un ACC (VASP CARAVANE, hors California/Marco Polo) est tarifé sans numéro d'ordre, inclut panne 0 km et perte totale à neuf 12 mois", "correct": true },
+        { "key": "B", "label": "Tout utilitaire avec couchage relève de l'ACC avec numéro d'ordre obligatoire et perte totale à neuf 6 mois", "correct": false },
+        { "key": "C", "label": "L'aménagement provisoire impose une homologation VASP CARAVANE ; l'ACC exclut la panne 0 km de base", "correct": false },
+        { "key": "D", "label": "Les modèles California et Marco Polo sont obligatoirement assurés en fourgon sans perte totale à neuf", "correct": false }
+      ],
+      "explanation": "Un aménagement provisoire (sans gaz, literie amovible) s'assure en fourgon, tandis qu'un aménagement permanent impose une homologation. L'ACC concerne les VASP carrosserie CARAVANE (exceptions California, Marco Polo), est tarifé sans numéro d'ordre, inclut la panne 0 km et indemnise la perte totale au prix d'acquisition du neuf pendant 12 mois.",
+      "trapNote": "Attention à trois repères spécifiques de l'ACC : aménagement provisoire = fourgon, perte totale à neuf pendant 12 mois (vs 6 mois en Auto VP), et tarification sans numéro d'ordre.",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J5, diapos 57–64 et 71–105. Mise en pratique : J6, 84–85.",
+      "sourceExcerpt": "Camping-car (ACC) : VASP carrosserie CARAVANE (exceptions California, Marco Polo). Aménagement provisoire (sans gaz, literie amovible) -> fourgon ; permanent -> homologation. Tarif sans numéro d'ordre. Panne 0 km incluse. Perte totale : prix d'acquisition du neuf pendant 12 mois."
+    },
+    {
+      "code": "AUTO-067",
+      "subTheme": "Caravaning (VAC) — limites de poids",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles limites de poids s'appliquent en Caravaning (VAC) selon que le sociétaire dispose ou non d'un contrat Résidence principale actif ?",
+      "choices": [
+        { "key": "A", "label": "500 kg sans contrat Résidence principale actif, et 750 kg avec", "correct": false },
+        { "key": "B", "label": "750 kg sans contrat Résidence principale actif, et 1,2 t avec", "correct": false },
+        { "key": "C", "label": "1 t sans contrat Résidence principale actif, et 1,5 t avec", "correct": true },
+        { "key": "D", "label": "1,5 t sans contrat Résidence principale actif, et 3,5 t avec", "correct": false }
+      ],
+      "explanation": "En Caravaning (VAC), la limite est de 1 tonne sans contrat Résidence principale actif et passe à 1,5 tonne avec un contrat Résidence principale actif.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J5, diapos 57–64 et 71–105. Mise en pratique : J6, 84–85.",
+      "sourceExcerpt": "Caravaning (VAC) : limite 1 t sans contrat Résidence principale actif, 1,5 t avec."
+    },
+    {
+      "code": "AUTO-068",
+      "subTheme": "Caravaning (VAC) — utilisation effective",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Comment se définit l'utilisation effective d'une caravane (VAC) en usage loisirs et en usage habitation annexe ?",
+      "choices": [
+        { "key": "A", "label": "Loisirs : 24 h avant départ et après retour ; habitation annexe : cesse après > 48 h d'inoccupation", "correct": false },
+        { "key": "B", "label": "Loisirs : inclut 12 h avant départ et 12 h après retour au domicile ; habitation annexe : cesse après > 72 h consécutives d'inoccupation", "correct": true },
+        { "key": "C", "label": "Loisirs : uniquement pendant le trajet attelé ; habitation annexe : maintenue pendant 30 jours d'inoccupation", "correct": false },
+        { "key": "D", "label": "Loisirs : inclut 72 h avant départ et après retour ; habitation annexe : cesse après > 12 h d'inoccupation", "correct": false }
+      ],
+      "explanation": "En Caravaning (VAC), l'utilisation effective en loisirs englobe 12 h avant le départ et 12 h après le retour au domicile ; en habitation annexe, elle cesse au-delà de 72 h consécutives d'inoccupation.",
+      "trapNote": "Ne pas inverser les deux délais (12 h avant/après en loisirs ; > 72 h consécutives d'inoccupation en habitation annexe).",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J5, diapos 57–64 et 71–105. Mise en pratique : J6, 84–85.",
+      "sourceExcerpt": "Utilisation effective : loisirs = inclut 12 h avant départ et 12 h après retour au domicile ; habitation annexe = cesse après > 72 h consécutives d'inoccupation."
+    },
+    {
+      "code": "AUTO-069",
+      "subTheme": "Caravaning (VAC) — contenu et franchises",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles règles encadrent le contenu et les franchises dans un contrat Caravaning (VAC) ?",
+      "choices": [
+        { "key": "A", "label": "Le matériel informatique et les bijoux sont couverts jusqu'à 20 % du capital contenu", "correct": false },
+        { "key": "B", "label": "L'auvent est inclus sauf précision contraire, avec des niveaux de 1 000 à 10 000 € (10 000 € sous dérogation) et 20 % max pour certains appareils/montres", "correct": true },
+        { "key": "C", "label": "Bijoux, valeurs, matériel pro et informatique sont exclus ; la RC est sans franchise et la privation de jouissance comporte 1 jour de franchise", "correct": true },
+        { "key": "D", "label": "L'auvent est toujours exclu du contenu et la RC comporte une franchise fixe de 380 €", "correct": false }
+      ],
+      "explanation": "En VAC, l'auvent est inclus sauf précision contraire ; le contenu va de 1 000 à 10 000 € (10 000 € sous dérogation), avec limite à 20 % pour certains appareils et montres, tandis que bijoux, valeurs, matériel pro et informatique sont exclus. La RC est sans franchise et la privation de jouissance a 1 jour de franchise.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J5, diapos 57–64 et 71–105. Mise en pratique : J6, 84–85.",
+      "sourceExcerpt": "Contenu : auvent inclus sauf précision contraire ; niveaux 1 000 à 10 000 € (10 000 € sous dérogation) ; certains appareils/montres limités à 20 % ; bijoux, valeurs, matériel pro et informatique exclus. RC sans franchise ; franchise 1 jour pour privation de jouissance."
+    },
+    {
+      "code": "AUTO-070",
+      "subTheme": "Remorque (ARM) — seuils 500 kg et 750 kg",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire achète une remorque de 600 kg de PTAC. Quelles obligations d'immatriculation et de contrat s'appliquent ?",
+      "choices": [
+        { "key": "A", "label": "Ni immatriculation propre ni contrat spécifique, car elle est inférieure à 750 kg", "correct": false },
+        { "key": "B", "label": "Immatriculation propre et contrat spécifique ARM obligatoires dès 500 kg", "correct": false },
+        { "key": "C", "label": "Pas d'immatriculation propre mais contrat spécifique ARM obligatoire lorsqu'elle est dételée", "correct": false },
+        { "key": "D", "label": "Immatriculation propre obligatoire (dès 500 kg), mais rattachée au contrat du tracteur attelée ou dételée (contrat spécifique à partir de 750 kg)", "correct": true }
+      ],
+      "explanation": "Deux seuils distincts existent pour une remorque (ARM, Host : TARM) : 500 kg pour l'immatriculation propre et 750 kg pour le contrat spécifique (jusqu'à 750 kg, elle reste rattachée au véhicule tracteur, attelée ou dételée).",
+      "trapNote": "Confusion très fréquente entre 500 kg (immatriculation propre) et 750 kg (contrat spécifique ARM).",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J5, diapos 57–64 et 71–105. Mise en pratique : J6, 84–85.",
+      "sourceExcerpt": "Remorque (ARM) : 500 kg pour immatriculation propre ; 750 kg pour contrat spécifique (jusqu'à 750 kg rattachée au tracteur attelée ou dételée). Host : TARM."
+    },
+    {
+      "code": "AUTO-071",
+      "subTheme": "Permis pour tracter une remorque",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un conducteur tracte une remorque de 1 300 kg (entre 750 kg exclus et 3,5 t inclus) avec une voiture dont le PTAC porte le PTAC total de l'ensemble à 4 000 kg. Quel permis est requis ?",
+      "choices": [
+        { "key": "A", "label": "Le permis B96 (PTAC total de l'ensemble > 3,5 t à 4,25 t)", "correct": true },
+        { "key": "B", "label": "Le permis B seul, tant que la remorque ne dépasse pas 3,5 t", "correct": false },
+        { "key": "C", "label": "Le permis BE obligatoire dès que la remorque dépasse 750 kg", "correct": false },
+        { "key": "D", "label": "Le permis BE obligatoire dès que l'ensemble dépasse 3,5 t", "correct": false }
+      ],
+      "explanation": "Pour une remorque dont le PTAC se situe entre 750 kg exclus et 3,5 t inclus : si le PTAC total de l'ensemble est ≤ 3,5 t -> permis B ; de > 3,5 t à 4,25 t -> B96 ; au-delà de 4,25 t -> BE.",
+      "trapNote": "Ne pas oublier la tranche intermédiaire B96 (> 3,5 t à 4,25 t) entre le permis B (≤ 3,5 t) et le permis BE (> 4,25 t).",
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J5, diapos 57–64 et 71–105. Mise en pratique : J6, 84–85.",
+      "sourceExcerpt": "Permis (750 kg exclus à 3,5 t inclus) : PTAC total ensemble ≤ 3,5 t -> B ; > 3,5 t à 4,25 t -> B96 ; > 4,25 t -> BE."
+    },
+    {
+      "code": "AUTO-072",
+      "subTheme": "Transformé lourd (ATL)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels critères de tonnage définissent un Transformé lourd (ATL) et quelle est sa transaction Host dédiée ?",
+      "choices": [
+        { "key": "A", "label": "2,2 à 3,5 t uniquement ; transaction Host : CCFG", "correct": false },
+        { "key": "B", "label": "> 750 kg (transformé) ou > 4,25 t (lourd) ; transaction Host : TARM", "correct": false },
+        { "key": "C", "label": "> 1 t (transformé usage particulier) ou > 3,5 t (lourd) ; transaction Host : TATL", "correct": true },
+        { "key": "D", "label": "> 1,5 t (transformé) ou > 3,5 t (lourd) ; transaction Host : CCES", "correct": false }
+      ],
+      "explanation": "L'objet Transformé lourd (ATL) couvre les véhicules transformés à usage particulier de plus de 1 t ou les véhicules lourds de plus de 3,5 t, gérés sur Host via TATL.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J5, diapos 57–64 et 71–105. Mise en pratique : J6, 84–85.",
+      "sourceExcerpt": "Transformé lourd (ATL) : > 1 t (transformé usage particulier) ou > 3,5 t (lourd) ; Host : TATL."
+    },
+    {
+      "code": "AUTO-073",
+      "subTheme": "Engin spécial (AES)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Parmi les règles suivantes sur les Engins spéciaux (AES, Host : CCES), laquelle est exacte ?",
+      "choices": [
+        { "key": "A", "label": "Les micro-pelles classe 2 sont acceptées mais les tracteurs agricoles en usage privé sont refusés", "correct": false },
+        { "key": "B", "label": "La RC peut couvrir la fonction outil, les tracteurs agricoles privés sont acceptés, mais la classe 3 et les micro-pelles classe 2 sont refusées", "correct": true },
+        { "key": "C", "label": "Les EDPM VTAM sont dispensés de RC obligatoire tandis que la classe 3 est acceptée sous dérogation", "correct": false },
+        { "key": "D", "label": "La RC exclut toujours la fonction outil et tous les engins agricoles relèvent de TATL", "correct": false }
+      ],
+      "explanation": "En AES (Host : CCES), la RC peut couvrir la fonction outil, les tracteurs agricoles sont acceptés en usage privé et les EDPM VTAM sont soumis à RC obligatoire. En revanche, la classe 3 et les micro-pelles de classe 2 sont refusées.",
+      "trapNote": null,
+      "sourcePdfPage": 10,
+      "sourceOriginRef": "J5, diapos 57–64 et 71–105. Mise en pratique : J6, 84–85.",
+      "sourceExcerpt": "Engin spécial (AES) : RC peut couvrir fonction outil ; refus classe 3 et micro-pelles classe 2 ; tracteurs agricoles acceptés usage privé ; EDPM VTAM soumis à RC obligatoire. Host : CCES."
+    },
+    {
+      "code": "AUTO-074",
+      "subTheme": "Démarche de conseil et propositions",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Selon la méthode de construction de la proposition Macif Auto, quelles deux propositions doivent être présentées au sociétaire ?",
+      "choices": [
+        { "key": "A", "label": "« Meilleur tarif » (besoins exprimés) et « Meilleur conseil » (besoins complémentaires)", "correct": true },
+        { "key": "B", "label": "« Ancienne gamme AVP » et « Nouvelle offre » afin de laisser le client choisir le barème", "correct": false },
+        { "key": "C", "label": "« Formule Économique » systématique et « Formule Confort » avec toutes les options", "correct": false },
+        { "key": "D", "label": "« Tarification CRM déclaré » et « Tarification sans franchise »", "correct": false }
+      ],
+      "explanation": "La proposition Macif Auto s'articule autour de deux propositions : « meilleur tarif » (répondant aux besoins exprimés) et « meilleur conseil » (intégrant les besoins complémentaires).",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J2, diapos 11–13. J6, 10–16, 29–44 et 59–64.",
+      "sourceExcerpt": "Deux propositions : « meilleur tarif » (besoins exprimés) et « meilleur conseil » (besoins complémentaires)."
+    },
+    {
+      "code": "AUTO-075",
+      "subTheme": "Nouvelle offre vs Ancienne gamme AVP",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment se compare l'architecture de la Nouvelle offre Macif Auto à celle de l'Ancienne gamme AVP ?",
+      "choices": [
+        { "key": "A", "label": "5 niveaux en Nouvelle offre (dont Essentielle) contre 4 formules en Ancienne gamme AVP", "correct": false },
+        { "key": "B", "label": "3 niveaux en Nouvelle offre (Économique, Protectrice, Confort) contre 4 en Ancienne gamme AVP", "correct": false },
+        { "key": "C", "label": "4 niveaux dans chaque gamme, seule la formule Excellence ayant été renommée Confort", "correct": false },
+        { "key": "D", "label": "4 niveaux en Nouvelle offre (Économique, Élargie, Protectrice, Confort) contre 5 formules en Ancienne gamme AVP (avec Essentielle et Excellence)", "correct": true }
+      ],
+      "explanation": "La Nouvelle offre comporte 4 niveaux (Économique, Élargie, Protectrice, Confort), alors que l'Ancienne gamme AVP comptait 5 formules (Économique, Essentielle, Élargie, Protectrice, Excellence).",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J2, diapos 11–13. J6, 10–16, 29–44 et 59–64.",
+      "sourceExcerpt": "Nouvelle offre (4 niveaux) : Économique -> Élargie [...] -> Protectrice [...] -> Confort [...]. Ancienne gamme AVP : 5 formules (Économique, Essentielle, Élargie, Protectrice, Excellence)."
+    },
+    {
+      "code": "AUTO-076",
+      "subTheme": "Garanties des formules Nouvelle offre",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelles inclusions de garanties dans la Nouvelle offre Macif Auto sont exactes ?",
+      "choices": [
+        { "key": "A", "label": "Élargie inclut contenu privé de base 300 €, remorquage et insolvabilité des tiers", "correct": true },
+        { "key": "B", "label": "Économique inclut d'office la panne 0 km et le contenu privé à 300 €", "correct": false },
+        { "key": "C", "label": "Protectrice inclut dommages/vandalisme et ouvre le rachat de franchise dommages en option", "correct": true },
+        { "key": "D", "label": "Confort inclut panne 0 km, véhicule de prêt, accessoires, contenu privé 2 000 €, Indemnisation Plus, services exclusifs et rachat franchise bris de glace", "correct": true }
+      ],
+      "explanation": "Élargie apporte contenu privé 300 €, remorquage et insolvabilité tiers ; Protectrice ajoute dommages/vandalisme (avec rachat de franchise dommages en option) ; Confort inclut panne 0 km, véhicule de prêt, accessoires, contenu privé 2 000 €, Indemnisation Plus, services exclusifs et rachat franchise bris de glace.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J2, diapos 11–13. J6, 10–16, 29–44 et 59–64.",
+      "sourceExcerpt": "Nouvelle offre (4 niveaux) : Économique -> Élargie (contenu privé base 300 €, remorquage, insolvabilité tiers) -> Protectrice (dommages/vandalisme, rachat franchise dommages option) -> Confort (inclut panne 0 km, véhicule de prêt, accessoires, contenu privé 2 000 €, Indemnisation Plus, services exclusifs, rachat franchise bris de glace)."
+    },
+    {
+      "code": "AUTO-077",
+      "subTheme": "Indemnisation Plus — barème propriétaire",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Pour un propriétaire bénéficiant d'Indemnisation Plus, quels sont les trois paliers d'indemnisation selon l'âge du véhicule ?",
+      "choices": [
+        { "key": "A", "label": "Prix d'achat jusqu'à 2 ans, +20 % VRADE de 2 à 5 ans, +30 % VRADE au-delà de 5 ans", "correct": false },
+        { "key": "B", "label": "Prix d'achat de > 6 mois à 3 ans, +30 % VRADE de 3 à 8 ans, +40 % VRADE au-delà de 8 ans", "correct": true },
+        { "key": "C", "label": "Prix d'achat de > 12 mois à 3 ans, +30 % VRADE de 3 à 6 ans, +50 % VRADE au-delà de 6 ans", "correct": false },
+        { "key": "D", "label": "Prix d'achat jusqu'à 5 ans, puis +40 % VRADE au-delà de 5 ans", "correct": false }
+      ],
+      "explanation": "En Indemnisation Plus pour un propriétaire : prix d'achat de > 6 mois à 3 ans, +30 % de la VRADE de 3 à 8 ans, et +40 % de la VRADE au-delà de 8 ans.",
+      "trapNote": "Attention à ne pas confondre les bornes propriétaire (6 mois–3 ans / 3–8 ans / > 8 ans, +30 % / +40 %) avec le plafond de 50 % de la VRADE propre aux contrats LOA/LLD.",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J2, diapos 11–13. J6, 10–16, 29–44 et 59–64.",
+      "sourceExcerpt": "Propriétaire : prix d'achat de > 6 mois à 3 ans, +30 % VRADE de 3 à 8 ans, +40 % VRADE > 8 ans."
+    },
+    {
+      "code": "AUTO-078",
+      "subTheme": "Indemnisation Plus — éligibilité et LOA/LLD",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "À quelles conditions l'option Indemnisation Plus est-elle accessible, et comment indemnise-t-elle un véhicule en LOA ou LLD ?",
+      "choices": [
+        { "key": "A", "label": "Dès Économique y compris pour un novice ; en LOA/LLD, le locataire est payé en priorité dans la limite de +40 % VRADE", "correct": false },
+        { "key": "B", "label": "Dès Protectrice uniquement ; en LOA/LLD, le bailleur reçoit le prix d'achat neuf pendant 3 ans", "correct": false },
+        { "key": "C", "label": "Dès Élargie hors conducteur novice ; en LOA/LLD, le bailleur est payé en priorité avec un complément plafonné à 50 % de la VRADE", "correct": true },
+        { "key": "D", "label": "Uniquement en Confort ; en LOA/LLD, le complément est illimité afin de solder l'intégralité du contrat de location", "correct": false }
+      ],
+      "explanation": "Indemnisation Plus est proposée dès la formule Élargie mais exclut les conducteurs novices. En LOA/LLD, le bailleur est indemnisé en priorité et le complément est plafonné à 50 % de la VRADE.",
+      "trapNote": "Deux pièges réunis : l'exclusion du conducteur novice et le plafonnement spécifique à 50 % de la VRADE (paiement prioritaire au bailleur) en LOA/LLD.",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J2, diapos 11–13. J6, 10–16, 29–44 et 59–64.",
+      "sourceExcerpt": "Indemnisation Plus (dès Élargie, hors conducteur novice) : [...] LOA/LLD : bailleur payé en priorité, complément plafonné à 50 % de la VRADE."
+    },
+    {
+      "code": "AUTO-079",
+      "subTheme": "Accessoires fixés et contenu privé",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels sont les plafonds et conditions de mise en jeu des accessoires fixés et du contenu privé dans la Nouvelle offre Auto ?",
+      "choices": [
+        { "key": "A", "label": "Accessoires fixés 1 000 € dès Économique ; contenu privé 300 € en Élargie et 1 600 € en Confort", "correct": false },
+        { "key": "B", "label": "Accessoires fixés 2 500 € dès Protectrice ; contenu privé 2 000 € sans limitation du nombre de mises en jeu", "correct": false },
+        { "key": "C", "label": "Accessoires fixés 300 € inclus en Élargie ; contenu privé 2 000 € réservé à la formule Protectrice", "correct": false },
+        { "key": "D", "label": "Accessoires fixés 2 000 € (option dès Élargie, inclus Confort) ; contenu privé 300 € en Élargie/Protectrice ou 2 000 € en option/Confort (1 fois/an)", "correct": true }
+      ],
+      "explanation": "Les accessoires fixés sont garantis à hauteur de 2 000 € (en option dès Élargie, inclus en Confort). Le contenu privé est garanti à 300 € en Élargie/Protectrice et 2 000 € en option ou en Confort, avec 1 mise en jeu par an.",
+      "trapNote": null,
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J2, diapos 11–13. J6, 10–16, 29–44 et 59–64.",
+      "sourceExcerpt": "Accessoires fixés : 2 000 € (option dès Élargie, inclus Confort). Contenu privé : 300 € en Élargie/Protectrice, 2 000 € en option ou Confort (1 mise en jeu/an)."
+    },
+    {
+      "code": "AUTO-080",
+      "subTheme": "Pann'Auto",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire possède une voiture de 10 ans affichant 125 000 km et souhaite souscrire Pann'Auto. Quelle formule lui est accessible et selon quelles limites ?",
+      "choices": [
+        { "key": "A", "label": "Uniquement Sécurité (main-d'œuvre, < 13 ans et 150 000 km) ; seuil 150 € TTC, plafond VRADE, durée 12 à 48 mois par paliers de 12 mois", "correct": true },
+        { "key": "B", "label": "Sécurité et Tranquillité (pièces et MO), car les deux formules acceptent jusqu'à 13 ans et 150 000 km", "correct": false },
+        { "key": "C", "label": "Aucune formule, car le plafond d'accès est fixé à 8 ans et 100 000 km pour tout contrat Pann'Auto", "correct": false },
+        { "key": "D", "label": "Uniquement Tranquillité (pièces et MO), souscrite en option du contrat Auto avec seuil 380 € TTC", "correct": false }
+      ],
+      "explanation": "Pann'Auto est un contrat mécanique distinct sur Macif.fr : Tranquillité (pièces et MO) exige < 8 ans et 100 000 km, tandis que Sécurité (main-d'œuvre) est accessible jusqu'à < 13 ans et 150 000 km. Seuil 150 € TTC, plafond VRADE, durée de 12 à 48 mois par paliers de 12 mois.",
+      "trapNote": "Bien distinguer les deux seuils d'âge/kilométrage (Sécurité : < 13 ans / 150 000 km vs Tranquillité : < 8 ans / 100 000 km) et le fait qu'il s'agit d'un contrat distinct sur Macif.fr.",
+      "sourcePdfPage": 11,
+      "sourceOriginRef": "J2, diapos 11–13. J6, 10–16, 29–44 et 59–64.",
+      "sourceExcerpt": "Pann'Auto (contrat mécanique distinct sur Macif.fr) : Sécurité (main-d'œuvre, < 13 ans et 150 000 km) ; Tranquillité (pièces et MO, < 8 ans et 100 000 km). Seuil 150 € TTC, plafond VRADE, durée 12 à 48 mois par paliers de 12 mois."
+    },
+    {
+      "code": "AUTO-081",
+      "subTheme": "Assistance générale et Panne 0 km",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Qu'apporte l'option Panne 0 km par rapport à l'assistance générale incluse au contrat Auto ?",
+      "choices": [
+        { "key": "A", "label": "L'assistance générale ne couvre ni l'accident ni la panne sous 50 km ; Panne 0 km ouvre l'accident à 0 km dès Élargie", "correct": false },
+        { "key": "B", "label": "L'assistance générale couvre accident 0 km et panne > 50 km (Aléas, Urgence Mobilité) ; Panne 0 km (dès Économique) supprime les 50 km et ajoute le trajet vers la fourrière en France métropolitaine 1 fois/an", "correct": true },
+        { "key": "C", "label": "Panne 0 km est accessible uniquement dès Protectrice et inclut le prêt d'un véhicule de catégorie D", "correct": false },
+        { "key": "D", "label": "Panne 0 km supprime les 50 km pour la panne sans aucun service complémentaire de fourrière", "correct": false }
+      ],
+      "explanation": "L'assistance générale incluse couvre l'accident à 0 km et la panne à > 50 km (avec services Aléas et Urgence Mobilité). L'option Panne 0 km, accessible dès Économique, supprime le seuil des 50 km et inclut le trajet vers la fourrière en France métropolitaine 1 fois/an.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J1, diapo 86. J5, 107–112. J6, 34, 43–44 et 49–59.",
+      "sourceExcerpt": "Assistance générale : incluse, accident 0 km, panne > 50 km. Services Aléas et Urgence Mobilité. Panne 0 km : option dès Économique, supprime 50 km + trajet vers fourrière en France métropolitaine 1 fois/an."
+    },
+    {
+      "code": "AUTO-082",
+      "subTheme": "Véhicule de prêt — déclenchement et durées",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un assuré en Nouvelle offre tombe en panne : son véhicule est immobilisé 48 h au garage pour 2 h de réparations. Peut-il obtenir un véhicule de prêt, et quelles sont les durées prévues (panne / accident / vol total) ?",
+      "choices": [
+        { "key": "A", "label": "Oui dès que l'immobilisation dépasse 24 h ; durées : 7 j panne, 15 j accident, 30 j vol total", "correct": false },
+        { "key": "B", "label": "Oui dès que les réparations atteignent 2 h ; durées : 5 j panne, 10 j accident, 30 j vol total", "correct": false },
+        { "key": "C", "label": "Non, car il faut cumulativement immobilisation > 24 h et réparations > 3 h (ou vol) ; durées : 7 j panne, 15 j accident, 30 j vol total (fractionnables)", "correct": true },
+        { "key": "D", "label": "Non, car la garantie véhicule de prêt n'intervient qu'en cas d'accident ou de vol, jamais en panne", "correct": false }
+      ],
+      "explanation": "Le véhicule de prêt exige une immobilisation > 24 h ET des réparations > 3 h (ou un vol). Les durées sont de 7 j en panne, 15 j en accident et 30 j en vol total, fractionnables en nouvelle offre (catégorie équivalente jusqu'à D en Confort).",
+      "trapNote": "Piège sur la double condition cumulative : plus de 24 h d'immobilisation ne suffisent pas si le temps de réparation ne dépasse pas 3 heures.",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J1, diapo 86. J5, 107–112. J6, 34, 43–44 et 49–59.",
+      "sourceExcerpt": "Véhicule de prêt : immobilisation > 24 h et réparations > 3 h (ou vol) ; 7 j panne, 15 j accident, 30 j vol total (fractionnables en nouvelle offre). [...] Confort : catégorie équivalente jusqu'à D."
+    },
+    {
+      "code": "AUTO-083",
+      "subTheme": "Véhicule de prêt — exclusions",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels cas ou profils sont exclus de la garantie Véhicule de prêt selon le support ?",
+      "choices": [
+        { "key": "A", "label": "Le conducteur novice", "correct": true },
+        { "key": "B", "label": "Le conducteur de moins de 21 ans", "correct": true },
+        { "key": "C", "label": "Le vol total du véhicule assuré", "correct": false },
+        { "key": "D", "label": "Le carburant et toute location réalisée sans accord", "correct": true }
+      ],
+      "explanation": "Les exclusions du véhicule de prêt citées dans le support sont : le conducteur novice, le conducteur de moins de 21 ans, le carburant et toute location effectuée sans accord.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J1, diapo 86. J5, 107–112. J6, 34, 43–44 et 49–59.",
+      "sourceExcerpt": "Exclusions : novice, < 21 ans, carburant, location sans accord."
+    },
+    {
+      "code": "AUTO-084",
+      "subTheme": "Services exclusifs Confort",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quels services spécifiques relèvent des Services Confort dans le support ?",
+      "choices": [
+        { "key": "A", "label": "Le différentiel de franchise location jusqu'à 2 500 € (1 fois/an)", "correct": true },
+        { "key": "B", "label": "Le remboursement du carburant lors d'une location de remplacement", "correct": false },
+        { "key": "C", "label": "L'étude de devis en cas de panne supérieure à 500 €", "correct": true },
+        { "key": "D", "label": "Le convoyage du véhicule réparé au-delà de 50 km en France métropolitaine", "correct": true }
+      ],
+      "explanation": "Les services exclusifs Confort comprennent : différentiel de franchise location jusqu'à 2 500 € (1 fois/an), étude de devis panne > 500 € et convoyage du véhicule réparé > 50 km en France métropolitaine.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J1, diapo 86. J5, 107–112. J6, 34, 43–44 et 49–59.",
+      "sourceExcerpt": "Services Confort : différentiel franchise location jusqu'à 2 500 € (1 fois/an), étude devis panne > 500 €, convoyage véhicule réparé > 50 km en France métropolitaine."
+    },
+    {
+      "code": "AUTO-085",
+      "subTheme": "Franchises et rachats de franchise",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Quels sinistres ne supportent aucune franchise contractuelle et à partir de quelle formule les rachats de franchise sont-ils accessibles ?",
+      "choices": [
+        { "key": "A", "label": "Pas de franchise pour réparation bris de glace et recharge d'extincteur (incendie) ; rachat BG dès Élargie (inclus Confort), rachat dommages dès Protectrice", "correct": true },
+        { "key": "B", "label": "Pas de franchise pour remplacement complet de pare-brise et vol de clés ; rachat BG et dommages dès Élargie", "correct": false },
+        { "key": "C", "label": "Pas de franchise pour réparation bris de glace et CatNat ; rachat BG dès Protectrice et rachat dommages inclus Confort", "correct": false },
+        { "key": "D", "label": "Pas de franchise pour recharge d'extincteur uniquement ; rachat BG et dommages réservés à la formule Confort", "correct": false }
+      ],
+      "explanation": "Il n'y a pas de franchise pour la réparation bris de glace ni pour la recharge d'extincteur (incendie). Le rachat BG est accessible dès Élargie (inclus en Confort), le rachat dommages dès Protectrice, et la franchise CatNat est fixée par l'État.",
+      "trapNote": "Ne pas confondre réparation de bris de glace (sans franchise) et remplacement, ni oublier que la recharge d'extincteur (incendie) est également sans franchise.",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J1, diapo 86. J5, 107–112. J6, 34, 43–44 et 49–59.",
+      "sourceExcerpt": "Franchises : pas de franchise pour réparation bris de glace ni recharge d'extincteur (incendie). Rachat BG dès Élargie (inclus Confort). Rachat dommages dès Protectrice. Franchise CatNat fixée par l'État."
+    },
+    {
+      "code": "AUTO-086",
+      "subTheme": "Délais d'ajout de garanties (véhicule déjà assuré)",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Sur un véhicule déjà assuré à la Macif, un sociétaire demande à son initiative l'ajout simultané de la garantie Dommages/vandalisme et de l'option Bris de glace. Quel délai d'effet s'applique ?",
+      "choices": [
+        { "key": "A", "label": "7 jours pour l'ensemble, car le délai le plus long prévaut toujours", "correct": false },
+        { "key": "B", "label": "24 h pour Dommages/vandalisme et 7 jours distincts pour l'option Bris de glace", "correct": false },
+        { "key": "C", "label": "Effet immédiat dès la signature électronique par code SMS", "correct": false },
+        { "key": "D", "label": "24 h pour l'ensemble, car lors d'un ajout simultané principale + optionnelle on applique le délai de la garantie principale", "correct": true }
+      ],
+      "explanation": "Les délais d'ajout sur un véhicule déjà assuré sont de 24 h (dommages/vandalisme, vol, incendie, autres options) et 7 jours (bris de glace ou rachat BG, panne 0 km, véhicule de prêt, assistance générale personnes morales). En cas d'ajout simultané principale + optionnelle, on applique le délai de la garantie principale (ici 24 h).",
+      "trapNote": "Piège très fréquent : en cas d'ajout simultané d'une garantie principale (24 h) et d'une optionnelle à 7 jours (comme BG), c'est le délai de la principale (24 h) qui s'applique.",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J1, diapo 86. J5, 107–112. J6, 34, 43–44 et 49–59.",
+      "sourceExcerpt": "Délais d'ajout (véhicule déjà assuré) : 24 h : dommages/vandalisme, vol, incendie, autres options. 7 jours : bris de glace ou rachat BG, panne 0 km, véhicule de prêt, assistance générale personnes morales. Ajout simultané principale + optionnelle : appliquer délai de la garantie principale."
+    },
+    {
+      "code": "AUTO-087",
+      "subTheme": "Délais d'ajout de garanties — exception",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un sociétaire déjà assuré ajoute uniquement l'option Panne 0 km. Quel délai s'applique en principe, et dans quel cas ce délai d'ajout est-il écarté ?",
+      "choices": [
+        { "key": "A", "label": "24 h en principe ; écarté si le sociétaire détient un bonus de 0,50", "correct": false },
+        { "key": "B", "label": "7 jours en principe ; écarté si l'ajout se fait à l'initiative de la Macif", "correct": true },
+        { "key": "C", "label": "7 jours en principe ; écarté uniquement si la signature est effectuée par code SMS", "correct": false },
+        { "key": "D", "label": "30 jours en principe ; écarté si le véhicule a moins de 6 mois", "correct": false }
+      ],
+      "explanation": "L'ajout seul de l'option Panne 0 km sur un véhicule déjà assuré suit le délai de 7 jours (comme BG/rachat BG, véhicule de prêt et assistance générale personnes morales). Tout délai d'ajout est toutefois écarté si l'ajout intervient à l'initiative de la Macif.",
+      "trapNote": "Ne pas oublier l'exception générale : le délai d'ajout (24 h ou 7 j) est écarté lorsque l'ajout est réalisé à l'initiative de la Macif.",
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J1, diapo 86. J5, 107–112. J6, 34, 43–44 et 49–59.",
+      "sourceExcerpt": "7 jours : bris de glace ou rachat BG, panne 0 km, véhicule de prêt, assistance générale personnes morales. [...] Écarté si ajout à l'initiative de la Macif."
+    },
+    {
+      "code": "AUTO-088",
+      "subTheme": "Signature des Conditions Particulières",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quel est le mode de signature posé en règle générale pour les Conditions Particulières (CP) en assurance automobile ?",
+      "choices": [
+        { "key": "A", "label": "La signature manuscrite papier envoyée par courrier recommandé", "correct": false },
+        { "key": "B", "label": "L'accord oral enregistré téléphoniquement sans signature", "correct": false },
+        { "key": "C", "label": "La signature électronique par code SMS", "correct": true },
+        { "key": "D", "label": "La validation tacite après 14 jours sans contestation", "correct": false }
+      ],
+      "explanation": "En assurance automobile Macif, la signature des Conditions Particulières (CP) est électronique par règle, au moyen d'un code SMS.",
+      "trapNote": null,
+      "sourcePdfPage": 12,
+      "sourceOriginRef": "J1, diapo 86. J5, 107–112. J6, 34, 43–44 et 49–59.",
+      "sourceExcerpt": "Signature CP : électronique par règle (code SMS)."
+    },
+    {
+      "code": "AUTO-089",
+      "subTheme": "Contrôle automatisé du RI européen",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Que se passe-t-il lors de la lecture automatique d'un relevé d'informations (RI) dans le dispositif de contrôle ?",
+      "choices": [
+        { "key": "A", "label": "Tous les modèles de RI français et européens passent en lecture automatique intégrale même en cas d'anomalie", "correct": false },
+        { "key": "B", "label": "Seul le modèle français passe en lecture automatique et signale toutes les anomalies en fin de page", "correct": false },
+        { "key": "C", "label": "Le système corrige automatiquement les antécédents différents avant d'officialiser le contrat", "correct": false },
+        { "key": "D", "label": "Seul le modèle européen (relevé de sinistres) passe en lecture automatique, et dès le premier rejet le reste du document n'est pas vérifié automatiquement", "correct": true }
+      ],
+      "explanation": "Seul le modèle européen (relevé de sinistres) est traité en lecture automatique, et dès qu'un premier rejet est détecté, l'analyse automatique s'arrête sans vérifier le reste du document.",
+      "trapNote": "Point de vigilance crucial : au premier rejet sur un RI européen, il faut contrôler l'intégralité du document manuellement car la suite n'a pas été vérifiée par l'automate.",
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "J1, diapos 20–25. J2, 65–66. J5, 40–48 et 107–110. J6, 68–85.",
+      "sourceExcerpt": "RI européen : seul le modèle européen (relevé de sinistres) passe en lecture automatique. Au premier rejet, le reste du document n'est pas vérifié automatiquement."
+    },
+    {
+      "code": "AUTO-090",
+      "subTheme": "Résultats du contrôle RI",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Comment sont traités respectivement les résultats de contrôle RI « Conforme + antécédents identiques » et « Non conforme + antécédents identiques » ?",
+      "choices": [
+        { "key": "A", "label": "Conforme + identiques : marqué conforme avec officialisation auto si dernière pièce ; Non conforme + identiques : activité « Traiter relevé d'informations »", "correct": true },
+        { "key": "B", "label": "Les deux cas entraînent une officialisation automatique dès lors que les antécédents sont identiques", "correct": false },
+        { "key": "C", "label": "Conforme + identiques : validation manuelle obligatoire ; Non conforme + identiques : création immédiate d'une affaire nouvelle", "correct": false },
+        { "key": "D", "label": "Non conforme + identiques : résiliation « Sans effet » automatique du contrat provisoire", "correct": false }
+      ],
+      "explanation": "Si le RI est conforme et les antécédents identiques, il est marqué conforme avec officialisation automatique s'il s'agit de la dernière pièce. S'il est non conforme avec des antécédents identiques, cela génère l'activité « Traiter relevé d'informations ».",
+      "trapNote": null,
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "J1, diapos 20–25. J2, 65–66. J5, 40–48 et 107–110. J6, 68–85.",
+      "sourceExcerpt": "Conforme + antécédents identiques -> marqué conforme, officialisation auto si dernière pièce. Non conforme + identiques -> activité « Traiter relevé d'informations »."
+    },
+    {
+      "code": "AUTO-091",
+      "subTheme": "Résultats du contrôle RI — antécédents différents",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Un RI est marqué « Conforme », mais les antécédents lus diffèrent de ceux enregistrés au contrat. Quelle procédure suivre (par opposition au cas « Non conforme + différents ») ?",
+      "choices": [
+        { "key": "A", "label": "Valider immédiatement les antécédents en première action puis vérifier ensuite si la parité était justifiée", "correct": false },
+        { "key": "B", "label": "Vérifier le dossier et la justification du CRM retenu, puis valider les antécédents en dernière action si parité ou alignement justifié", "correct": true },
+        { "key": "C", "label": "Créer systématiquement une affaire nouvelle sans vérifier l'existence d'une parité ou d'un alignement", "correct": false },
+        { "key": "D", "label": "Laisser l'officialisation automatique s'exécuter puisque le document RI est marqué conforme", "correct": false }
+      ],
+      "explanation": "En cas de RI « Conforme + différents », il faut vérifier le dossier et la justification du CRM retenu, puis valider les antécédents en dernière action si une parité ou un alignement est justifié. En « Non conforme + différents », il faut contrôler l'intégralité, traiter les anomalies puis valider après mise en conformité.",
+      "trapNote": "Bien respecter l'ordre des opérations : la validation des antécédents intervient en dernière action, uniquement après vérification de la justification du CRM retenu.",
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "J1, diapos 20–25. J2, 65–66. J5, 40–48 et 107–110. J6, 68–85.",
+      "sourceExcerpt": "Conforme + différents -> vérifier dossier/justification CRM retenu, valider antécédents en dernière action si parité/alignement justifié. Non conforme + différents -> contrôler intégralité, traiter anomalies puis valider antécédents après mise en conformité."
+    },
+    {
+      "code": "AUTO-092",
+      "subTheme": "Création d'une affaire nouvelle",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Dans quelles situations la création d'une affaire nouvelle est-elle nécessaire selon la page 13 ?",
+      "choices": [
+        { "key": "A", "label": "Une erreur sur le niveau novice", "correct": true },
+        { "key": "B", "label": "Un refus de signer avec un CRM erroné", "correct": true },
+        { "key": "C", "label": "Un décalage de prise de possession ou une régularisation d'offre commerciale", "correct": true },
+        { "key": "D", "label": "La réception d'un RI conforme aux antécédents identiques", "correct": false }
+      ],
+      "explanation": "Une affaire nouvelle est nécessaire dans quatre cas listés : erreur sur le niveau novice, refus de signer avec un CRM erroné, décalage de prise de possession ou régularisation d'offre commerciale.",
+      "trapNote": null,
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "J1, diapos 20–25. J2, 65–66. J5, 40–48 et 107–110. J6, 68–85.",
+      "sourceExcerpt": "Affaire nouvelle nécessaire si : erreur niveau novice, refus signer avec CRM erroné, décalage prise de possession, régularisation offre commerciale."
+    },
+    {
+      "code": "AUTO-093",
+      "subTheme": "FVA, Mémo véhicule assuré et hors FVA",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Depuis avril 2024, quels documents d'assurance distinguent les véhicules inscrits au FVA de ceux situés hors FVA ?",
+      "choices": [
+        { "key": "A", "label": "Tous les véhicules, y compris les EDPM, utilisent exclusivement le Mémo véhicule assuré sans apposition de certificat", "correct": false },
+        { "key": "B", "label": "Les véhicules inscrits au FVA conservent la vignette verte papier ; hors FVA, seul le Mémo véhicule assuré est remis", "correct": false },
+        { "key": "C", "label": "Inscrits au FVA : Mémo véhicule assuré ; hors FVA : carte internationale + apposition du certificat pour les EDPM", "correct": true },
+        { "key": "D", "label": "Inscrits au FVA : carte internationale obligatoire en France ; hors FVA : déclaration d'incident systématique", "correct": false }
+      ],
+      "explanation": "Depuis avril 2024, les véhicules inscrits au FVA disposent du Mémo véhicule assuré. Pour les véhicules hors FVA, la carte internationale demeure utilisée, ainsi que l'apposition du certificat pour les EDPM.",
+      "trapNote": null,
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "J1, diapos 20–25. J2, 65–66. J5, 40–48 et 107–110. J6, 68–85.",
+      "sourceExcerpt": "FVA & Mémo véhicule assuré : depuis avril 2024, véhicules inscrits au FVA disposent du Mémo véhicule assuré. Hors FVA : carte internationale + apposition certificat EDPM."
+    },
+    {
+      "code": "AUTO-094",
+      "subTheme": "Traitement d'un incident FVA",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "STANDARD",
+      "prompt": "Quelle procédure s'applique en cas d'incident FVA selon que le contrat est géré sur Guidewire (GW) ou sur Host ?",
+      "choices": [
+        { "key": "A", "label": "Contrat GW : assistance technique ; contrat Host : déclarer un incident", "correct": false },
+        { "key": "B", "label": "Contrat GW et contrat Host : créer une affaire nouvelle pour réémettre le Mémo véhicule assuré", "correct": false },
+        { "key": "C", "label": "Contrat GW : saisir le BCT ; contrat Host : ouvrir l'activité « Traiter relevé d'informations »", "correct": false },
+        { "key": "D", "label": "Contrat GW : déclarer un incident ; contrat Host : contacter l'assistance technique", "correct": true }
+      ],
+      "explanation": "En cas d'incident FVA, on déclare un incident pour un contrat Guidewire (GW), tandis qu'on contacte l'assistance technique pour un contrat Host.",
+      "trapNote": null,
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "J1, diapos 20–25. J2, 65–66. J5, 40–48 et 107–110. J6, 68–85.",
+      "sourceExcerpt": "Incident FVA : contrat GW -> déclarer un incident ; contrat Host -> assistance technique."
+    },
+    {
+      "code": "AUTO-095",
+      "subTheme": "Carte internationale — écart entre supports J1 et J6",
+      "type": "SINGLE_CHOICE",
+      "difficulty": "TRAP",
+      "prompt": "Concernant la liste des pays nécessitant la carte internationale, quel écart précis est signalé en page 13 entre le support J1 et le support J6 ?",
+      "choices": [
+        { "key": "A", "label": "J1 cite 8 pays (dont l'Azerbaïdjan), tandis que J6 n'en cite que 7 en omettant l'Azerbaïdjan", "correct": true },
+        { "key": "B", "label": "J1 cite 7 pays (en omettant l'Ukraine), tandis que J6 en cite 8 en ajoutant l'Ukraine", "correct": false },
+        { "key": "C", "label": "J1 cite 8 pays (dont la Macédoine du Nord), tandis que J6 en cite 7 en omettant la Tunisie", "correct": false },
+        { "key": "D", "label": "J1 cite 7 pays (en omettant la Moldavie), tandis que J6 en cite 8 en ajoutant le Maroc et la Moldavie", "correct": false }
+      ],
+      "explanation": "La synthèse relève explicitement une divergence entre J1 et J6 : J1 cite 8 pays (Albanie, Azerbaïdjan, Maroc, Moldavie, Macédoine du Nord, Tunisie, Turquie, Ukraine), alors que J6 n'en cite que 7 car il omet l'Azerbaïdjan.",
+      "trapNote": "Écart interne signalé par le PDF de synthèse : ne pas répondre de mémoire sans tenir compte du support cité (8 pays en J1 vs 7 pays en J6, l'Azerbaïdjan étant le pays omis en J6).",
+      "sourcePdfPage": 13,
+      "sourceOriginRef": "J1, diapos 20–25. J2, 65–66. J5, 40–48 et 107–110. J6, 68–85.",
+      "sourceExcerpt": "Écart pays carte internationale : J1 cite 8 pays (Albanie, Azerbaïdjan, Maroc, Moldavie, Macédoine du Nord, Tunisie, Turquie, Ukraine) ; J6 en cite 7 (omet Azerbaïdjan)."
+    }
+  ]
+}
